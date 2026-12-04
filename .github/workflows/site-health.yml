@@ -1,0 +1,53 @@
+name: Site Health Check
+
+on:
+  schedule:
+    - cron: "30 2 * * 1"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "**.html"
+      - "assets/css/**"
+      - "assets/js/**"
+      - "assets/data/*.json"
+      - "scripts/**"
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+
+      - name: Validate JSON, JS syntax, and local links
+        run: node -e "
+          const fs = require('node:fs');
+          const path = require('node:path');
+          const { execFileSync } = require('node:child_process');
+          for (const jf of ['assets/data/certificates.json', 'assets/data/contributions.json', 'assets/data/github-fallback.json', 'manifest.webmanifest', 'vercel.json']) {
+            JSON.parse(fs.readFileSync(jf, 'utf8'));
+          }
+          for (const dir of ['assets/js', 'scripts']) {
+            for (const f of fs.readdirSync(dir)) {
+              if (f.endsWith('.js') || f.endsWith('.mjs')) {
+                execFileSync(process.execPath, ['--check', path.join(dir, f)]);
+              }
+            }
+          }
+          for (const hf of fs.readdirSync('.').filter(f => f.endsWith('.html'))) {
+            const raw = fs.readFileSync(hf, 'utf8');
+            for (const m of raw.matchAll(/(?:href|src)=\"([^\"]+)\"/g)) {
+              const ref = m[1].split('#')[0];
+              if (!ref || /^(https?:|mailto:|#)/.test(ref)) continue;
+              if (!fs.existsSync(ref)) throw new Error('Missing asset in ' + hf + ': ' + ref);
+            }
+          }
+          console.log('All site checks passed.');
+        "

@@ -872,8 +872,43 @@
     }
   }
 
+  function renderInsights(data, calendar, containerEl) {
+    if (!containerEl) return;
+    const metrics = computeCalendarMetrics(calendar);
+    const ins = data?.insights || calendar?.insights || {};
+    const currentStreak = Number(ins.currentStreak || 0);
+    const longestStreak = Number(ins.longestStreak || metrics.longestStreak || 0);
+    const activeDay = ins.mostActiveWeekday || 'Active';
+    const mergedCount = Number(ins.mergedPrs ?? (data?.prs || []).filter(function (p) { return getPrStatus(p) === 'merged'; }).length);
+
+    containerEl.innerHTML =
+      '<div class="proof-cell"><span class="proof-value">' + currentStreak + 'd</span><span class="proof-label">Current Streak</span></div>' +
+      '<div class="proof-cell"><span class="proof-value">' + longestStreak + 'd</span><span class="proof-label">Longest Streak</span></div>' +
+      '<div class="proof-cell"><span class="proof-value">' + escapeHtml(activeDay) + '</span><span class="proof-label">Most Active Day</span></div>' +
+      '<div class="proof-cell"><span class="proof-value">' + mergedCount + ' Merged</span><span class="proof-label">Open-Source PRs</span></div>';
+  }
+
+  function renderGists(gists, sectionEl, listEl) {
+    if (!sectionEl || !listEl) return;
+    if (!Array.isArray(gists) || !gists.length) {
+      sectionEl.hidden = true;
+      return;
+    }
+    sectionEl.hidden = false;
+    listEl.innerHTML = gists.slice(0, 6).map(function (g) {
+      return (
+        '<li class="activity-item">' +
+          '<div class="activity-top">' +
+            '<a class="pr-title" href="' + escapeHtml(g.html_url) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(g.description) + '</a>' +
+            '<span class="mono muted">' + escapeHtml(formatRelative(g.updated_at)) + '</span>' +
+          '</div>' +
+        '</li>'
+      );
+    }).join('');
+  }
+
   async function initGitHubSections() {
-    const needsGh = document.querySelector('[data-gh-profile], [data-gh-repos], [data-gh-prs], [data-gh-events], [data-gh-heatmap], [data-gh-velocity], [data-gh-languages]');
+    const needsGh = document.querySelector('[data-gh-profile], [data-gh-repos], [data-gh-prs], [data-gh-events], [data-gh-heatmap], [data-gh-velocity], [data-gh-languages], [data-gh-insights], [data-gh-gists]');
     if (!needsGh) return;
 
     const bundle = await fetchLiveBundle(false);
@@ -911,6 +946,14 @@
     document.querySelectorAll('[data-gh-languages]').forEach(function (el) {
       renderLanguagesChart(data.languages, el);
     });
+
+    document.querySelectorAll('[data-gh-insights]').forEach(function (el) {
+      renderInsights(data, calendar, el);
+    });
+
+    const gistsSection = document.getElementById('gists-section');
+    const gistsList = document.querySelector('[data-gh-gists]');
+    renderGists(data.gists, gistsSection, gistsList);
 
     window.PortfolioGitHubData = data;
     window.PortfolioCalendarData = calendar;
@@ -999,12 +1042,15 @@
       backdrop.hidden = false;
     }
 
+    const preSynced = window.PortfolioGitHubData?.repoDetails?.[repoName];
     const cacheKey = 'shubham_repo_inspect_' + repoName;
-    let details = null;
-    try {
-      const cached = sessionStorage.getItem(cacheKey);
-      if (cached) details = JSON.parse(cached);
-    } catch (e) {
+    let details = preSynced || null;
+    if (!details) {
+      try {
+        const cached = sessionStorage.getItem(cacheKey);
+        if (cached) details = JSON.parse(cached);
+      } catch (e) {
+      }
     }
 
     if (!details) {
@@ -1034,9 +1080,9 @@
 
     const commitsHtml = details.commits.length
       ? '<ul class="activity-list">' + details.commits.map(function (c) {
-          const msg = (c.commit?.message || '').split('\n')[0];
+          const msg = (c.message || c.commit?.message || '').split('\n')[0];
           const sha = (c.sha || '').slice(0, 7);
-          const date = c.commit?.author?.date || '';
+          const date = c.date || c.commit?.author?.date || '';
           return '<li class="activity-item"><div class="activity-top"><span>' + escapeHtml(msg) + '</span><span class="mono muted">' + escapeHtml(sha) + ' · ' + escapeHtml(formatRelative(date)) + '</span></div></li>';
         }).join('') + '</ul>'
       : '<p class="muted">Commit log unavailable right now.</p>';

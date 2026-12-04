@@ -61,6 +61,83 @@ async function fetchRest(url) {
   return res.json();
 }
 
+async function fetchRestSafe(url, fallback) {
+  try {
+    return await fetchRest(url);
+  } catch (e) {
+    return fallback;
+  }
+}
+
+function decodeBase64Utf8(b64) {
+  try {
+    return Buffer.from(String(b64 || ''), 'base64').toString('utf8');
+  } catch (e) {
+    return '';
+  }
+}
+
+function computeInsights(weeks, prs) {
+  const days = [];
+  for (const w of weeks) {
+    for (const d of w.contributionDays || []) {
+      days.push(d);
+    }
+  }
+
+  let longestStreak = 0;
+  let running = 0;
+  const weekdayTotals = [0, 0, 0, 0, 0, 0, 0];
+
+  for (const d of days) {
+    const count = Number(d.contributionCount || 0);
+    if (count > 0) {
+      running += 1;
+      if (running > longestStreak) longestStreak = running;
+      const dt = new Date(`${d.date}T00:00:00Z`);
+      if (!Number.isNaN(dt.getTime())) {
+        weekdayTotals[dt.getUTCDay()] += count;
+      }
+    } else {
+      running = 0;
+    }
+  }
+
+  let currentStreak = 0;
+  for (let i = days.length - 1; i >= 0; i -= 1) {
+    const count = Number(days[i].contributionCount || 0);
+    if (count > 0) {
+      currentStreak += 1;
+    } else if (i < days.length - 1) {
+      break;
+    }
+  }
+
+  const weekdayNames = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+  let bestDayIdx = 0;
+  for (let i = 1; i < 7; i += 1) {
+    if (weekdayTotals[i] > weekdayTotals[bestDayIdx]) bestDayIdx = i;
+  }
+
+  const externalRepos = new Set();
+  let mergedPrs = 0;
+  for (const pr of prs) {
+    if (pr.pull_request?.merged_at) mergedPrs += 1;
+    const repoName = (pr.repository_url || '').split('/repos/')[1] || '';
+    if (repoName && !repoName.toLowerCase().startsWith(`${username.toLowerCase()}/`)) {
+      externalRepos.add(repoName);
+    }
+  }
+
+  return {
+    currentStreak,
+    longestStreak,
+    mostActiveWeekday: weekdayNames[bestDayIdx],
+    mergedPrs,
+    externalReposCount: externalRepos.size
+  };
+}
+
 async function run() {
   const gqlRes = await fetch('https://api.github.com/graphql', {
     method: 'POST',
@@ -87,11 +164,78 @@ async function run() {
     throw new Error('Contribution calendar missing from response.');
   }
 
+  const weeks = calendar.weeks.map((week) => ({
+    contributionDays: week.contributionDays.map((day) => ({
+      date: day.date,
+      contributionCount: day.contributionCount,
+      level: levelMap[day.contributionLevel] ?? 0
+    }))
+  }));
+
+  const [profile, reposRaw, prsSearch, eventsRaw, gistsRaw] = await Promise.all([
+    fetchRest(`https://api.github.com/users/${username}`),
+    fetchRest(`https://api.github.com/users/${username}/repos?per_page=100&sort=pushed`),
+    fetchRest(`https://api.github.com/search/issues?q=author:${username}+type:pr+is:public&sort=created&order=desc&per_page=30`),
+    fetchRest(`https://api.github.com/users/${username}/events/public?per_page=30`),
+    fetchRestSafe(`https://api.github.com/users/${username}/gists?per_page=10`, [])
+  ]);
+
+  const langTotals = {};
+  const repoDetails = {};
+
+  for (const repo of reposRaw) {
+    if (!repo.fork && repo.languages_url) {
+      const langObj = await fetchRestSafe(repo.languages_url, {});
+      for (const [k, v] of Object.entries(langObj || {})) {
+        langTotals[k] = (langTotals[k] || 0) + Number(v || 0);
+      }
+    }
+
+    if (repo.name !== username) {
+      const base = `https://api.github.com/repos/${username}/${encodeURIComponent(repo.name)}`;
+      const [commits, readmeObj, releases] = await Promise.all([
+        fetchRestSafe(`${base}/commits?per_page=5`, []),
+        fetchRestSafe(`${base}/readme`, null),
+        fetchRestSafe(`${base}/releases?per_page=2`, [])
+      ]);
+
+      repoDetails[repo.name] = {
+        commits: Array.isArray(commits)
+          ? commits.map((c) => ({
+              sha: (c.sha || '').slice(0, 7),
+              message: (c.commit?.message || '').split('\n')[0],
+              date: c.commit?.author?.date || ''
+            }))
+          : [],
+        readme: readmeObj?.content ? decodeBase64Utf8(readmeObj.content).slice(0, 1500) : '',
+        releases: Array.isArray(releases)
+          ? releases.map((rel) => ({
+              tag_name: rel.tag_name || rel.name || 'Release',
+              html_url: rel.html_url
+            }))
+          : []
+      };
+    }
+  }
+
+  const prsList = (prsSearch.items || []).map((pr) => ({
+    title: pr.title,
+    repository_url: pr.repository_url,
+    state: pr.state,
+    created_at: pr.created_at,
+    html_url: pr.html_url,
+    pull_request: { merged_at: pr.pull_request?.merged_at || null }
+  }));
+
+  const insights = computeInsights(weeks, prsList);
+  const nowIso = new Date().toISOString();
+
   const contribOut = {
     username,
     source: 'github-graphql-actions',
-    generatedAt: new Date().toISOString(),
+    generatedAt: nowIso,
     totalContributions: calendar.totalContributions,
+    insights,
     stats: {
       publicRepos: user.publicRepos?.totalCount ?? null,
       privateRepos: user.repositories?.totalCount ?? null,
@@ -101,37 +245,11 @@ async function run() {
       issueContributions: col.totalIssueContributions ?? 0,
       repositoryContributions: col.totalRepositoryContributions ?? 0
     },
-    weeks: calendar.weeks.map((week) => ({
-      contributionDays: week.contributionDays.map((day) => ({
-        date: day.date,
-        contributionCount: day.contributionCount,
-        level: levelMap[day.contributionLevel] ?? 0
-      }))
-    }))
+    weeks
   };
 
-  const [profile, reposRaw, prsSearch, eventsRaw] = await Promise.all([
-    fetchRest(`https://api.github.com/users/${username}`),
-    fetchRest(`https://api.github.com/users/${username}/repos?per_page=100&sort=pushed`),
-    fetchRest(`https://api.github.com/search/issues?q=author:${username}+type:pr+is:public&sort=created&order=desc&per_page=30`),
-    fetchRest(`https://api.github.com/users/${username}/events/public?per_page=30`)
-  ]);
-
-  const langTotals = {};
-  for (const repo of reposRaw) {
-    if (!repo.fork && repo.languages_url) {
-      try {
-        const langObj = await fetchRest(repo.languages_url);
-        for (const [k, v] of Object.entries(langObj)) {
-          langTotals[k] = (langTotals[k] || 0) + Number(v || 0);
-        }
-      } catch (e) {
-      }
-    }
-  }
-
   const snapshotOut = {
-    generatedAt: new Date().toISOString(),
+    generatedAt: nowIso,
     profile: {
       login: profile.login,
       name: profile.name,
@@ -143,6 +261,7 @@ async function run() {
       location: profile.location,
       html_url: profile.html_url
     },
+    insights,
     languages: langTotals,
     repos: reposRaw.map((r) => ({
       name: r.name,
@@ -157,14 +276,17 @@ async function run() {
       homepage: r.homepage,
       fork: r.fork
     })),
-    prs: (prsSearch.items || []).map((pr) => ({
-      title: pr.title,
-      repository_url: pr.repository_url,
-      state: pr.state,
-      created_at: pr.created_at,
-      html_url: pr.html_url,
-      pull_request: { merged_at: pr.pull_request?.merged_at || null }
-    })),
+    repoDetails,
+    gists: Array.isArray(gistsRaw)
+      ? gistsRaw.map((g) => ({
+          id: g.id,
+          description: g.description || Object.keys(g.files || {})[0] || 'Code Snippet',
+          html_url: g.html_url,
+          updated_at: g.updated_at,
+          files: Object.keys(g.files || {})
+        }))
+      : [],
+    prs: prsList,
     events: (eventsRaw || []).slice(0, 25).map((ev) => ({
       id: ev.id,
       type: ev.type,
@@ -183,7 +305,22 @@ async function run() {
   fs.mkdirSync(dataDir, { recursive: true });
   fs.writeFileSync(path.join(dataDir, 'contributions.json'), `${JSON.stringify(contribOut, null, 2)}\n`, 'utf8');
   fs.writeFileSync(path.join(dataDir, 'github-fallback.json'), `${JSON.stringify(snapshotOut, null, 2)}\n`, 'utf8');
-  console.log(`Updated contributions.json (${contribOut.totalContributions}) & github-fallback.json (${snapshotOut.repos.length} repos).`);
+
+  const today = nowIso.slice(0, 10);
+  const sitemapPath = path.resolve(process.cwd(), 'sitemap.xml');
+  const urls = [
+    'https://shubham-sharma-06543.github.io/',
+    'https://shubham-sharma-06543.github.io/work.html',
+    'https://shubham-sharma-06543.github.io/about.html',
+    'https://shubham-sharma-06543.github.io/certificates.html',
+    'https://shubham-sharma-06543.github.io/contact.html'
+  ];
+  const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls
+    .map((u) => `  <url><loc>${u}</loc><lastmod>${today}</lastmod></url>`)
+    .join('\n')}\n</urlset>\n`;
+  fs.writeFileSync(sitemapPath, sitemapXml, 'utf8');
+
+  console.log(`Synced contributions (${contribOut.totalContributions}), repos (${snapshotOut.repos.length}), details (${Object.keys(repoDetails).length}), gists (${snapshotOut.gists.length}).`);
 }
 
 run().catch((err) => {

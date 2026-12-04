@@ -215,10 +215,31 @@
           navigator.clipboard?.writeText('shubham.ss06543@gmail.com');
           modal.close();
           showToast('Email copied: shubham.ss06543@gmail.com');
+        } else if (action === 'copy-url') {
+          navigator.clipboard?.writeText(window.location.href);
+          modal.close();
+          showToast('Page link copied');
         } else if (btn.tagName === 'A') {
           modal.close();
         }
       });
+
+      document.querySelectorAll('main section[aria-labelledby]').forEach(function (sec) {
+        const lblId = sec.getAttribute('aria-labelledby');
+        const heading = lblId ? document.getElementById(lblId) : null;
+        if (!heading) return;
+        const text = heading.textContent.trim();
+        if (!text) return;
+        const li = document.createElement('li');
+        li.setAttribute('data-cmd-label', 'section ' + escapeText(text));
+        li.innerHTML = '<a class="cmd-item" href="#' + escapeText(lblId) + '"><span>Section: ' + escapeText(text) + '</span><span class="kbd">Jump</span></a>';
+        list.appendChild(li);
+      });
+
+      const shareLi = document.createElement('li');
+      shareLi.setAttribute('data-cmd-label', 'copy link share portfolio url');
+      shareLi.innerHTML = '<button type="button" class="cmd-item" data-action="copy-url"><span>Copy Current Page URL</span><span class="kbd">Action</span></button>';
+      list.appendChild(shareLi);
 
       document.addEventListener('github:ready', function (e) {
         const repos = e.detail?.data?.repos || [];
