@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T03:23:41.321Z",
+  "generatedAt": "2026-12-04T03:28:51.970Z",
   "profile": {
     "login": "shubham-sharma-06543",
     "name": "Shubham Sharma",
@@ -10,6 +10,13 @@
     "bio": "Student & Programmer | Building things, learning every day.",
     "location": "India",
     "html_url": "https://github.com/shubham-sharma-06543"
+  },
+  "insights": {
+    "currentStreak": 3,
+    "longestStreak": 13,
+    "mostActiveWeekday": "Tuesday",
+    "mergedPrs": 18,
+    "externalReposCount": 2
   },
   "languages": {
     "HTML": 96283,
@@ -34,7 +41,7 @@
       ],
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-04T03:23:31Z",
+      "pushed_at": "2026-12-04T03:28:39Z",
       "html_url": "https://github.com/shubham-sharma-06543/shubham-sharma-06543.github.io",
       "homepage": "https://shubham-sharma-06543.github.io/",
       "fork": false
@@ -118,6 +125,175 @@
       "fork": false
     }
   ],
+  "repoDetails": {
+    "shubham-sharma-06543.github.io": {
+      "commits": [
+        {
+          "sha": "e5c192c",
+          "message": "feat: add automated repo details sync, streak insights, gists, and site-health CI",
+          "date": "2026-12-04T03:28:35Z"
+        },
+        {
+          "sha": "fbc981c",
+          "message": "chore: sync live GitHub stats and calendar",
+          "date": "2026-12-04T03:23:41Z"
+        },
+        {
+          "sha": "c58c965",
+          "message": "fix: eliminate GitHub 403 rate-limit errors with snapshot-first sync",
+          "date": "2026-12-04T03:23:27Z"
+        },
+        {
+          "sha": "3b541f2",
+          "message": "chore: update GitHub contribution calendar",
+          "date": "2026-12-04T03:19:13Z"
+        },
+        {
+          "sha": "0a762d4",
+          "message": "chore: optimize WhatsApp and social link preview meta tags",
+          "date": "2026-12-04T03:18:30Z"
+        }
+      ],
+      "readme": "# shubham-sharma-06543.github.io\n\nMy personal portfolio and project hub — built as a fast static site with semantic HTML, custom CSS, and modular Vanilla JavaScript.\n\nLive site: **[https://shubham-sharma-06543.github.io/](https://shubham-sharma-06543.github.io/)**\n\n## Why I built it this way\n\nI wanted a portfolio that stays up to date on its own without rebuilding or editing HTML every time I push new code. Instead of heavy frameworks or static boilerplate, the site pulls live data directly from GitHub on page load, caches it locally in the browser, and falls back cleanly to a daily-updated snapshot when offline or rate-limited.\n\n## What’s inside\n\n- **5 pages + custom 404** — Home (`index.html`), Work (`work.html`), About (`about.html`), Certificates (`certificates.html`), Contact (`contact.html`), and `404.html`\n- **Live GitHub integration** — Profile stats, repositories with conditional demo/topic metadata, authored pull requests (`is:merged`, `open`, external repos), and recent 30-day public events\n- **Custom SVG charts** — 16-week contribution velocity area graph, codebase language breakdown donut & bar, and a 52-week contribution heatmap with a modal breakdown by month\n- **Device-specific navigation** — Fixed bottom navigation dock on phones, compact top bar on tablets, and full desktop header with a `Ctrl+K` Command Palette that also searches live GitHub repos\n- **Light & Dark themes** — Persisted in `localStorage` with pre-paint initialization so switching pages never ",
+      "releases": []
+    },
+    "whatSnap": {
+      "commits": [
+        {
+          "sha": "2d03f1e",
+          "message": "Add an app lock with Windows Hello or a password and a Lock App shortcut",
+          "date": "2026-11-06T00:51:08Z"
+        },
+        {
+          "sha": "eb8341e",
+          "message": "Add a disclaimer about WhatsApp's terms and account bans to the readmes",
+          "date": "2026-11-05T17:03:58Z"
+        },
+        {
+          "sha": "8d0f913",
+          "message": "Add Verify security code and Send message history to the group member menu",
+          "date": "2026-11-05T12:21:18Z"
+        },
+        {
+          "sha": "21585f8",
+          "message": "Move group member actions into a WA Web style context menu in Group Info",
+          "date": "2026-11-05T12:09:29Z"
+        },
+        {
+          "sha": "71ea581",
+          "message": "Add a setting to read your own sent messages aloud",
+          "date": "2026-11-05T12:08:29Z"
+        }
+      ],
+      "readme": "# whatSnap\n\nwhatSnap is a lightweight, fast, and accessible WhatsApp client for Windows. It is designed to be completely usable with screen readers and the keyboard. It does not use a browser or WhatsApp Web in the background. It links to your phone as a WhatsApp companion device, the same way WhatsApp Web and WhatsApp for Windows do.\n\nwhatSnap is in development. Stable releases are on the Releases page, and each change to `master` also builds a new Development Build.\n\n## Disclaimer\n\nwhatSnap is an unofficial client. It is not made, supported, or endorsed by WhatsApp or Meta, and it is not affiliated with them in any way. WhatsApp is a trademark of its owner, and whatSnap uses the name only to say what service it connects to.\n\nUsing a third-party client may go against the WhatsApp Terms of Service. There is no promise that whatSnap will keep working, or that WhatsApp won't limit, suspend, or ban an account that uses it. This can happen at any time, without warning, and it is not something the whatSnap developers can undo.\n\nYou use whatSnap at your own risk. If you can't afford to lose your WhatsApp account, or the messages and media in it, don't use whatSnap with that account. The software comes as is, with no warranty of any kind. The authors and contributors of whatSnap are not responsible for anything that happens to your account, your data, or your device because you used it, including restrictions, bans, and lost messages. By using whatSnap, you accept these risks.\n\n## D",
+      "releases": []
+    },
+    "storemate": {
+      "commits": [
+        {
+          "sha": "5803367",
+          "message": "docs: add description.txt with GitHub repo bio options and topics",
+          "date": "2026-10-14T03:07:03Z"
+        },
+        {
+          "sha": "ec4cdc2",
+          "message": "docs: enrich README with CBSE CS project report details, accessibility note, and author profile",
+          "date": "2026-10-14T03:03:03Z"
+        },
+        {
+          "sha": "328314d",
+          "message": "Initial commit: Upgraded StoreMate retail & inventory management system",
+          "date": "2026-10-14T02:48:32Z"
+        }
+      ],
+      "readme": "# 🏪 StoreMate — Shop Management System\n\n[![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB.svg?style=flat&logo=python&logoColor=white)](https://www.python.org/)\n[![Database](https://img.shields.io/badge/MySQL-8.0%2B-4479A1.svg?style=flat&logo=mysql&logoColor=white)](https://www.mysql.com/)\n[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)\n[![GitHub Profile](https://img.shields.io/badge/Author-Shubham%20Sharma-blue?logo=github)](https://github.com/shubham-sharma-06543)\n[![CBSE CS 083](https://img.shields.io/badge/CBSE-Class%20XII%20CS%20(083)-green.svg)](README.md)\n\n**StoreMate** is a full-featured, accessible, terminal-based Retail Billing and Inventory Management System built with **Python** and **MySQL**.\n\nOriginally developed as my **Class XII Computer Science (Subject Code: 083)** practical project for the CBSE academic session **2025–2026** (under the mentorship of Pratibha Ma'am), this project has been upgraded into a production-grade Command-Line Point-of-Sale (POS) and inventory tracker for small-to-medium retail shops, stationery stores, and grocery marts.\n\n---\n\n## ♿ Developer's Note & Accessibility Philosophy\n\n> *\"Software should be built for clarity, logic, and universal access.\"*\n\nI am a visually impaired student developer and I work primarily with the assistance of a **screen reader** (such as NVDA). \n\nWhile many software projects rely heavily on visual canvases and graphical screenshots, graphical user interfaces often pr",
+      "releases": []
+    },
+    "evvdroid": {
+      "commits": [
+        {
+          "sha": "285c94b",
+          "message": "Add in-app dictionary management, emoji pronunciation, and speech settings (#7)",
+          "date": "2026-09-24T16:08:30Z"
+        },
+        {
+          "sha": "a587e26",
+          "message": "Bump to 0.2.0",
+          "date": "2026-09-17T22:14:57Z"
+        },
+        {
+          "sha": "3203984",
+          "message": "Add a preview language row to the settings screen",
+          "date": "2026-09-13T17:30:02Z"
+        },
+        {
+          "sha": "979cca3",
+          "message": "Add every language openevv has",
+          "date": "2026-09-13T17:25:12Z"
+        },
+        {
+          "sha": "3082295",
+          "message": "fix the pitch and rate sticking after an interruption (#5)",
+          "date": "2026-09-08T17:51:07Z"
+        }
+      ],
+      "readme": "# evvdroid\n\nEloquence as a text-to-speech engine for Android and Wear OS.\n\nThe speech comes from [openevv](https://github.com/Mudb0y/openevv), a C rebuild of IBM's Embedded ViaVoice. This repo cross-compiles that engine for Android, wraps it in JNI, and puts a `TextToSpeechService` around it. openevv is a submodule and is not edited in place.\n\n## Unofficial\n\nA hobby project. Nobody's product. Not from IBM, Nuance, Cerence, Google or the openevv project, and none of them have endorsed or reviewed it.\n\nIt is not a supported screen reader engine. If you set it as your TalkBack voice and it stops talking, you have to undo that yourself, so read \"Turning it off\" before you turn it on.\n\nNo warranty. See LICENSE, and read the part about language data before redistributing anything.\n\n## What works\n\n* Ten languages, which is every module openevv has: US and British English, Castilian and Mexican Spanish, French of France and of Canada, German, Italian, Polish and Japanese.\n* Eight preset voices: Reed, Shelley, Bobby, Rocko, Glen, Sandy, Grandma, Grandpa. Offered through the Android voice API, so they appear separately.\n* All eight voice parameters: speed, pitch, inflection, head size, roughness, breathiness, volume, gender.\n* Speech rate and pitch from the system settings.\n* Pronunciation dictionaries.\n* Android 6 and later. arm64-v8a, armeabi-v7a, x86_64.\n\n`app/src/androidTest` runs on a device. 82 checks.\n\n## Turning it on\n\nTalkBack settings, Text-to-speech settings, Preferred engin",
+      "releases": []
+    },
+    "file-transfer-system": {
+      "commits": [
+        {
+          "sha": "23ce009",
+          "message": "added readme.md file",
+          "date": "2026-05-02T08:54:24Z"
+        },
+        {
+          "sha": "a3dd5fe",
+          "message": "Initial version: basic file transfer system with Flask and Python",
+          "date": "2026-05-02T08:50:25Z"
+        },
+        {
+          "sha": "2f16b3d",
+          "message": "Initial commit",
+          "date": "2026-05-02T08:48:15Z"
+        }
+      ],
+      "readme": "# File Transfer System (Python)\n\nA simple file transfer system built using Python and Flask that allows users to send files over the internet using a generated link.\n\n## Features\n\n- Upload files through a web interface\n- Receive files directly on the system\n- Progress tracking during upload\n- Username-based file organization\n- Basic duplicate file handling\n\n## Tech Stack\n\n- Python (Flask)\n- HTML, CSS, JavaScript\n- Local file system storage\n\n## How It Works\n\n1. User generates a link\n2. Shares the link with another user\n3. The other user uploads the file\n4. File is received and stored on the system\n\n## Status\n\nThis is an initial version. Improvements and new features will be added in future updates.\n\n## Future Improvements\n\n- File size validation\n- Secure links\n- File expiry system\n- Better UI and performance",
+      "releases": []
+    },
+    "univercity-manajment-system": {
+      "commits": [
+        {
+          "sha": "2ec6f68",
+          "message": "corrected the student details state, changed family details, and added the global states",
+          "date": "2024-10-06T16:28:15Z"
+        },
+        {
+          "sha": "eb83d03",
+          "message": "Merge branch 'main' of https://github.com/divineDev-dotcom/univercity-manajment-system",
+          "date": "2024-10-05T13:16:56Z"
+        },
+        {
+          "sha": "3683bc6",
+          "message": "deleted UseAdmissionStates hook, added Admissioncontext for managing states globally",
+          "date": "2024-10-05T13:15:39Z"
+        },
+        {
+          "sha": "b951089",
+          "message": "Merge branch 'main' of https://github.com/divineDev-dotcom/univercity-manajment-system",
+          "date": "2024-10-04T12:15:20Z"
+        },
+        {
+          "sha": "dba117e",
+          "message": "Family Details Section (Work in Progress)",
+          "date": "2024-10-04T12:07:20Z"
+        }
+      ],
+      "readme": "# univercity-manajment-system\n final project for v.i developers full-stac web development course\n",
+      "releases": []
+    }
+  },
+  "gists": [],
   "prs": [
     {
       "title": "WIP: Rework reaction UI, quick reactions, settings, and accessibility (#61)",
