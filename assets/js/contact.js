@@ -8,7 +8,7 @@
   function calculateEstimate(type, features) {
     let weeksMin = 1;
     let weeksMax = 2;
-    if (type.includes('Full-Stack Web App') || type.includes('Desktop') || type.includes('Native Android')) {
+    if (type.includes('Full-Stack Web App') || type.includes('Desktop') || type.includes('Kotlin')) {
       weeksMin += 1;
       weeksMax += 2;
     }
