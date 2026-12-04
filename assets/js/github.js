@@ -543,6 +543,7 @@
         '</div>' +
         '<div class="repo-actions">' +
           '<a class="btn btn-secondary btn-sm" href="' + escapeHtml(repo.html_url) + '" target="_blank" rel="noopener noreferrer">Source Code</a>' +
+          '<button type="button" class="btn btn-ghost btn-sm" data-inspect-repo="' + escapeHtml(repo.name) + '">Inspect</button>' +
           demoBtn +
         '</div>' +
       '</article>'
@@ -891,6 +892,138 @@
     parseRepoName: parseRepoName,
     escapeHtml: escapeHtml
   };
+
+  function ensureRepoModal() {
+    let backdrop = document.getElementById('repo-inspector-modal');
+    if (backdrop) return backdrop;
+
+    backdrop = document.createElement('div');
+    backdrop.id = 'repo-inspector-modal';
+    backdrop.className = 'modal-backdrop';
+    backdrop.setAttribute('role', 'dialog');
+    backdrop.setAttribute('aria-modal', 'true');
+    backdrop.setAttribute('aria-labelledby', 'repo-modal-title');
+    backdrop.hidden = true;
+    backdrop.innerHTML =
+      '<div class="modal-dialog">' +
+        '<div class="modal-head">' +
+          '<div>' +
+            '<h2 id="repo-modal-title" style="font-size:1.25rem;">Repository Inspector</h2>' +
+            '<p id="repo-modal-sub" class="muted mono" style="font-size:0.82rem;"></p>' +
+          '</div>' +
+          '<button type="button" id="repo-modal-close" class="btn btn-ghost btn-sm" aria-label="Close repository inspector">Close</button>' +
+        '</div>' +
+        '<div id="repo-modal-body" style="display:grid;gap:14px;"></div>' +
+      '</div>';
+
+    document.body.appendChild(backdrop);
+    return backdrop;
+  }
+
+  function decodeBase64Utf8(b64) {
+    try {
+      const cleaned = String(b64 || '').replace(/\s+/g, '');
+      const binary = atob(cleaned);
+      const bytes = new Uint8Array(binary.length);
+      for (let i = 0; i < binary.length; i += 1) {
+        bytes[i] = binary.charCodeAt(i);
+      }
+      return new TextDecoder('utf-8').decode(bytes);
+    } catch (e) {
+      return '';
+    }
+  }
+
+  async function openRepoInspector(repoName, triggerEl) {
+    const backdrop = ensureRepoModal();
+    const titleEl = document.getElementById('repo-modal-title');
+    const subEl = document.getElementById('repo-modal-sub');
+    const bodyEl = document.getElementById('repo-modal-body');
+    const closeBtn = document.getElementById('repo-modal-close');
+
+    if (!backdrop._modalCtrl && window.PortfolioApp) {
+      backdrop._modalCtrl = window.PortfolioApp.setupModalFocus(backdrop);
+      if (closeBtn) closeBtn.addEventListener('click', backdrop._modalCtrl.close);
+    }
+
+    const repos = window.PortfolioGitHubData?.repos || [];
+    const repoMeta = repos.find(function (r) { return r.name === repoName; });
+
+    if (titleEl) titleEl.textContent = repoName;
+    if (subEl) subEl.textContent = USERNAME + '/' + repoName;
+    if (bodyEl) bodyEl.innerHTML = '<div class="skeleton" aria-hidden="true"></div><p class="muted">Fetching latest commits and README from GitHub...</p>';
+
+    if (backdrop._modalCtrl) {
+      backdrop._modalCtrl.open(triggerEl);
+    } else {
+      backdrop.hidden = false;
+    }
+
+    const cacheKey = 'shubham_repo_inspect_' + repoName;
+    let details = null;
+    try {
+      const cached = sessionStorage.getItem(cacheKey);
+      if (cached) details = JSON.parse(cached);
+    } catch (e) {
+    }
+
+    if (!details) {
+      const base = 'https://api.github.com/repos/' + USERNAME + '/' + encodeURIComponent(repoName);
+      const [commitsRes, readmeRes, releasesRes] = await Promise.allSettled([
+        fetchJson(base + '/commits?per_page=5'),
+        fetchJson(base + '/readme'),
+        fetchJson(base + '/releases?per_page=2')
+      ]);
+
+      details = {
+        commits: commitsRes.status === 'fulfilled' && Array.isArray(commitsRes.value) ? commitsRes.value : [],
+        readme: readmeRes.status === 'fulfilled' && readmeRes.value?.content ? decodeBase64Utf8(readmeRes.value.content) : '',
+        releases: releasesRes.status === 'fulfilled' && Array.isArray(releasesRes.value) ? releasesRes.value : []
+      };
+      try {
+        sessionStorage.setItem(cacheKey, JSON.stringify(details));
+      } catch (e) {
+      }
+    }
+
+    const commitsHtml = details.commits.length
+      ? '<ul class="activity-list">' + details.commits.map(function (c) {
+          const msg = (c.commit?.message || '').split('\n')[0];
+          const sha = (c.sha || '').slice(0, 7);
+          const date = c.commit?.author?.date || '';
+          return '<li class="activity-item"><div class="activity-top"><span>' + escapeHtml(msg) + '</span><span class="mono muted">' + escapeHtml(sha) + ' · ' + escapeHtml(formatRelative(date)) + '</span></div></li>';
+        }).join('') + '</ul>'
+      : '<p class="muted">Commit log unavailable right now.</p>';
+
+    const releasesHtml = details.releases.length
+      ? '<div><h3 style="font-size:0.96rem;margin-bottom:8px;">Releases</h3><div class="tag-row">' + details.releases.map(function (rel) {
+          return '<a class="btn btn-secondary btn-sm" href="' + escapeHtml(rel.html_url) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(rel.tag_name || rel.name || 'Release') + '</a>';
+        }).join('') + '</div></div>'
+      : '';
+
+    const readmeSnippet = details.readme
+      ? details.readme.slice(0, 1100) + (details.readme.length > 1100 ? '\n...' : '')
+      : (repoMeta?.description || 'No README available for this repository.');
+
+    if (bodyEl) {
+      bodyEl.innerHTML =
+        (repoMeta?.description ? '<p class="muted">' + escapeHtml(repoMeta.description) + '</p>' : '') +
+        releasesHtml +
+        '<div><h3 style="font-size:0.96rem;margin-bottom:8px;">Recent Commits</h3>' + commitsHtml + '</div>' +
+        '<div><h3 style="font-size:0.96rem;margin-bottom:8px;">README Preview</h3><pre class="telemetry-cell mono" style="white-space:pre-wrap;font-size:0.78rem;max-height:220px;overflow-y:auto;border:1px solid var(--border);border-radius:var(--radius-md);margin:0;">' + escapeHtml(readmeSnippet) + '</pre></div>' +
+        '<div class="repo-actions">' +
+          '<a class="btn btn-primary btn-sm" href="' + escapeHtml(repoMeta?.html_url || ('https://github.com/' + USERNAME + '/' + repoName)) + '" target="_blank" rel="noopener noreferrer">Open on GitHub</a>' +
+          (isValidHttpUrl(repoMeta?.homepage) ? '<a class="btn btn-secondary btn-sm" href="' + escapeHtml(normalizeUrl(repoMeta.homepage)) + '" target="_blank" rel="noopener noreferrer">Live Demo</a>' : '') +
+        '</div>';
+    }
+  }
+
+  document.addEventListener('click', function (e) {
+    const btn = e.target.closest('[data-inspect-repo]');
+    if (!btn) return;
+    const repoName = btn.getAttribute('data-inspect-repo');
+    if (repoName) openRepoInspector(repoName, btn);
+  });
 
   document.addEventListener('DOMContentLoaded', initGitHubSections);
 })();

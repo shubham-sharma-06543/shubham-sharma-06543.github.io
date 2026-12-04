@@ -15,7 +15,9 @@
   <meta property="og:title" content="Contact &amp; Hire — Shubham Sharma">
   <meta property="og:description" content="Message Shubham Sharma directly on Instagram, Telegram, or Email to build your website or web app.">
   <meta property="og:type" content="website">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="https://shubham-sharma-06543.github.io/assets/images/og-banner.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://shubham-sharma-06543.github.io/assets/images/og-banner.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -150,7 +152,19 @@
             </div>
 
             <div>
-              <label for="brief-timeline" style="display:block;font-weight:600;margin-bottom:6px;">Timeline</label>
+              <span style="display:block;font-weight:600;margin-bottom:8px;">Needed Features (auto-estimates timeline)</span>
+              <div class="scope-checks">
+                <label class="check-pill"><input type="checkbox" name="brief-feature" value="Custom Design &amp; Mobile UI" checked><span>Custom UI</span></label>
+                <label class="check-pill"><input type="checkbox" name="brief-feature" value="Admin Dashboard"><span>Admin Panel</span></label>
+                <label class="check-pill"><input type="checkbox" name="brief-feature" value="User Login &amp; Roles"><span>Login / Auth</span></label>
+                <label class="check-pill"><input type="checkbox" name="brief-feature" value="Database &amp; APIs"><span>Database &amp; API</span></label>
+                <label class="check-pill"><input type="checkbox" name="brief-feature" value="Server, Domain &amp; SSL"><span>Server &amp; SSL</span></label>
+              </div>
+              <p id="brief-estimate" class="pill pill-accent mono" style="margin-top:10px;width:fit-content;" aria-live="polite">Estimated delivery: 1–2 weeks</p>
+            </div>
+
+            <div>
+              <label for="brief-timeline" style="display:block;font-weight:600;margin-bottom:6px;">Your Target Timeline</label>
               <select id="brief-timeline" class="select">
                 <option value="Urgent (1–2 weeks)">Urgent (1–2 weeks)</option>
                 <option value="Standard (2–4 weeks)">Standard (2–4 weeks)</option>

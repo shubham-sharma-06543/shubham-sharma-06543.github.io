@@ -300,6 +300,44 @@
     }
   }
 
+  function initPlatformTabs() {
+    const tablist = document.getElementById('platform-tablist');
+    if (!tablist) return;
+    const tabs = Array.from(tablist.querySelectorAll('[role="tab"]'));
+
+    function activate(tab) {
+      tabs.forEach(function (t) {
+        const selected = t === tab;
+        t.setAttribute('aria-selected', String(selected));
+        t.setAttribute('tabindex', selected ? '0' : '-1');
+        const panelId = t.getAttribute('aria-controls');
+        const panel = panelId ? document.getElementById(panelId) : null;
+        if (panel) panel.hidden = !selected;
+      });
+    }
+
+    tablist.addEventListener('click', function (e) {
+      const tab = e.target.closest('[role="tab"]');
+      if (tab) activate(tab);
+    });
+
+    tablist.addEventListener('keydown', function (e) {
+      const idx = tabs.indexOf(document.activeElement);
+      if (idx === -1) return;
+      if (e.key === 'ArrowRight') {
+        e.preventDefault();
+        const next = tabs[(idx + 1) % tabs.length];
+        activate(next);
+        next.focus();
+      } else if (e.key === 'ArrowLeft') {
+        e.preventDefault();
+        const prev = tabs[(idx - 1 + tabs.length) % tabs.length];
+        activate(prev);
+        prev.focus();
+      }
+    });
+  }
+
   window.PortfolioApp = {
     announce: announce,
     showToast: showToast,
@@ -311,6 +349,7 @@
     initCommandPalette();
     initCopyButtons();
     initSpotlightCells();
+    initPlatformTabs();
     initAnimations();
   });
 })();
