@@ -103,7 +103,7 @@
         refreshBtn.textContent = 'Syncing...';
         const bundle = await window.PortfolioGitHub.fetchLiveBundle(true);
         currentData = bundle.data;
-        const calendar = await window.PortfolioGitHub.fetchContributionCalendar(currentData.events, currentData.prs);
+        const calendar = await window.PortfolioGitHub.fetchContributionCalendar(currentData.events, currentData.prs, true);
         window.PortfolioCalendarData = calendar;
         window.PortfolioGitHub.renderProfile(currentData.profile, bundle.source, calendar, currentData.prs);
         updateCountsAndRenderRepos();

@@ -2,11 +2,14 @@ name: Update GitHub Contribution Calendar
 
 on:
   schedule:
-    - cron: "15 0 * * *"
+    - cron: "15 */6 * * *"
   workflow_dispatch:
   push:
     branches:
       - main
+    paths-ignore:
+      - "assets/data/contributions.json"
+      - "assets/data/github-fallback.json"
 
 permissions:
   contents: write
@@ -21,23 +24,23 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: "20"
+          node-version: "24"
 
-      - name: Fetch contribution calendar and private counts
+      - name: Fetch contribution calendar and GitHub snapshot
         env:
           GH_PROFILE_TOKEN: ${{ secrets.GH_PROFILE_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: shubham-sharma-06543
         run: node scripts/fetch-contributions.mjs
 
-      - name: Commit updated calendar JSON
+      - name: Commit updated GitHub data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add assets/data/contributions.json
+          git add assets/data/contributions.json assets/data/github-fallback.json
           if git diff --cached --quiet; then
             echo "No changes to commit."
           else
-            git commit -m "chore: update GitHub contribution calendar"
+            git commit -m "chore: sync live GitHub stats and calendar"
             git push
           fi

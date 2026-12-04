@@ -1,7 +1,9 @@
 (function () {
   const USERNAME = 'shubham-sharma-06543';
-  const CACHE_KEY = 'shubham_gh_cache_v2';
+  const CACHE_KEY = 'shubham_gh_cache_v3';
+  const RATELIMIT_KEY = 'shubham_gh_ratelimit_until';
   const CACHE_TTL_MS = 15 * 60 * 1000;
+  const SNAPSHOT_FRESH_MS = 12 * 60 * 60 * 1000;
 
   const LANG_COLORS = {
     JavaScript: '#f1e05a',
@@ -158,12 +160,37 @@
     }
   }
 
+  function isRateLimited() {
+    try {
+      const until = Number(localStorage.getItem(RATELIMIT_KEY) || 0);
+      return until > Date.now();
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function markRateLimited() {
+    try {
+      localStorage.setItem(RATELIMIT_KEY, String(Date.now() + 30 * 60 * 1000));
+    } catch (e) {
+    }
+  }
+
+  function isFreshIso(iso, maxAgeMs) {
+    if (!iso) return false;
+    const t = Date.parse(iso);
+    return !Number.isNaN(t) && (Date.now() - t) < maxAgeMs;
+  }
+
   async function fetchJson(url) {
     const opts = { headers: { Accept: 'application/vnd.github+json' } };
     if (typeof AbortSignal !== 'undefined' && typeof AbortSignal.timeout === 'function') {
       opts.signal = AbortSignal.timeout(8000);
     }
     const res = await fetch(url, opts);
+    if (res.status === 403 || res.status === 429) {
+      markRateLimited();
+    }
     if (!res.ok) throw new Error('HTTP ' + res.status);
     return res.json();
   }
@@ -174,7 +201,7 @@
       if (res.ok) return await res.json();
     } catch (e) {
     }
-    return FALLBACK_INLINE;
+    return null;
   }
 
   async function fetchLanguagesMap(repos) {
@@ -198,6 +225,16 @@
       if (cached) return { data: cached, source: 'cached' };
     }
 
+    const snapshot = await loadFallbackSnapshot();
+    if (!forceRefresh && snapshot && isFreshIso(snapshot.generatedAt, SNAPSHOT_FRESH_MS)) {
+      writeCache(snapshot);
+      return { data: snapshot, source: 'synced' };
+    }
+
+    if (isRateLimited()) {
+      return { data: snapshot || FALLBACK_INLINE, source: 'snapshot' };
+    }
+
     try {
       const results = await Promise.all([
         fetchJson('https://api.github.com/users/' + USERNAME),
@@ -214,13 +251,12 @@
         repos: repos,
         prs: Array.isArray(results[2]?.items) ? results[2].items : [],
         events: Array.isArray(results[3]) ? results[3] : [],
-        languages: languages
+        languages: Object.keys(languages).length ? languages : (snapshot?.languages || FALLBACK_INLINE.languages)
       };
       writeCache(data);
       return { data: data, source: 'live' };
     } catch (err) {
-      const fallback = await loadFallbackSnapshot();
-      return { data: fallback, source: 'snapshot' };
+      return { data: snapshot || FALLBACK_INLINE, source: 'snapshot' };
     }
   }
 
@@ -248,12 +284,16 @@
     };
   }
 
-  async function fetchContributionCalendar(events, prs) {
+  async function fetchContributionCalendar(events, prs, forceRefresh) {
     let localCal = null;
     try {
       const res = await fetch('assets/data/contributions.json');
       if (res.ok) localCal = await res.json();
     } catch (e) {
+    }
+
+    if (!forceRefresh && localCal && Array.isArray(localCal.weeks) && isFreshIso(localCal.generatedAt, SNAPSHOT_FRESH_MS)) {
+      return localCal;
     }
 
     try {
@@ -404,7 +444,7 @@
           privateLine +
           '<div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">' +
             '<a class="btn btn-secondary btn-sm" href="' + url + '" target="_blank" rel="noopener noreferrer">Open GitHub Profile</a>' +
-            '<span class="pill pill-accent mono">' + (source === 'live' ? 'Live GitHub API' : source === 'cached' ? 'Live Cached' : 'Synced Snapshot') + '</span>' +
+            '<span class="pill pill-accent mono">' + (source === 'live' ? 'Live GitHub API' : source === 'synced' ? 'Auto-Synced' : source === 'cached' ? 'Live Cached' : 'Synced Snapshot') + '</span>' +
           '</div>' +
         '</div>';
     });
@@ -968,21 +1008,27 @@
     }
 
     if (!details) {
-      const base = 'https://api.github.com/repos/' + USERNAME + '/' + encodeURIComponent(repoName);
-      const [commitsRes, readmeRes, releasesRes] = await Promise.allSettled([
-        fetchJson(base + '/commits?per_page=5'),
-        fetchJson(base + '/readme'),
-        fetchJson(base + '/releases?per_page=2')
-      ]);
+      if (isRateLimited()) {
+        details = { commits: [], readme: '', releases: [] };
+      } else {
+        const base = 'https://api.github.com/repos/' + USERNAME + '/' + encodeURIComponent(repoName);
+        const [commitsRes, readmeRes, releasesRes] = await Promise.allSettled([
+          fetchJson(base + '/commits?per_page=5'),
+          fetchJson(base + '/readme'),
+          fetchJson(base + '/releases?per_page=2')
+        ]);
 
-      details = {
-        commits: commitsRes.status === 'fulfilled' && Array.isArray(commitsRes.value) ? commitsRes.value : [],
-        readme: readmeRes.status === 'fulfilled' && readmeRes.value?.content ? decodeBase64Utf8(readmeRes.value.content) : '',
-        releases: releasesRes.status === 'fulfilled' && Array.isArray(releasesRes.value) ? releasesRes.value : []
-      };
-      try {
-        sessionStorage.setItem(cacheKey, JSON.stringify(details));
-      } catch (e) {
+        details = {
+          commits: commitsRes.status === 'fulfilled' && Array.isArray(commitsRes.value) ? commitsRes.value : [],
+          readme: readmeRes.status === 'fulfilled' && readmeRes.value?.content ? decodeBase64Utf8(readmeRes.value.content) : '',
+          releases: releasesRes.status === 'fulfilled' && Array.isArray(releasesRes.value) ? releasesRes.value : []
+        };
+        if (details.commits.length || details.readme) {
+          try {
+            sessionStorage.setItem(cacheKey, JSON.stringify(details));
+          } catch (e) {
+          }
+        }
       }
     }
 
