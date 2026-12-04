@@ -1,0 +1,57 @@
+{
+  "updatedAt": "2026-12-04",
+  "items": [
+    {
+      "id": "divyaability-tech-lead",
+      "title": "Digital Technology Lead — Web Platforms & Servers",
+      "issuer": "DivyaAbility Foundation (divyaability.org)",
+      "category": "leadership",
+      "date": "2025 — Present",
+      "status": "Active Role",
+      "credentialRef": "Public Website, LMS, CMS, Booking Portal & Server Setup",
+      "repoUrl": "https://divyaability.org",
+      "image": "assets/images/platform-workspace.jpg",
+      "summary": "Led front-end design, PHP and MySQL back-end development, database design, and deployment for the public website, learning platform, content management, and scribe booking—and prepared a full-stack web development curriculum from first HTML pages to APIs and deployment.",
+      "skills": ["PHP", "MySQL", "LMS & CMS", "Booking Systems", "Server Deployment"]
+    },
+    {
+      "id": "fullstack-curriculum-author",
+      "title": "Full-Stack Web Development Curriculum",
+      "issuer": "DivyaAbility Foundation",
+      "category": "curriculum",
+      "date": "2025 — Present",
+      "status": "Curriculum Author",
+      "credentialRef": "End-to-End Web Development Syllabus",
+      "repoUrl": "https://divyaability.org",
+      "image": "assets/images/curriculum-study.jpg",
+      "summary": "Prepared a structured full-stack web development curriculum taking beginners from building their first web pages to working with APIs and deploying applications.",
+      "skills": ["HTML & CSS", "JavaScript", "APIs", "Backend & Databases", "Deployment"]
+    },
+    {
+      "id": "whatsnap-oss-contributor",
+      "title": "Open-Source Desktop UI & Core Features Contributor",
+      "issuer": "GitHub — aryanchoudharypro/whatSnap",
+      "category": "opensource",
+      "date": "2026",
+      "status": "12+ Merged PRs",
+      "credentialRef": "Public Merged Pull Requests on GitHub",
+      "repoUrl": "https://github.com/search?q=author%3Ashubham-sharma-06543+type%3Apr+is%3Amerged",
+      "image": "",
+      "summary": "Redesigned top menus, settings sidebar, chat privacy controls, and scheduled messaging flows with fast keyboard navigation in a native Windows desktop app.",
+      "skills": ["Desktop UI", "Keyboard Workflows", "State Management", "Open Source"]
+    },
+    {
+      "id": "arsd-du-ba-polsci",
+      "title": "B.A. (Hons.) Political Science",
+      "issuer": "Atma Ram Sanatan Dharma College, University of Delhi",
+      "category": "academic",
+      "date": "Ongoing",
+      "status": "Pursuing",
+      "credentialRef": "Undergraduate Degree Program",
+      "repoUrl": "",
+      "image": "",
+      "summary": "Studying governance, public institutions, and analytical writing alongside full-stack web development and freelance client projects.",
+      "skills": ["Research", "Communication", "Project Management"]
+    }
+  ]
+}

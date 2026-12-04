@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page Not Found — Shubham Sharma</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#07090c">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <script>try{if(localStorage.getItem('shubham_portfolio_theme')==='light'){document.documentElement.setAttribute('data-theme','light');document.querySelector('meta[name="theme-color"]').setAttribute('content','#f6f3ec');}}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div id="sr-announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">SS</span>
+        <span class="brand-text">
+          <span class="brand-name">Shubham Sharma</span>
+          <span class="brand-role">Full-Stack Web Developer</span>
+        </span>
+      </a>
+      <button type="button" id="theme-toggle" class="icon-btn" aria-pressed="false" aria-label="Switch to light theme">
+        <span class="theme-label">Light</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="container section" style="min-height:60vh;display:grid;place-items:center;">
+      <div class="card" style="max-width:540px;width:100%;text-align:center;display:grid;gap:14px;padding:32px;">
+        <span class="eyebrow" style="justify-content:center;">404 · Not Found</span>
+        <h1>This page isn’t <span class="serif-accent">here</span>.</h1>
+        <p class="muted">The link may have moved or been mistyped. Jump back to the homepage or explore my projects.</p>
+        <div class="hero-actions" style="justify-content:center;">
+          <a class="btn btn-primary" href="index.html">Go to Home</a>
+          <a class="btn btn-secondary" href="work.html">View Work</a>
+          <a class="btn btn-ghost" href="contact.html">Contact</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="app-toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

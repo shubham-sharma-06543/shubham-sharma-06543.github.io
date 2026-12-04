@@ -1,0 +1,746 @@
+﻿{
+    "generatedAt":  "2026-12-04T01:26:27Z",
+    "profile":  {
+                    "public_repos":  6,
+                    "followers":  6,
+                    "avatar_url":  "https://avatars.githubusercontent.com/u/166599656?v=4",
+                    "bio":  "Student \u0026 Programmer | Building things, learning every day.",
+                    "name":  "Shubham Sharma",
+                    "following":  4,
+                    "location":  "India",
+                    "login":  "shubham-sharma-06543",
+                    "html_url":  "https://github.com/shubham-sharma-06543"
+                },
+    "languages":  {
+                      "HTML":  6090,
+                      "JavaScript":  117935,
+                      "CSS":  3957,
+                      "Python":  47644
+                  },
+    "repos":  [
+                  {
+                      "forks_count":  0,
+                      "description":  "My GitHub profile README",
+                      "html_url":  "https://github.com/shubham-sharma-06543/shubham-sharma-06543",
+                      "topics":  [
+
+                                 ],
+                      "stargazers_count":  0,
+                      "languages_url":  "https://api.github.com/repos/shubham-sharma-06543/shubham-sharma-06543/languages",
+                      "name":  "shubham-sharma-06543",
+                      "homepage":  "",
+                      "fork":  false,
+                      "language":  null,
+                      "pushed_at":  "2026-09-26T17:07:03Z"
+                  },
+                  {
+                      "forks_count":  0,
+                      "description":  "A native, blazing fast, whatsapp client for windows. ",
+                      "html_url":  "https://github.com/shubham-sharma-06543/whatSnap",
+                      "topics":  [
+
+                                 ],
+                      "stargazers_count":  0,
+                      "languages_url":  "https://api.github.com/repos/shubham-sharma-06543/whatSnap/languages",
+                      "name":  "whatSnap",
+                      "homepage":  null,
+                      "fork":  true,
+                      "language":  null,
+                      "pushed_at":  "2026-12-03T06:35:46Z"
+                  },
+                  {
+                      "forks_count":  0,
+                      "description":  "An accessible, terminal-based retail POS \u0026 inventory management system built with Python and MySQL, featuring cart billing, automated GST, and sales analytics.",
+                      "html_url":  "https://github.com/shubham-sharma-06543/storemate",
+                      "topics":  [
+
+                                 ],
+                      "stargazers_count":  0,
+                      "languages_url":  "https://api.github.com/repos/shubham-sharma-06543/storemate/languages",
+                      "name":  "storemate",
+                      "homepage":  null,
+                      "fork":  false,
+                      "language":  "Python",
+                      "pushed_at":  "2026-10-14T03:09:45Z"
+                  },
+                  {
+                      "forks_count":  0,
+                      "description":  "Eloquence text-to-speech engine for Android and Wear OS, built on openevv",
+                      "html_url":  "https://github.com/shubham-sharma-06543/evvdroid",
+                      "topics":  [
+
+                                 ],
+                      "stargazers_count":  0,
+                      "languages_url":  "https://api.github.com/repos/shubham-sharma-06543/evvdroid/languages",
+                      "name":  "evvdroid",
+                      "homepage":  null,
+                      "fork":  true,
+                      "language":  null,
+                      "pushed_at":  "2026-10-12T16:13:21Z"
+                  },
+                  {
+                      "forks_count":  0,
+                      "description":  "final project for v.i developers full-stac web development course",
+                      "html_url":  "https://github.com/shubham-sharma-06543/univercity-manajment-system",
+                      "topics":  [
+
+                                 ],
+                      "stargazers_count":  0,
+                      "languages_url":  "https://api.github.com/repos/shubham-sharma-06543/univercity-manajment-system/languages",
+                      "name":  "univercity-manajment-system",
+                      "homepage":  "",
+                      "fork":  false,
+                      "language":  null,
+                      "pushed_at":  "2024-10-06T16:28:36Z"
+                  },
+                  {
+                      "forks_count":  0,
+                      "description":  "A file transfer system built with Python and Flask that allows users to send files over the internet using secure link-based uploads.",
+                      "html_url":  "https://github.com/shubham-sharma-06543/file-transfer-system",
+                      "topics":  [
+
+                                 ],
+                      "stargazers_count":  0,
+                      "languages_url":  "https://api.github.com/repos/shubham-sharma-06543/file-transfer-system/languages",
+                      "name":  "file-transfer-system",
+                      "homepage":  null,
+                      "fork":  false,
+                      "language":  "HTML",
+                      "pushed_at":  "2026-05-02T08:54:32Z"
+                  }
+              ],
+    "prs":  [
+                {
+                    "html_url":  "https://github.com/aryanchoudharypro/whatSnap/pull/78",
+                    "repository_url":  "https://api.github.com/repos/aryanchoudharypro/whatSnap",
+                    "pull_request":  {
+                                         "merged_at":  null
+                                     },
+                    "created_at":  "2026-12-03T06:36:29Z",
+                    "state":  "open",
+                    "title":  "WIP: Rework reaction UI, quick reactions, settings, and accessibility (#61)"
+                },
+                {
+                    "html_url":  "https://github.com/aryanchoudharypro/whatSnap/pull/72",
+                    "repository_url":  "https://api.github.com/repos/aryanchoudharypro/whatSnap",
+                    "pull_request":  {
+                                         "merged_at":  null
+                                     },
+                    "created_at":  "2026-12-02T04:56:07Z",
+                    "state":  "closed",
+                    "title":  "Rework Calls tab, filters, dialogs, and accessibility"
+                },
+                {
+                    "html_url":  "https://github.com/aryanchoudharypro/whatSnap/pull/58",
+                    "repository_url":  "https://api.github.com/repos/aryanchoudharypro/whatSnap",
+                    "pull_request":  {
+                                         "merged_at":  "2026-11-29T16:50:30Z"
+                                     },
+                    "created_at":  "2026-11-29T16:25:58Z",
+                    "state":  "closed",
+                    "title":  "Fix Chats tab bugs and New Chat status display"
+                },
+                {
+                    "html_url":  "https://github.com/aryanchoudharypro/whatSnap/pull/57",
+                    "repository_url":  "https://api.github.com/repos/aryanchoudharypro/whatSnap",
+                    "pull_request":  {
+                                         "merged_at":  "2026-11-29T16:24:14Z"
+                                     },
+                    "created_at":  "2026-11-29T16:13:24Z",
+                    "state":  "closed",
+                    "title":  "Fix Account \u0026 Profile tab bugs and phone field focus"
+                },
+                {
+                    "html_url":  "https://github.com/aryanchoudharypro/whatSnap/pull/56",
+                    "repository_url":  "https://api.github.com/repos/aryanchoudharypro/whatSnap",
+                    "pull_request":  {
+                                         "merged_at":  "2026-11-29T16:06:38Z"
+                                     },
+                    "created_at":  "2026-11-29T15:55:32Z",
+                    "state":  "closed",
+                    "title":  "Fix blocked contacts count and Privacy tab bugs"
+                },
+                {
+                    "html_url":  "https://github.com/aryanchoudharypro/whatSnap/pull/52",
+                    "repository_url":  "https://api.github.com/repos/aryanchoudharypro/whatSnap",
+                    "pull_request":  {
+                                         "merged_at":  "2026-11-29T09:16:07Z"
+                                     },
+                    "created_at":  "2026-11-29T05:35:40Z",
+                    "state":  "closed",
+                    "title":  "Rework Settings around a sidebar and dedicated pages"
+                },
+                {
+                    "html_url":  "https://github.com/aryanchoudharypro/whatSnap/pull/50",
+                    "repository_url":  "https://api.github.com/repos/aryanchoudharypro/whatSnap",
+                    "pull_request":  {
+                                         "merged_at":  "2026-11-28T18:18:33Z"
+                                     },
+                    "created_at":  "2026-11-28T15:19:59Z",
+                    "state":  "closed",
+                    "title":  "Redesign top menu bar: accessible flat menus with contextual dynamic actions"
+                },
+                {
+                    "html_url":  "https://github.com/aryanchoudharypro/whatSnap/pull/48",
+                    "repository_url":  "https://api.github.com/repos/aryanchoudharypro/whatSnap",
+                    "pull_request":  {
+                                         "merged_at":  "2026-11-28T14:16:39Z"
+                                     },
+                    "created_at":  "2026-11-28T07:46:30Z",
+                    "state":  "closed",
+                    "title":  "Modernize chat flow, overflow menus, and contact/group info dialogs"
+                },
+                {
+                    "html_url":  "https://github.com/aryanchoudharypro/whatSnap/pull/47",
+                    "repository_url":  "https://api.github.com/repos/aryanchoudharypro/whatSnap",
+                    "pull_request":  {
+                                         "merged_at":  "2026-11-28T15:49:32Z"
+                                     },
+                    "created_at":  "2026-11-27T20:26:52Z",
+                    "state":  "closed",
+                    "title":  "Redesign New Chat with debounced search, unsaved number lookup, privacy controls, and 1000+ contact optimizations"
+                },
+                {
+                    "html_url":  "https://github.com/aryanchoudharypro/whatSnap/pull/46",
+                    "repository_url":  "https://api.github.com/repos/aryanchoudharypro/whatSnap",
+                    "pull_request":  {
+                                         "merged_at":  "2026-11-28T13:54:19Z"
+                                     },
+                    "created_at":  "2026-11-27T18:51:46Z",
+                    "state":  "closed",
+                    "title":  "Add accessible confirmation dialog before enabling sidebar locked chats button override"
+                },
+                {
+                    "html_url":  "https://github.com/aryanchoudharypro/whatSnap/pull/45",
+                    "repository_url":  "https://api.github.com/repos/aryanchoudharypro/whatSnap",
+                    "pull_request":  {
+                                         "merged_at":  "2026-11-27T18:41:43Z"
+                                     },
+                    "created_at":  "2026-11-27T17:23:03Z",
+                    "state":  "closed",
+                    "title":  "Fix locked chats: LID/PN twin address resolution, sidebar toggle setting, and forwarding/media pre-send authentication"
+                },
+                {
+                    "html_url":  "https://github.com/aryanchoudharypro/whatSnap/pull/43",
+                    "repository_url":  "https://api.github.com/repos/aryanchoudharypro/whatSnap",
+                    "pull_request":  {
+                                         "merged_at":  "2026-11-27T14:16:09Z"
+                                     },
+                    "created_at":  "2026-11-27T14:04:07Z",
+                    "state":  "closed",
+                    "title":  "Align block chats behavior with WhatsApp Web and fix locked chat isolation"
+                },
+                {
+                    "html_url":  "https://github.com/aryanchoudharypro/whatSnap/pull/42",
+                    "repository_url":  "https://api.github.com/repos/aryanchoudharypro/whatSnap",
+                    "pull_request":  {
+                                         "merged_at":  "2026-11-27T10:24:40Z"
+                                     },
+                    "created_at":  "2026-11-27T09:18:35Z",
+                    "state":  "closed",
+                    "title":  "Align locked chat recipients for sharing and forwarding"
+                },
+                {
+                    "html_url":  "https://github.com/aryanchoudharypro/whatSnap/pull/40",
+                    "repository_url":  "https://api.github.com/repos/aryanchoudharypro/whatSnap",
+                    "pull_request":  {
+                                         "merged_at":  null
+                                     },
+                    "created_at":  "2026-11-24T05:57:35Z",
+                    "state":  "closed",
+                    "title":  "Redesign locked chats flow, fix backend panics and improve NVDA accessibility"
+                },
+                {
+                    "html_url":  "https://github.com/aryanchoudharypro/whatSnap/pull/31",
+                    "repository_url":  "https://api.github.com/repos/aryanchoudharypro/whatSnap",
+                    "pull_request":  {
+                                         "merged_at":  "2026-11-22T15:48:17Z"
+                                     },
+                    "created_at":  "2026-11-14T05:38:33Z",
+                    "state":  "closed",
+                    "title":  "Fix chat block/unblock state synchronization and history notices"
+                },
+                {
+                    "html_url":  "https://github.com/aryanchoudharypro/whatSnap/pull/23",
+                    "repository_url":  "https://api.github.com/repos/aryanchoudharypro/whatSnap",
+                    "pull_request":  {
+                                         "merged_at":  null
+                                     },
+                    "created_at":  "2026-11-12T07:40:58Z",
+                    "state":  "closed",
+                    "title":  "Fix group call title and status bugs, and add missing group call controls"
+                },
+                {
+                    "html_url":  "https://github.com/aryanchoudharypro/whatSnap/pull/19",
+                    "repository_url":  "https://api.github.com/repos/aryanchoudharypro/whatSnap",
+                    "pull_request":  {
+                                         "merged_at":  "2026-11-10T15:36:28Z"
+                                     },
+                    "created_at":  "2026-11-10T07:39:32Z",
+                    "state":  "closed",
+                    "title":  "Fix scheduled message crash, preserve unsent drafts, and improve UI"
+                },
+                {
+                    "html_url":  "https://github.com/aryanchoudharypro/whatSnap/pull/17",
+                    "repository_url":  "https://api.github.com/repos/aryanchoudharypro/whatSnap",
+                    "pull_request":  {
+                                         "merged_at":  null
+                                     },
+                    "created_at":  "2026-11-09T09:10:45Z",
+                    "state":  "closed",
+                    "title":  "Improve update check flow, accessibility, and reliability"
+                },
+                {
+                    "html_url":  "https://github.com/aryanchoudharypro/whatSnap/pull/16",
+                    "repository_url":  "https://api.github.com/repos/aryanchoudharypro/whatSnap",
+                    "pull_request":  {
+                                         "merged_at":  "2026-11-09T11:12:29Z"
+                                     },
+                    "created_at":  "2026-11-09T08:00:50Z",
+                    "state":  "closed",
+                    "title":  "Redesign starred messages flow and align with WhatsApp Web"
+                },
+                {
+                    "html_url":  "https://github.com/aryanchoudharypro/whatSnap/pull/14",
+                    "repository_url":  "https://api.github.com/repos/aryanchoudharypro/whatSnap",
+                    "pull_request":  {
+                                         "merged_at":  null
+                                     },
+                    "created_at":  "2026-11-09T06:45:36Z",
+                    "state":  "closed",
+                    "title":  "Improve chats tab: draft preview, search parity, context menus, and navigation fixes"
+                },
+                {
+                    "html_url":  "https://github.com/aryanchoudharypro/whatSnap/pull/13",
+                    "repository_url":  "https://api.github.com/repos/aryanchoudharypro/whatSnap",
+                    "pull_request":  {
+                                         "merged_at":  null
+                                     },
+                    "created_at":  "2026-11-09T05:20:09Z",
+                    "state":  "closed",
+                    "title":  "Clean up channels tab: filter guest channels, fix chat leak, add context menu and role permissions"
+                },
+                {
+                    "html_url":  "https://github.com/aryanchoudharypro/whatSnap/pull/12",
+                    "repository_url":  "https://api.github.com/repos/aryanchoudharypro/whatSnap",
+                    "pull_request":  {
+                                         "merged_at":  "2026-11-09T05:17:22Z"
+                                     },
+                    "created_at":  "2026-11-08T20:50:44Z",
+                    "state":  "closed",
+                    "title":  "Overhaul status tab: WhatsApp Web parity, screen reader accessibility, and bug fixes"
+                },
+                {
+                    "html_url":  "https://github.com/aryanchoudharypro/whatSnap/pull/10",
+                    "repository_url":  "https://api.github.com/repos/aryanchoudharypro/whatSnap",
+                    "pull_request":  {
+                                         "merged_at":  null
+                                     },
+                    "created_at":  "2026-11-07T20:53:14Z",
+                    "state":  "closed",
+                    "title":  "fix: WhatsApp Web parity, biometric chat lock, rich text viewer, accessibility, and search fixes"
+                },
+                {
+                    "html_url":  "https://github.com/aryanchoudharypro/whatSnap/pull/9",
+                    "repository_url":  "https://api.github.com/repos/aryanchoudharypro/whatSnap",
+                    "pull_request":  {
+                                         "merged_at":  "2026-11-07T17:17:30Z"
+                                     },
+                    "created_at":  "2026-11-07T15:37:41Z",
+                    "state":  "closed",
+                    "title":  "Redesign call screens, improve screen reader accessibility and call signaling"
+                },
+                {
+                    "html_url":  "https://github.com/aryanchoudharypro/whatSnap/pull/8",
+                    "repository_url":  "https://api.github.com/repos/aryanchoudharypro/whatSnap",
+                    "pull_request":  {
+                                         "merged_at":  "2026-11-07T13:50:09Z"
+                                     },
+                    "created_at":  "2026-11-07T13:10:16Z",
+                    "state":  "closed",
+                    "title":  "reworked on messages list and added preview voice message while recording"
+                },
+                {
+                    "html_url":  "https://github.com/aryanchoudharypro/whatSnap/pull/7",
+                    "repository_url":  "https://api.github.com/repos/aryanchoudharypro/whatSnap",
+                    "pull_request":  {
+                                         "merged_at":  "2026-11-07T05:35:06Z"
+                                     },
+                    "created_at":  "2026-11-07T05:22:12Z",
+                    "state":  "closed",
+                    "title":  "Reorganise Settings into 10 tabs and refresh info dialogs"
+                },
+                {
+                    "html_url":  "https://github.com/aryanchoudharypro/whatSnap/pull/6",
+                    "repository_url":  "https://api.github.com/repos/aryanchoudharypro/whatSnap",
+                    "pull_request":  {
+                                         "merged_at":  null
+                                     },
+                    "created_at":  "2026-11-06T12:57:09Z",
+                    "state":  "closed",
+                    "title":  "added multiple accounts and what\u0027s new option."
+                },
+                {
+                    "html_url":  "https://github.com/trypsynth/evvdroid/pull/11",
+                    "repository_url":  "https://api.github.com/repos/trypsynth/evvdroid",
+                    "pull_request":  {
+                                         "merged_at":  null
+                                     },
+                    "created_at":  "2026-10-12T16:13:41Z",
+                    "state":  "closed",
+                    "title":  "Fix engine teardown race and text processing edge cases"
+                }
+            ],
+    "events":  [
+                   {
+                       "created_at":  "2026-12-03T06:35:47Z",
+                       "payload":  {
+                                       "size":  null,
+                                       "ref":  "feat/reaction-ui-overhaul",
+                                       "ref_type":  "branch",
+                                       "action":  null
+                                   },
+                       "id":  "29044427755",
+                       "type":  "CreateEvent",
+                       "repo":  {
+                                    "name":  "shubham-sharma-06543/whatSnap"
+                                }
+                   },
+                   {
+                       "created_at":  "2026-12-03T06:36:29Z",
+                       "payload":  {
+                                       "size":  null,
+                                       "ref":  null,
+                                       "ref_type":  null,
+                                       "action":  "opened"
+                                   },
+                       "id":  "22099456249",
+                       "type":  "PullRequestEvent",
+                       "repo":  {
+                                    "name":  "aryanchoudharypro/whatSnap"
+                                }
+                   },
+                   {
+                       "created_at":  "2026-12-02T04:56:07Z",
+                       "payload":  {
+                                       "size":  null,
+                                       "ref":  null,
+                                       "ref_type":  null,
+                                       "action":  "closed"
+                                   },
+                       "id":  "22013611536",
+                       "type":  "PullRequestEvent",
+                       "repo":  {
+                                    "name":  "aryanchoudharypro/whatSnap"
+                                }
+                   },
+                   {
+                       "created_at":  "2026-12-02T04:56:07Z",
+                       "payload":  {
+                                       "size":  null,
+                                       "ref":  null,
+                                       "ref_type":  null,
+                                       "action":  "opened"
+                                   },
+                       "id":  "21959919996",
+                       "type":  "PullRequestEvent",
+                       "repo":  {
+                                    "name":  "aryanchoudharypro/whatSnap"
+                                }
+                   },
+                   {
+                       "created_at":  "2026-11-29T05:35:09Z",
+                       "payload":  {
+                                       "size":  null,
+                                       "ref":  "reworked-settings",
+                                       "ref_type":  "branch",
+                                       "action":  null
+                                   },
+                       "id":  "28797650438",
+                       "type":  "CreateEvent",
+                       "repo":  {
+                                    "name":  "shubham-sharma-06543/whatSnap"
+                                }
+                   },
+                   {
+                       "created_at":  "2026-11-28T13:14:58Z",
+                       "payload":  {
+                                       "size":  null,
+                                       "ref":  "redesign-top-menu-bar",
+                                       "ref_type":  "branch",
+                                       "action":  null
+                                   },
+                       "id":  "28760785743",
+                       "type":  "CreateEvent",
+                       "repo":  {
+                                    "name":  "shubham-sharma-06543/whatSnap"
+                                }
+                   },
+                   {
+                       "created_at":  "2026-11-28T14:26:53Z",
+                       "payload":  {
+                                       "size":  null,
+                                       "ref":  "refs/heads/redesign-top-menu-bar",
+                                       "ref_type":  null,
+                                       "action":  null
+                                   },
+                       "id":  "28751370079",
+                       "type":  "PushEvent",
+                       "repo":  {
+                                    "name":  "shubham-sharma-06543/whatSnap"
+                                }
+                   },
+                   {
+                       "created_at":  "2026-11-28T13:31:37Z",
+                       "payload":  {
+                                       "size":  null,
+                                       "ref":  "refs/heads/redesign-top-menu-bar",
+                                       "ref_type":  null,
+                                       "action":  null
+                                   },
+                       "id":  "28724627711",
+                       "type":  "PushEvent",
+                       "repo":  {
+                                    "name":  "shubham-sharma-06543/whatSnap"
+                                }
+                   },
+                   {
+                       "created_at":  "2026-11-27T20:26:20Z",
+                       "payload":  {
+                                       "size":  null,
+                                       "ref":  "feature/new-chat-redesign",
+                                       "ref_type":  "branch",
+                                       "action":  null
+                                   },
+                       "id":  "28710523319",
+                       "type":  "CreateEvent",
+                       "repo":  {
+                                    "name":  "shubham-sharma-06543/whatSnap"
+                                }
+                   },
+                   {
+                       "created_at":  "2026-11-27T17:22:14Z",
+                       "payload":  {
+                                       "size":  null,
+                                       "ref":  "fix/locked-chats-and-lid-resolution",
+                                       "ref_type":  "branch",
+                                       "action":  null
+                                   },
+                       "id":  "28655972651",
+                       "type":  "CreateEvent",
+                       "repo":  {
+                                    "name":  "shubham-sharma-06543/whatSnap"
+                                }
+                   },
+                   {
+                       "created_at":  "2026-11-29T16:25:58Z",
+                       "payload":  {
+                                       "size":  null,
+                                       "ref":  null,
+                                       "ref_type":  null,
+                                       "action":  "opened"
+                                   },
+                       "id":  "21650896192",
+                       "type":  "PullRequestEvent",
+                       "repo":  {
+                                    "name":  "aryanchoudharypro/whatSnap"
+                                }
+                   },
+                   {
+                       "created_at":  "2026-11-29T16:24:14Z",
+                       "payload":  {
+                                       "size":  null,
+                                       "ref":  null,
+                                       "ref_type":  null,
+                                       "action":  "merged"
+                                   },
+                       "id":  "21650809192",
+                       "type":  "PullRequestEvent",
+                       "repo":  {
+                                    "name":  "aryanchoudharypro/whatSnap"
+                                }
+                   },
+                   {
+                       "created_at":  "2026-11-29T16:13:24Z",
+                       "payload":  {
+                                       "size":  null,
+                                       "ref":  null,
+                                       "ref_type":  null,
+                                       "action":  "opened"
+                                   },
+                       "id":  "21650233527",
+                       "type":  "PullRequestEvent",
+                       "repo":  {
+                                    "name":  "aryanchoudharypro/whatSnap"
+                                }
+                   },
+                   {
+                       "created_at":  "2026-11-29T16:06:38Z",
+                       "payload":  {
+                                       "size":  null,
+                                       "ref":  null,
+                                       "ref_type":  null,
+                                       "action":  "merged"
+                                   },
+                       "id":  "21649877262",
+                       "type":  "PullRequestEvent",
+                       "repo":  {
+                                    "name":  "aryanchoudharypro/whatSnap"
+                                }
+                   },
+                   {
+                       "created_at":  "2026-11-29T15:55:32Z",
+                       "payload":  {
+                                       "size":  null,
+                                       "ref":  null,
+                                       "ref_type":  null,
+                                       "action":  "opened"
+                                   },
+                       "id":  "21649288676",
+                       "type":  "PullRequestEvent",
+                       "repo":  {
+                                    "name":  "aryanchoudharypro/whatSnap"
+                                }
+                   },
+                   {
+                       "created_at":  "2026-11-28T14:59:41Z",
+                       "payload":  {
+                                       "size":  null,
+                                       "ref":  "refs/heads/redesign-top-menu-bar",
+                                       "ref_type":  null,
+                                       "action":  null
+                                   },
+                       "id":  "28623184421",
+                       "type":  "PushEvent",
+                       "repo":  {
+                                    "name":  "shubham-sharma-06543/whatSnap"
+                                }
+                   },
+                   {
+                       "created_at":  "2026-11-29T05:35:40Z",
+                       "payload":  {
+                                       "size":  null,
+                                       "ref":  null,
+                                       "ref_type":  null,
+                                       "action":  "opened"
+                                   },
+                       "id":  "21621681682",
+                       "type":  "PullRequestEvent",
+                       "repo":  {
+                                    "name":  "aryanchoudharypro/whatSnap"
+                                }
+                   },
+                   {
+                       "created_at":  "2026-11-28T07:46:11Z",
+                       "payload":  {
+                                       "size":  null,
+                                       "ref":  "enhance-chat-and-info-experience",
+                                       "ref_type":  "branch",
+                                       "action":  null
+                                   },
+                       "id":  "28587538276",
+                       "type":  "CreateEvent",
+                       "repo":  {
+                                    "name":  "shubham-sharma-06543/whatSnap"
+                                }
+                   },
+                   {
+                       "created_at":  "2026-11-27T09:16:55Z",
+                       "payload":  {
+                                       "size":  null,
+                                       "ref":  "fix/locked-chat-recipients",
+                                       "ref_type":  "branch",
+                                       "action":  null
+                                   },
+                       "id":  "28578428609",
+                       "type":  "CreateEvent",
+                       "repo":  {
+                                    "name":  "shubham-sharma-06543/whatSnap"
+                                }
+                   },
+                   {
+                       "created_at":  "2026-11-28T14:45:42Z",
+                       "payload":  {
+                                       "size":  null,
+                                       "ref":  "refs/heads/redesign-top-menu-bar",
+                                       "ref_type":  null,
+                                       "action":  null
+                                   },
+                       "id":  "28572919041",
+                       "type":  "PushEvent",
+                       "repo":  {
+                                    "name":  "shubham-sharma-06543/whatSnap"
+                                }
+                   },
+                   {
+                       "created_at":  "2026-11-28T18:18:33Z",
+                       "payload":  {
+                                       "size":  null,
+                                       "ref":  null,
+                                       "ref_type":  null,
+                                       "action":  "merged"
+                                   },
+                       "id":  "21592906038",
+                       "type":  "PullRequestEvent",
+                       "repo":  {
+                                    "name":  "aryanchoudharypro/whatSnap"
+                                }
+                   },
+                   {
+                       "created_at":  "2026-11-28T15:19:59Z",
+                       "payload":  {
+                                       "size":  null,
+                                       "ref":  null,
+                                       "ref_type":  null,
+                                       "action":  "opened"
+                                   },
+                       "id":  "21583546020",
+                       "type":  "PullRequestEvent",
+                       "repo":  {
+                                    "name":  "aryanchoudharypro/whatSnap"
+                                }
+                   },
+                   {
+                       "created_at":  "2026-11-28T14:16:39Z",
+                       "payload":  {
+                                       "size":  null,
+                                       "ref":  null,
+                                       "ref_type":  null,
+                                       "action":  "merged"
+                                   },
+                       "id":  "21580137863",
+                       "type":  "PullRequestEvent",
+                       "repo":  {
+                                    "name":  "aryanchoudharypro/whatSnap"
+                                }
+                   },
+                   {
+                       "created_at":  "2026-11-28T13:54:19Z",
+                       "payload":  {
+                                       "size":  null,
+                                       "ref":  null,
+                                       "ref_type":  null,
+                                       "action":  "merged"
+                                   },
+                       "id":  "21579034633",
+                       "type":  "PullRequestEvent",
+                       "repo":  {
+                                    "name":  "aryanchoudharypro/whatSnap"
+                                }
+                   },
+                   {
+                       "created_at":  "2026-11-27T14:03:26Z",
+                       "payload":  {
+                                       "size":  null,
+                                       "ref":  "fix/block-chats-web-parity",
+                                       "ref_type":  "branch",
+                                       "action":  null
+                                   },
+                       "id":  "28500531718",
+                       "type":  "CreateEvent",
+                       "repo":  {
+                                    "name":  "shubham-sharma-06543/whatSnap"
+                                }
+                   }
+               ]
+}

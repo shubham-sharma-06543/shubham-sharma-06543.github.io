@@ -1,0 +1,16 @@
+{
+  "name": "Shubham Sharma — Full-Stack Web Developer",
+  "short_name": "Shubham Sharma",
+  "description": "Portfolio of Shubham Sharma, full-stack web developer and website designer.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#07090c",
+  "theme_color": "#22c55e",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
