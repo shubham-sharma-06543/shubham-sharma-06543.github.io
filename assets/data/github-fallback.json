@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T03:47:53.993Z",
+  "generatedAt": "2026-12-04T03:54:04.448Z",
   "profile": {
     "login": "shubham-sharma-06543",
     "name": "Shubham Sharma",
@@ -14,7 +14,7 @@
   "insights": {
     "currentStreak": 3,
     "longestStreak": 13,
-    "mostActiveWeekday": "Tuesday",
+    "mostActiveWeekday": "Friday",
     "mergedPrs": 18,
     "externalReposCount": 2
   },
@@ -41,7 +41,7 @@
       ],
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-04T03:47:39Z",
+      "pushed_at": "2026-12-04T03:53:49Z",
       "html_url": "https://github.com/shubham-sharma-06543/shubham-sharma-06543.github.io",
       "homepage": "https://shubham-sharma-06543.github.io/",
       "fork": false
@@ -129,6 +129,16 @@
     "shubham-sharma-06543.github.io": {
       "commits": [
         {
+          "sha": "8a476fa",
+          "message": "feat: add Kotlin, Jetpack Compose, Go, AI tools, and roadmap notes",
+          "date": "2026-12-04T03:53:45Z"
+        },
+        {
+          "sha": "e106552",
+          "message": "chore: sync live GitHub stats, repo details, and sitemap",
+          "date": "2026-12-04T03:47:54Z"
+        },
+        {
           "sha": "72fb830",
           "message": "copy: simplify language and remove em-dashes across pages",
           "date": "2026-12-04T03:47:35Z"
@@ -142,16 +152,6 @@
           "sha": "b7421cd",
           "message": "feat: add responsive portrait showcase to Home and About hero cards",
           "date": "2026-12-04T03:41:36Z"
-        },
-        {
-          "sha": "54975f4",
-          "message": "chore: sync live GitHub stats, repo details, and sitemap",
-          "date": "2026-12-04T03:29:46Z"
-        },
-        {
-          "sha": "7d62ade",
-          "message": "fix: move site-health validation to scripts/check-site.mjs",
-          "date": "2026-12-04T03:29:31Z"
         }
       ],
       "readme": "# shubham-sharma-06543.github.io\n\nMy personal portfolio and project hub — built as a fast static site with semantic HTML, custom CSS, and modular Vanilla JavaScript.\n\nLive site: **[https://shubham-sharma-06543.github.io/](https://shubham-sharma-06543.github.io/)**\n\n## Why I built it this way\n\nI wanted a portfolio that stays up to date on its own without rebuilding or editing HTML every time I push new code. Instead of heavy frameworks or static boilerplate, the site pulls live data directly from GitHub on page load, caches it locally in the browser, and falls back cleanly to a daily-updated snapshot when offline or rate-limited.\n\n## What’s inside\n\n- **5 pages + custom 404** — Home (`index.html`), Work (`work.html`), About (`about.html`), Certificates (`certificates.html`), Contact (`contact.html`), and `404.html`\n- **Live GitHub integration** — Profile stats, repositories with conditional demo/topic metadata, authored pull requests (`is:merged`, `open`, external repos), and recent 30-day public events\n- **Custom SVG charts** — 16-week contribution velocity area graph, codebase language breakdown donut & bar, and a 52-week contribution heatmap with a modal breakdown by month\n- **Device-specific navigation** — Fixed bottom navigation dock on phones, compact top bar on tablets, and full desktop header with a `Ctrl+K` Command Palette that also searches live GitHub repos\n- **Light & Dark themes** — Persisted in `localStorage` with pre-paint initialization so switching pages never ",
