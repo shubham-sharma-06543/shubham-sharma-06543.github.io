@@ -402,7 +402,8 @@
     const containers = document.querySelectorAll('[data-gh-profile]');
     if (!containers.length || !profile) return;
 
-    const avatar = escapeHtml(profile.avatar_url || '');
+    const portraitSrc = 'assets/images/my_photo.jpg';
+    const portraitAlt = 'Portrait of Shubham Sharma, full-stack web developer and website designer, wearing a dark purple button-up shirt against a warm brown studio backdrop.';
     const name = escapeHtml(profile.name || profile.login || 'Shubham Sharma');
     const login = escapeHtml(profile.login || USERNAME);
     const bio = escapeHtml(profile.bio || 'Full-stack web developer building fast websites and web apps.');
@@ -428,16 +429,19 @@
           '<span>github.com/' + login + '</span>' +
         '</div>' +
         '<div class="panel-body">' +
-          '<div class="profile-top">' +
-            '<img class="avatar" src="' + avatar + '" alt="' + name + ' GitHub avatar" width="64" height="64" loading="lazy">' +
+          '<div class="portrait-stage">' +
+            '<div class="portrait-frame">' +
+              '<img class="portrait-img" src="' + portraitSrc + '" alt="' + escapeHtml(portraitAlt) + '" loading="eager">' +
+              '<span class="portrait-chip"><span class="status-dot" aria-hidden="true"></span><span>Open to Work</span></span>' +
+            '</div>' +
             '<div>' +
               '<h3>' + name + '</h3>' +
               '<a class="mono muted" style="font-size:0.84rem;" href="' + url + '" target="_blank" rel="noopener noreferrer">@' + login + '</a>' +
+              '<p class="muted" style="font-size:0.9rem;margin-top:6px;">' + bio + '</p>' +
             '</div>' +
           '</div>' +
-          '<p class="muted" style="font-size:0.92rem;">' + bio + '</p>' +
           '<div class="telemetry-strip">' +
-            '<div class="telemetry-cell"><span class="telemetry-num">' + (totalContribs !== null ? totalContribs : reposCount) + '</span><span class="telemetry-label">' + (totalContribs !== null ? 'Contributions / yr' : 'Public Repos') + '</span></div>' +
+            '<div class="telemetry-cell"><span class="telemetry-num">' + (totalContribs !== null ? totalContribs : reposCount) + '</span><span class="telemetry-label">' + (totalContribs !== null ? 'Contributions' : 'Public Repos') + '</span></div>' +
             '<div class="telemetry-cell"><span class="telemetry-num">' + reposCount + '</span><span class="telemetry-label">Public Repos</span></div>' +
             '<div class="telemetry-cell"><span class="telemetry-num">' + (mergedCount !== null ? mergedCount : followers) + '</span><span class="telemetry-label">' + (mergedCount !== null ? 'Merged PRs' : 'Followers') + '</span></div>' +
           '</div>' +
