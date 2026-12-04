@@ -11,7 +11,7 @@
       "credentialRef": "Public Website, LMS, CMS, Booking Portal & Server Setup",
       "repoUrl": "https://divyaability.org",
       "image": "assets/images/platform-workspace.jpg",
-      "summary": "Led front-end design, PHP and MySQL back-end development, database design, and deployment for the public website, learning platform, content management, and scribe booking—and prepared a full-stack web development curriculum from first HTML pages to APIs and deployment.",
+      "summary": "Led front-end design, PHP and MySQL back-end development, database design, and deployment for the public website, learning platform, content management, and scribe booking. Also prepared a full-stack web development curriculum from first HTML pages to APIs and deployment.",
       "skills": ["PHP", "MySQL", "LMS & CMS", "Booking Systems", "Server Deployment"]
     },
     {
@@ -33,7 +33,7 @@
       "issuer": "GitHub — aryanchoudharypro/whatSnap",
       "category": "opensource",
       "date": "2026",
-      "status": "12+ Merged PRs",
+      "status": "18+ Merged PRs",
       "credentialRef": "Public Merged Pull Requests on GitHub",
       "repoUrl": "https://github.com/search?q=author%3Ashubham-sharma-06543+type%3Apr+is%3Amerged",
       "image": "",
