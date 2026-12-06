@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T00:09:48.295Z",
+  "generatedAt": "2026-12-06T07:39:48.920Z",
   "profile": {
     "login": "shubham-sharma-06543",
     "name": "Shubham Sharma",
@@ -12,7 +12,7 @@
     "html_url": "https://github.com/shubham-sharma-06543"
   },
   "insights": {
-    "currentStreak": 0,
+    "currentStreak": 1,
     "longestStreak": 13,
     "mostActiveWeekday": "Friday",
     "mergedPrs": 18,
@@ -41,7 +41,7 @@
       ],
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-05T15:41:43Z",
+      "pushed_at": "2026-12-06T00:09:49Z",
       "html_url": "https://github.com/shubham-sharma-06543/shubham-sharma-06543.github.io",
       "homepage": "https://shubham-sharma-06543.github.io/",
       "fork": false
@@ -129,6 +129,11 @@
     "shubham-sharma-06543.github.io": {
       "commits": [
         {
+          "sha": "7df4e58",
+          "message": "chore: sync live GitHub stats, repo details, and sitemap",
+          "date": "2026-12-06T00:09:48Z"
+        },
+        {
           "sha": "f7ad67e",
           "message": "chore: sync live GitHub stats, repo details, and sitemap",
           "date": "2026-12-05T15:41:42Z"
@@ -147,11 +152,6 @@
           "sha": "2d4d13b",
           "message": "chore: sync live GitHub stats, repo details, and sitemap",
           "date": "2026-12-04T05:11:06Z"
-        },
-        {
-          "sha": "39042dc",
-          "message": "docs: separate core stack from exploring and document AI-assisted workflow",
-          "date": "2026-12-04T05:10:52Z"
         }
       ],
       "readme": "# shubham-sharma-06543.github.io\n\nMy personal portfolio and project hub — built as a fast static site with semantic HTML, custom CSS, and modular Vanilla JavaScript.\n\nLive site: **[https://shubham-sharma-06543.github.io/](https://shubham-sharma-06543.github.io/)**\n\n## Why I built it this way\n\nI wanted a portfolio that stays up to date on its own without rebuilding or editing HTML every time I push new code. Instead of heavy frameworks or static boilerplate, the site pulls live data directly from GitHub on page load, caches it locally in the browser, and falls back cleanly to a daily-updated snapshot when offline or rate-limited.\n\n## What’s inside\n\n- **5 pages + custom 404** — Home (`index.html`), Work (`work.html`), About (`about.html`), Certificates (`certificates.html`), Contact (`contact.html`), and `404.html`\n- **Live GitHub integration** — Profile stats, repositories with conditional demo/topic metadata, authored pull requests (`is:merged`, `open`, external repos), and recent 30-day public events\n- **Custom SVG charts** — 16-week contribution velocity area graph, codebase language breakdown donut & bar, and a 52-week contribution heatmap with a modal breakdown by month\n- **Device-specific navigation** — Fixed bottom navigation dock on phones, compact top bar on tablets, and full desktop header with a `Ctrl+K` Command Palette that also searches live GitHub repos\n- **Light & Dark themes** — Persisted in `localStorage` with pre-paint initialization so switching pages never ",
@@ -298,7 +298,7 @@
     {
       "title": "WIP: Rework reaction UI, quick reactions, settings, and accessibility (#61)",
       "repository_url": "https://api.github.com/repos/aryanchoudharypro/whatSnap",
-      "state": "open",
+      "state": "closed",
       "created_at": "2026-12-03T06:36:29Z",
       "html_url": "https://github.com/aryanchoudharypro/whatSnap/pull/78",
       "pull_request": {
@@ -578,6 +578,90 @@
   ],
   "events": [
     {
+      "id": "29295566195",
+      "type": "PushEvent",
+      "created_at": "2026-12-04T03:53:50Z",
+      "repo": {
+        "name": "shubham-sharma-06543/shubham-sharma-06543.github.io"
+      },
+      "payload": {
+        "action": null,
+        "ref_type": null,
+        "ref": "refs/heads/main",
+        "size": null
+      }
+    },
+    {
+      "id": "29290349987",
+      "type": "PushEvent",
+      "created_at": "2026-12-04T03:29:36Z",
+      "repo": {
+        "name": "shubham-sharma-06543/shubham-sharma-06543.github.io"
+      },
+      "payload": {
+        "action": null,
+        "ref_type": null,
+        "ref": "refs/heads/main",
+        "size": null
+      }
+    },
+    {
+      "id": "29279900834",
+      "type": "PushEvent",
+      "created_at": "2026-12-04T05:10:56Z",
+      "repo": {
+        "name": "shubham-sharma-06543/shubham-sharma-06543.github.io"
+      },
+      "payload": {
+        "action": null,
+        "ref_type": null,
+        "ref": "refs/heads/main",
+        "size": null
+      }
+    },
+    {
+      "id": "29271182381",
+      "type": "PushEvent",
+      "created_at": "2026-12-04T03:41:41Z",
+      "repo": {
+        "name": "shubham-sharma-06543/shubham-sharma-06543.github.io"
+      },
+      "payload": {
+        "action": null,
+        "ref_type": null,
+        "ref": "refs/heads/main",
+        "size": null
+      }
+    },
+    {
+      "id": "29269939768",
+      "type": "PushEvent",
+      "created_at": "2026-12-04T03:23:32Z",
+      "repo": {
+        "name": "shubham-sharma-06543/shubham-sharma-06543.github.io"
+      },
+      "payload": {
+        "action": null,
+        "ref_type": null,
+        "ref": "refs/heads/main",
+        "size": null
+      }
+    },
+    {
+      "id": "29269224463",
+      "type": "PushEvent",
+      "created_at": "2026-12-04T03:15:56Z",
+      "repo": {
+        "name": "shubham-sharma-06543/shubham-sharma-06543.github.io"
+      },
+      "payload": {
+        "action": null,
+        "ref_type": null,
+        "ref": "refs/heads/main",
+        "size": null
+      }
+    },
+    {
       "id": "29069089271",
       "type": "DeleteEvent",
       "created_at": "2026-12-02T14:40:48Z",
@@ -840,90 +924,6 @@
         "action": null,
         "ref_type": "branch",
         "ref": "enhance-chat-and-info-experience",
-        "size": null
-      }
-    },
-    {
-      "id": "28578428609",
-      "type": "CreateEvent",
-      "created_at": "2026-11-27T09:16:55Z",
-      "repo": {
-        "name": "shubham-sharma-06543/whatSnap"
-      },
-      "payload": {
-        "action": null,
-        "ref_type": "branch",
-        "ref": "fix/locked-chat-recipients",
-        "size": null
-      }
-    },
-    {
-      "id": "28572919041",
-      "type": "PushEvent",
-      "created_at": "2026-11-28T14:45:42Z",
-      "repo": {
-        "name": "shubham-sharma-06543/whatSnap"
-      },
-      "payload": {
-        "action": null,
-        "ref_type": null,
-        "ref": "refs/heads/redesign-top-menu-bar",
-        "size": null
-      }
-    },
-    {
-      "id": "21592906038",
-      "type": "PullRequestEvent",
-      "created_at": "2026-11-28T18:18:33Z",
-      "repo": {
-        "name": "aryanchoudharypro/whatSnap"
-      },
-      "payload": {
-        "action": "merged",
-        "ref_type": null,
-        "ref": null,
-        "size": null
-      }
-    },
-    {
-      "id": "21583546020",
-      "type": "PullRequestEvent",
-      "created_at": "2026-11-28T15:19:59Z",
-      "repo": {
-        "name": "aryanchoudharypro/whatSnap"
-      },
-      "payload": {
-        "action": "opened",
-        "ref_type": null,
-        "ref": null,
-        "size": null
-      }
-    },
-    {
-      "id": "21580137863",
-      "type": "PullRequestEvent",
-      "created_at": "2026-11-28T14:16:39Z",
-      "repo": {
-        "name": "aryanchoudharypro/whatSnap"
-      },
-      "payload": {
-        "action": "merged",
-        "ref_type": null,
-        "ref": null,
-        "size": null
-      }
-    },
-    {
-      "id": "21579034633",
-      "type": "PullRequestEvent",
-      "created_at": "2026-11-28T13:54:19Z",
-      "repo": {
-        "name": "aryanchoudharypro/whatSnap"
-      },
-      "payload": {
-        "action": "merged",
-        "ref_type": null,
-        "ref": null,
         "size": null
       }
     }
