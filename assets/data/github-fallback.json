@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T08:20:53.135Z",
+  "generatedAt": "2026-12-08T02:06:13.574Z",
   "profile": {
     "login": "shubham-sharma-06543",
     "name": "Shubham Sharma",
@@ -14,7 +14,7 @@
   "insights": {
     "currentStreak": 1,
     "longestStreak": 13,
-    "mostActiveWeekday": "Sunday",
+    "mostActiveWeekday": "Tuesday",
     "mergedPrs": 18,
     "externalReposCount": 2
   },
@@ -41,7 +41,7 @@
       ],
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-06T20:36:16Z",
+      "pushed_at": "2026-12-07T08:20:54Z",
       "html_url": "https://github.com/shubham-sharma-06543/shubham-sharma-06543.github.io",
       "homepage": "https://shubham-sharma-06543.github.io/",
       "fork": false
@@ -129,6 +129,11 @@
     "shubham-sharma-06543.github.io": {
       "commits": [
         {
+          "sha": "c8d2141",
+          "message": "chore: sync live GitHub stats, repo details, and sitemap",
+          "date": "2026-12-07T08:20:53Z"
+        },
+        {
           "sha": "c5e78b4",
           "message": "chore: sync live GitHub stats, repo details, and sitemap",
           "date": "2026-12-06T20:36:15Z"
@@ -147,11 +152,6 @@
           "sha": "f7ad67e",
           "message": "chore: sync live GitHub stats, repo details, and sitemap",
           "date": "2026-12-05T15:41:42Z"
-        },
-        {
-          "sha": "ef857fe",
-          "message": "chore: sync live GitHub stats, repo details, and sitemap",
-          "date": "2026-12-05T01:00:45Z"
         }
       ],
       "readme": "# shubham-sharma-06543.github.io\n\nMy personal portfolio and project hub — built as a fast static site with semantic HTML, custom CSS, and modular Vanilla JavaScript.\n\nLive site: **[https://shubham-sharma-06543.github.io/](https://shubham-sharma-06543.github.io/)**\n\n## Why I built it this way\n\nI wanted a portfolio that stays up to date on its own without rebuilding or editing HTML every time I push new code. Instead of heavy frameworks or static boilerplate, the site pulls live data directly from GitHub on page load, caches it locally in the browser, and falls back cleanly to a daily-updated snapshot when offline or rate-limited.\n\n## What’s inside\n\n- **5 pages + custom 404** — Home (`index.html`), Work (`work.html`), About (`about.html`), Certificates (`certificates.html`), Contact (`contact.html`), and `404.html`\n- **Live GitHub integration** — Profile stats, repositories with conditional demo/topic metadata, authored pull requests (`is:merged`, `open`, external repos), and recent 30-day public events\n- **Custom SVG charts** — 16-week contribution velocity area graph, codebase language breakdown donut & bar, and a 52-week contribution heatmap with a modal breakdown by month\n- **Device-specific navigation** — Fixed bottom navigation dock on phones, compact top bar on tablets, and full desktop header with a `Ctrl+K` Command Palette that also searches live GitHub repos\n- **Light & Dark themes** — Persisted in `localStorage` with pre-paint initialization so switching pages never ",
@@ -578,6 +578,202 @@
   ],
   "events": [
     {
+      "id": "22625489478",
+      "type": "IssuesEvent",
+      "created_at": "2026-12-08T02:05:09Z",
+      "repo": {
+        "name": "aryanchoudharypro/whatSnap"
+      },
+      "payload": {
+        "action": "opened",
+        "ref_type": null,
+        "ref": null,
+        "size": null
+      }
+    },
+    {
+      "id": "22625427800",
+      "type": "IssuesEvent",
+      "created_at": "2026-12-08T02:04:23Z",
+      "repo": {
+        "name": "aryanchoudharypro/whatSnap"
+      },
+      "payload": {
+        "action": "opened",
+        "ref_type": null,
+        "ref": null,
+        "size": null
+      }
+    },
+    {
+      "id": "22625366433",
+      "type": "IssuesEvent",
+      "created_at": "2026-12-08T02:03:39Z",
+      "repo": {
+        "name": "aryanchoudharypro/whatSnap"
+      },
+      "payload": {
+        "action": "opened",
+        "ref_type": null,
+        "ref": null,
+        "size": null
+      }
+    },
+    {
+      "id": "22625302377",
+      "type": "IssuesEvent",
+      "created_at": "2026-12-08T02:02:54Z",
+      "repo": {
+        "name": "aryanchoudharypro/whatSnap"
+      },
+      "payload": {
+        "action": "opened",
+        "ref_type": null,
+        "ref": null,
+        "size": null
+      }
+    },
+    {
+      "id": "22625235174",
+      "type": "IssuesEvent",
+      "created_at": "2026-12-08T02:02:08Z",
+      "repo": {
+        "name": "aryanchoudharypro/whatSnap"
+      },
+      "payload": {
+        "action": "opened",
+        "ref_type": null,
+        "ref": null,
+        "size": null
+      }
+    },
+    {
+      "id": "22625179527",
+      "type": "IssuesEvent",
+      "created_at": "2026-12-08T02:01:27Z",
+      "repo": {
+        "name": "aryanchoudharypro/whatSnap"
+      },
+      "payload": {
+        "action": "opened",
+        "ref_type": null,
+        "ref": null,
+        "size": null
+      }
+    },
+    {
+      "id": "22625075368",
+      "type": "IssuesEvent",
+      "created_at": "2026-12-08T02:00:14Z",
+      "repo": {
+        "name": "aryanchoudharypro/whatSnap"
+      },
+      "payload": {
+        "action": "opened",
+        "ref_type": null,
+        "ref": null,
+        "size": null
+      }
+    },
+    {
+      "id": "22624992510",
+      "type": "IssuesEvent",
+      "created_at": "2026-12-08T01:59:15Z",
+      "repo": {
+        "name": "aryanchoudharypro/whatSnap"
+      },
+      "payload": {
+        "action": "opened",
+        "ref_type": null,
+        "ref": null,
+        "size": null
+      }
+    },
+    {
+      "id": "22624311458",
+      "type": "IssuesEvent",
+      "created_at": "2026-12-08T01:51:20Z",
+      "repo": {
+        "name": "aryanchoudharypro/whatSnap"
+      },
+      "payload": {
+        "action": "opened",
+        "ref_type": null,
+        "ref": null,
+        "size": null
+      }
+    },
+    {
+      "id": "22623845910",
+      "type": "IssuesEvent",
+      "created_at": "2026-12-08T01:45:52Z",
+      "repo": {
+        "name": "aryanchoudharypro/whatSnap"
+      },
+      "payload": {
+        "action": "opened",
+        "ref_type": null,
+        "ref": null,
+        "size": null
+      }
+    },
+    {
+      "id": "22623398016",
+      "type": "IssuesEvent",
+      "created_at": "2026-12-08T01:40:48Z",
+      "repo": {
+        "name": "aryanchoudharypro/whatSnap"
+      },
+      "payload": {
+        "action": "opened",
+        "ref_type": null,
+        "ref": null,
+        "size": null
+      }
+    },
+    {
+      "id": "22622937106",
+      "type": "IssuesEvent",
+      "created_at": "2026-12-08T01:35:24Z",
+      "repo": {
+        "name": "aryanchoudharypro/whatSnap"
+      },
+      "payload": {
+        "action": "opened",
+        "ref_type": null,
+        "ref": null,
+        "size": null
+      }
+    },
+    {
+      "id": "22622809514",
+      "type": "IssuesEvent",
+      "created_at": "2026-12-08T01:33:59Z",
+      "repo": {
+        "name": "aryanchoudharypro/whatSnap"
+      },
+      "payload": {
+        "action": "opened",
+        "ref_type": null,
+        "ref": null,
+        "size": null
+      }
+    },
+    {
+      "id": "22622120618",
+      "type": "IssueCommentEvent",
+      "created_at": "2026-12-08T01:25:51Z",
+      "repo": {
+        "name": "aryanchoudharypro/whatSnap"
+      },
+      "payload": {
+        "action": "created",
+        "ref_type": null,
+        "ref": null,
+        "size": null
+      }
+    },
+    {
       "id": "22461733935",
       "type": "IssuesEvent",
       "created_at": "2026-12-06T18:16:03Z",
@@ -728,202 +924,6 @@
         "action": "opened",
         "ref_type": null,
         "ref": null,
-        "size": null
-      }
-    },
-    {
-      "id": "22455361108",
-      "type": "IssuesEvent",
-      "created_at": "2026-12-06T16:26:03Z",
-      "repo": {
-        "name": "aryanchoudharypro/whatSnap"
-      },
-      "payload": {
-        "action": "opened",
-        "ref_type": null,
-        "ref": null,
-        "size": null
-      }
-    },
-    {
-      "id": "22454830166",
-      "type": "IssuesEvent",
-      "created_at": "2026-12-06T16:16:54Z",
-      "repo": {
-        "name": "aryanchoudharypro/whatSnap"
-      },
-      "payload": {
-        "action": "opened",
-        "ref_type": null,
-        "ref": null,
-        "size": null
-      }
-    },
-    {
-      "id": "22454171551",
-      "type": "IssuesEvent",
-      "created_at": "2026-12-06T16:05:37Z",
-      "repo": {
-        "name": "aryanchoudharypro/whatSnap"
-      },
-      "payload": {
-        "action": "opened",
-        "ref_type": null,
-        "ref": null,
-        "size": null
-      }
-    },
-    {
-      "id": "22453564578",
-      "type": "IssuesEvent",
-      "created_at": "2026-12-06T15:55:13Z",
-      "repo": {
-        "name": "aryanchoudharypro/whatSnap"
-      },
-      "payload": {
-        "action": "opened",
-        "ref_type": null,
-        "ref": null,
-        "size": null
-      }
-    },
-    {
-      "id": "22452917672",
-      "type": "IssuesEvent",
-      "created_at": "2026-12-06T15:44:02Z",
-      "repo": {
-        "name": "aryanchoudharypro/whatSnap"
-      },
-      "payload": {
-        "action": "opened",
-        "ref_type": null,
-        "ref": null,
-        "size": null
-      }
-    },
-    {
-      "id": "22452739297",
-      "type": "IssuesEvent",
-      "created_at": "2026-12-06T15:41:02Z",
-      "repo": {
-        "name": "aryanchoudharypro/whatSnap"
-      },
-      "payload": {
-        "action": "opened",
-        "ref_type": null,
-        "ref": null,
-        "size": null
-      }
-    },
-    {
-      "id": "22452530032",
-      "type": "IssuesEvent",
-      "created_at": "2026-12-06T15:37:22Z",
-      "repo": {
-        "name": "aryanchoudharypro/whatSnap"
-      },
-      "payload": {
-        "action": "opened",
-        "ref_type": null,
-        "ref": null,
-        "size": null
-      }
-    },
-    {
-      "id": "22452421272",
-      "type": "IssuesEvent",
-      "created_at": "2026-12-06T15:35:28Z",
-      "repo": {
-        "name": "aryanchoudharypro/whatSnap"
-      },
-      "payload": {
-        "action": "opened",
-        "ref_type": null,
-        "ref": null,
-        "size": null
-      }
-    },
-    {
-      "id": "22452342775",
-      "type": "IssuesEvent",
-      "created_at": "2026-12-06T15:34:08Z",
-      "repo": {
-        "name": "aryanchoudharypro/whatSnap"
-      },
-      "payload": {
-        "action": "opened",
-        "ref_type": null,
-        "ref": null,
-        "size": null
-      }
-    },
-    {
-      "id": "22452242524",
-      "type": "IssuesEvent",
-      "created_at": "2026-12-06T15:32:25Z",
-      "repo": {
-        "name": "aryanchoudharypro/whatSnap"
-      },
-      "payload": {
-        "action": "opened",
-        "ref_type": null,
-        "ref": null,
-        "size": null
-      }
-    },
-    {
-      "id": "22452146029",
-      "type": "IssuesEvent",
-      "created_at": "2026-12-06T15:30:46Z",
-      "repo": {
-        "name": "aryanchoudharypro/whatSnap"
-      },
-      "payload": {
-        "action": "opened",
-        "ref_type": null,
-        "ref": null,
-        "size": null
-      }
-    },
-    {
-      "id": "22451858693",
-      "type": "IssuesEvent",
-      "created_at": "2026-12-06T15:25:47Z",
-      "repo": {
-        "name": "aryanchoudharypro/whatSnap"
-      },
-      "payload": {
-        "action": "opened",
-        "ref_type": null,
-        "ref": null,
-        "size": null
-      }
-    },
-    {
-      "id": "29295566195",
-      "type": "PushEvent",
-      "created_at": "2026-12-04T03:53:50Z",
-      "repo": {
-        "name": "shubham-sharma-06543/shubham-sharma-06543.github.io"
-      },
-      "payload": {
-        "action": null,
-        "ref_type": null,
-        "ref": "refs/heads/main",
-        "size": null
-      }
-    },
-    {
-      "id": "29290349987",
-      "type": "PushEvent",
-      "created_at": "2026-12-04T03:29:36Z",
-      "repo": {
-        "name": "shubham-sharma-06543/shubham-sharma-06543.github.io"
-      },
-      "payload": {
-        "action": null,
-        "ref_type": null,
-        "ref": "refs/heads/main",
         "size": null
       }
     }
