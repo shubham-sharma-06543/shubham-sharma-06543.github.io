@@ -1,39 +1,74 @@
 {
-  "generatedAt": "2026-12-12T09:39:47.933Z",
+  "generatedAt": "2026-12-13T04:32:27.420Z",
   "profile": {
     "login": "shubham-sharma-06543",
     "name": "Shubham Sharma",
     "avatar_url": "https://avatars.githubusercontent.com/u/166599656?v=4",
-    "public_repos": 7,
+    "public_repos": 6,
     "followers": 6,
     "following": 4,
-    "bio": "Student & Programmer | Building things, learning every day.",
-    "location": "India",
+    "bio": "I make websites and small apps. Studying Political Science at ARSD, Delhi University. Learning Python and Android.",
+    "location": "Delhi, India",
     "html_url": "https://github.com/shubham-sharma-06543"
   },
   "insights": {
-    "currentStreak": 1,
+    "currentStreak": 2,
     "longestStreak": 13,
     "mostActiveWeekday": "Saturday",
     "mergedPrs": 18,
     "externalReposCount": 2
   },
   "languages": {
-    "HTML": 111997,
-    "JavaScript": 205766,
-    "CSS": 33057,
-    "Python": 47644
+    "HTML": 110276,
+    "JavaScript": 91874,
+    "Python": 47644,
+    "CSS": 31217
   },
   "repos": [
+    {
+      "name": "file-transfer-system",
+      "description": "A small file transfer app built with Python, Flask and PyQt5. Share a link, and the file someone uploads is saved on your machine.",
+      "language": "HTML",
+      "languages_url": "https://api.github.com/repos/shubham-sharma-06543/file-transfer-system/languages",
+      "topics": [
+        "file-sharing",
+        "file-transfer",
+        "flask",
+        "pyqt5",
+        "python"
+      ],
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-13T00:02:16Z",
+      "html_url": "https://github.com/shubham-sharma-06543/file-transfer-system",
+      "homepage": "",
+      "fork": false
+    },
+    {
+      "name": "shubham-sharma-06543",
+      "description": "My GitHub profile README",
+      "language": null,
+      "languages_url": "https://api.github.com/repos/shubham-sharma-06543/shubham-sharma-06543/languages",
+      "topics": [],
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-13T00:01:55Z",
+      "html_url": "https://github.com/shubham-sharma-06543/shubham-sharma-06543",
+      "homepage": "",
+      "fork": false
+    },
     {
       "name": "shubham-sharma-06543.github.io",
       "description": "Personal portfolio website built with HTML, CSS, and Vanilla JS, featuring live GitHub stats, activity graphs, and multi-device UI.",
       "language": "HTML",
       "languages_url": "https://api.github.com/repos/shubham-sharma-06543/shubham-sharma-06543.github.io/languages",
       "topics": [
+        "css",
         "github-api",
         "github-pages",
+        "html",
         "html-css-javascript",
+        "javascript",
         "portfolio",
         "responsive-design",
         "vanilla-javascript",
@@ -41,14 +76,14 @@
       ],
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-11T15:13:45Z",
+      "pushed_at": "2026-12-12T09:39:49Z",
       "html_url": "https://github.com/shubham-sharma-06543/shubham-sharma-06543.github.io",
       "homepage": "https://shubham-sharma-06543.github.io/",
       "fork": false
     },
     {
       "name": "whatSnap",
-      "description": "A native, blazing fast, whatsapp client for windows. ",
+      "description": "Fork of whatSnap, an accessible WhatsApp client for Windows. The project is Aryan's; my fixes go upstream.",
       "language": null,
       "languages_url": "https://api.github.com/repos/shubham-sharma-06543/whatSnap/languages",
       "topics": [],
@@ -56,7 +91,7 @@
       "forks_count": 0,
       "pushed_at": "2026-12-03T06:35:46Z",
       "html_url": "https://github.com/shubham-sharma-06543/whatSnap",
-      "homepage": null,
+      "homepage": "",
       "fork": true
     },
     {
@@ -64,12 +99,19 @@
       "description": "An accessible, terminal-based retail POS & inventory management system built with Python and MySQL, featuring cart billing, automated GST, and sales analytics.",
       "language": "Python",
       "languages_url": "https://api.github.com/repos/shubham-sharma-06543/storemate/languages",
-      "topics": [],
+      "topics": [
+        "billing",
+        "cli",
+        "inventory",
+        "mysql",
+        "point-of-sale",
+        "python"
+      ],
       "stargazers_count": 1,
       "forks_count": 0,
       "pushed_at": "2026-10-14T03:09:45Z",
       "html_url": "https://github.com/shubham-sharma-06543/storemate",
-      "homepage": null,
+      "homepage": "",
       "fork": false
     },
     {
@@ -84,50 +126,42 @@
       "html_url": "https://github.com/shubham-sharma-06543/evvdroid",
       "homepage": null,
       "fork": true
-    },
-    {
-      "name": "shubham-sharma-06543",
-      "description": "My GitHub profile README",
-      "language": null,
-      "languages_url": "https://api.github.com/repos/shubham-sharma-06543/shubham-sharma-06543/languages",
-      "topics": [],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "pushed_at": "2026-09-26T17:07:03Z",
-      "html_url": "https://github.com/shubham-sharma-06543/shubham-sharma-06543",
-      "homepage": "",
-      "fork": false
-    },
-    {
-      "name": "file-transfer-system",
-      "description": "A file transfer system built with Python and Flask that allows users to send files over the internet using secure link-based uploads.",
-      "language": "HTML",
-      "languages_url": "https://api.github.com/repos/shubham-sharma-06543/file-transfer-system/languages",
-      "topics": [],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "pushed_at": "2026-05-02T08:54:32Z",
-      "html_url": "https://github.com/shubham-sharma-06543/file-transfer-system",
-      "homepage": null,
-      "fork": false
-    },
-    {
-      "name": "univercity-manajment-system",
-      "description": "final project for v.i developers full-stac web development course",
-      "language": null,
-      "languages_url": "https://api.github.com/repos/shubham-sharma-06543/univercity-manajment-system/languages",
-      "topics": [],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "pushed_at": "2024-10-06T16:28:36Z",
-      "html_url": "https://github.com/shubham-sharma-06543/univercity-manajment-system",
-      "homepage": "",
-      "fork": false
     }
   ],
   "repoDetails": {
+    "file-transfer-system": {
+      "commits": [
+        {
+          "sha": "bca349d",
+          "message": "Rewrite README with setup steps",
+          "date": "2026-12-13T00:02:16Z"
+        },
+        {
+          "sha": "23ce009",
+          "message": "added readme.md file",
+          "date": "2026-05-02T08:54:24Z"
+        },
+        {
+          "sha": "a3dd5fe",
+          "message": "Initial version: basic file transfer system with Flask and Python",
+          "date": "2026-05-02T08:50:25Z"
+        },
+        {
+          "sha": "2f16b3d",
+          "message": "Initial commit",
+          "date": "2026-05-02T08:48:15Z"
+        }
+      ],
+      "readme": "# File Transfer System\n\nA small app that receives a file from someone over the web. You run it, share the page link, and the file they upload is saved on your machine. A window on screen logs each upload and reads it out loud when a file arrives.\n\nBuilt with Python, Flask and PyQt5.\n\n## How to run\n\nInstall the dependencies, then start the app:\n\n```\npip install flask pyqt5 pyttsx3 pygame\npython app.py\n```\n\nThe Flask page runs on port 5000, so the link you share is your machine's address at that port.\n\n## Where files go\n\nFiles are saved to `uploads/<their name>/`, next to `app.py`. Uploads up to 20 GB are accepted, and a file with the same name is kept as `name (2).ext` instead of being overwritten.\n",
+      "releases": []
+    },
     "shubham-sharma-06543.github.io": {
       "commits": [
+        {
+          "sha": "f04e05e",
+          "message": "chore: sync live GitHub stats, repo details, and sitemap",
+          "date": "2026-12-12T09:39:48Z"
+        },
         {
           "sha": "802fccc",
           "message": "chore: sync live GitHub stats, repo details, and sitemap",
@@ -147,11 +181,6 @@
           "sha": "4347f87",
           "message": "chore: sync live GitHub stats, repo details, and sitemap",
           "date": "2026-12-09T11:32:03Z"
-        },
-        {
-          "sha": "f71b2b2",
-          "message": "chore: sync live GitHub stats, repo details, and sitemap",
-          "date": "2026-12-08T18:35:28Z"
         }
       ],
       "readme": "# shubham-sharma-06543.github.io\n\nMy personal portfolio and project hub — built as a fast static site with semantic HTML, custom CSS, and modular Vanilla JavaScript.\n\nLive site: **[https://shubham-sharma-06543.github.io/](https://shubham-sharma-06543.github.io/)**\n\n## Why I built it this way\n\nI wanted a portfolio that stays up to date on its own without rebuilding or editing HTML every time I push new code. Instead of heavy frameworks or static boilerplate, the site pulls live data directly from GitHub on page load, caches it locally in the browser, and falls back cleanly to a daily-updated snapshot when offline or rate-limited.\n\n## What’s inside\n\n- **5 pages + custom 404** — Home (`index.html`), Work (`work.html`), About (`about.html`), Certificates (`certificates.html`), Contact (`contact.html`), and `404.html`\n- **Live GitHub integration** — Profile stats, repositories with conditional demo/topic metadata, authored pull requests (`is:merged`, `open`, external repos), and recent 30-day public events\n- **Custom SVG charts** — 16-week contribution velocity area graph, codebase language breakdown donut & bar, and a 52-week contribution heatmap with a modal breakdown by month\n- **Device-specific navigation** — Fixed bottom navigation dock on phones, compact top bar on tablets, and full desktop header with a `Ctrl+K` Command Palette that also searches live GitHub repos\n- **Light & Dark themes** — Persisted in `localStorage` with pre-paint initialization so switching pages never ",
@@ -238,58 +267,6 @@
         }
       ],
       "readme": "# evvdroid\n\nEloquence as a text-to-speech engine for Android and Wear OS.\n\nThe speech comes from [openevv](https://github.com/Mudb0y/openevv), a C rebuild of IBM's Embedded ViaVoice. This repo cross-compiles that engine for Android, wraps it in JNI, and puts a `TextToSpeechService` around it. openevv is a submodule and is not edited in place.\n\n## Unofficial\n\nA hobby project. Nobody's product. Not from IBM, Nuance, Cerence, Google or the openevv project, and none of them have endorsed or reviewed it.\n\nIt is not a supported screen reader engine. If you set it as your TalkBack voice and it stops talking, you have to undo that yourself, so read \"Turning it off\" before you turn it on.\n\nNo warranty. See LICENSE, and read the part about language data before redistributing anything.\n\n## What works\n\n* Ten languages, which is every module openevv has: US and British English, Castilian and Mexican Spanish, French of France and of Canada, German, Italian, Polish and Japanese.\n* Eight preset voices: Reed, Shelley, Bobby, Rocko, Glen, Sandy, Grandma, Grandpa. Offered through the Android voice API, so they appear separately.\n* All eight voice parameters: speed, pitch, inflection, head size, roughness, breathiness, volume, gender.\n* Speech rate and pitch from the system settings.\n* Pronunciation dictionaries.\n* Android 6 and later. arm64-v8a, armeabi-v7a, x86_64.\n\n`app/src/androidTest` runs on a device. 82 checks.\n\n## Turning it on\n\nTalkBack settings, Text-to-speech settings, Preferred engin",
-      "releases": []
-    },
-    "file-transfer-system": {
-      "commits": [
-        {
-          "sha": "23ce009",
-          "message": "added readme.md file",
-          "date": "2026-05-02T08:54:24Z"
-        },
-        {
-          "sha": "a3dd5fe",
-          "message": "Initial version: basic file transfer system with Flask and Python",
-          "date": "2026-05-02T08:50:25Z"
-        },
-        {
-          "sha": "2f16b3d",
-          "message": "Initial commit",
-          "date": "2026-05-02T08:48:15Z"
-        }
-      ],
-      "readme": "# File Transfer System (Python)\n\nA simple file transfer system built using Python and Flask that allows users to send files over the internet using a generated link.\n\n## Features\n\n- Upload files through a web interface\n- Receive files directly on the system\n- Progress tracking during upload\n- Username-based file organization\n- Basic duplicate file handling\n\n## Tech Stack\n\n- Python (Flask)\n- HTML, CSS, JavaScript\n- Local file system storage\n\n## How It Works\n\n1. User generates a link\n2. Shares the link with another user\n3. The other user uploads the file\n4. File is received and stored on the system\n\n## Status\n\nThis is an initial version. Improvements and new features will be added in future updates.\n\n## Future Improvements\n\n- File size validation\n- Secure links\n- File expiry system\n- Better UI and performance",
-      "releases": []
-    },
-    "univercity-manajment-system": {
-      "commits": [
-        {
-          "sha": "2ec6f68",
-          "message": "corrected the student details state, changed family details, and added the global states",
-          "date": "2024-10-06T16:28:15Z"
-        },
-        {
-          "sha": "eb83d03",
-          "message": "Merge branch 'main' of https://github.com/divineDev-dotcom/univercity-manajment-system",
-          "date": "2024-10-05T13:16:56Z"
-        },
-        {
-          "sha": "3683bc6",
-          "message": "deleted UseAdmissionStates hook, added Admissioncontext for managing states globally",
-          "date": "2024-10-05T13:15:39Z"
-        },
-        {
-          "sha": "b951089",
-          "message": "Merge branch 'main' of https://github.com/divineDev-dotcom/univercity-manajment-system",
-          "date": "2024-10-04T12:15:20Z"
-        },
-        {
-          "sha": "dba117e",
-          "message": "Family Details Section (Work in Progress)",
-          "date": "2024-10-04T12:07:20Z"
-        }
-      ],
-      "readme": "# univercity-manajment-system\n final project for v.i developers full-stac web development course\n",
       "releases": []
     }
   },
