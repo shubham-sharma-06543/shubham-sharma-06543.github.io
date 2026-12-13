@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-13T04:32:27.420Z",
+  "generatedAt": "2026-12-13T21:44:35.557Z",
   "profile": {
     "login": "shubham-sharma-06543",
     "name": "Shubham Sharma",
     "avatar_url": "https://avatars.githubusercontent.com/u/166599656?v=4",
-    "public_repos": 6,
+    "public_repos": 7,
     "followers": 6,
     "following": 4,
     "bio": "I make websites and small apps. Studying Political Science at ARSD, Delhi University. Learning Python and Android.",
@@ -19,12 +19,59 @@
     "externalReposCount": 2
   },
   "languages": {
+    "Kotlin": 959688,
     "HTML": 110276,
     "JavaScript": 91874,
-    "Python": 47644,
-    "CSS": 31217
+    "CSS": 31217,
+    "Python": 47644
   },
   "repos": [
+    {
+      "name": "ARSD-Campus",
+      "description": "Unofficial, privacy-first Android companion for ARSD College (University of Delhi) — attendance & IA planner, NEP 2022 Auto Timetable, DU exams, syllabi, notices & in-app GitHub updates.",
+      "language": "Kotlin",
+      "languages_url": "https://api.github.com/repos/shubham-sharma-06543/ARSD-Campus/languages",
+      "topics": [
+        "android",
+        "arsd-college",
+        "delhi-university",
+        "jetpack-compose",
+        "kotlin",
+        "material3",
+        "offline-first",
+        "student-portal"
+      ],
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-13T15:35:51Z",
+      "html_url": "https://github.com/shubham-sharma-06543/ARSD-Campus",
+      "homepage": "https://github.com/shubham-sharma-06543/ARSD-Campus/releases",
+      "fork": false
+    },
+    {
+      "name": "shubham-sharma-06543.github.io",
+      "description": "Personal portfolio website built with HTML, CSS, and Vanilla JS, featuring live GitHub stats, activity graphs, and multi-device UI.",
+      "language": "HTML",
+      "languages_url": "https://api.github.com/repos/shubham-sharma-06543/shubham-sharma-06543.github.io/languages",
+      "topics": [
+        "css",
+        "github-api",
+        "github-pages",
+        "html",
+        "html-css-javascript",
+        "javascript",
+        "portfolio",
+        "responsive-design",
+        "vanilla-javascript",
+        "web-development"
+      ],
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-13T04:32:28Z",
+      "html_url": "https://github.com/shubham-sharma-06543/shubham-sharma-06543.github.io",
+      "homepage": "https://shubham-sharma-06543.github.io/",
+      "fork": false
+    },
     {
       "name": "file-transfer-system",
       "description": "A small file transfer app built with Python, Flask and PyQt5. Share a link, and the file someone uploads is saved on your machine.",
@@ -55,30 +102,6 @@
       "pushed_at": "2026-12-13T00:01:55Z",
       "html_url": "https://github.com/shubham-sharma-06543/shubham-sharma-06543",
       "homepage": "",
-      "fork": false
-    },
-    {
-      "name": "shubham-sharma-06543.github.io",
-      "description": "Personal portfolio website built with HTML, CSS, and Vanilla JS, featuring live GitHub stats, activity graphs, and multi-device UI.",
-      "language": "HTML",
-      "languages_url": "https://api.github.com/repos/shubham-sharma-06543/shubham-sharma-06543.github.io/languages",
-      "topics": [
-        "css",
-        "github-api",
-        "github-pages",
-        "html",
-        "html-css-javascript",
-        "javascript",
-        "portfolio",
-        "responsive-design",
-        "vanilla-javascript",
-        "web-development"
-      ],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "pushed_at": "2026-12-12T09:39:49Z",
-      "html_url": "https://github.com/shubham-sharma-06543/shubham-sharma-06543.github.io",
-      "homepage": "https://shubham-sharma-06543.github.io/",
       "fork": false
     },
     {
@@ -129,6 +152,77 @@
     }
   ],
   "repoDetails": {
+    "ARSD-Campus": {
+      "commits": [
+        {
+          "sha": "1f9de1b",
+          "message": "Note the faculty rules and the What's new section in the change list",
+          "date": "2026-12-13T15:26:17Z"
+        },
+        {
+          "sha": "de7d5c4",
+          "message": "Fix the two tests the new rules broke",
+          "date": "2026-12-13T15:23:17Z"
+        },
+        {
+          "sha": "98bd97c",
+          "message": "Identify a teacher by their code, and say so when a paper has two",
+          "date": "2026-12-13T15:21:20Z"
+        },
+        {
+          "sha": "229e8fd",
+          "message": "Fix the compile errors the past papers wiring introduced",
+          "date": "2026-12-13T15:19:06Z"
+        },
+        {
+          "sha": "4a3d4c9",
+          "message": "Read past papers from the library that has them, and put the whole change list in the update screen",
+          "date": "2026-12-13T15:17:36Z"
+        }
+      ],
+      "readme": "# ARSD Campus\n\n[![Android CI](https://github.com/shubham-sharma-06543/ARSD-Campus/actions/workflows/ci.yml/badge.svg)](https://github.com/shubham-sharma-06543/ARSD-Campus/actions/workflows/ci.yml)\n[![Latest Release](https://img.shields.io/github/v/release/shubham-sharma-06543/ARSD-Campus?label=Release)](https://github.com/shubham-sharma-06543/ARSD-Campus/releases/latest)\n[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)\n![Android Min SDK 21](https://img.shields.io/badge/Android-5.0%2B%20(API%2021--35)-3DDC84)\n\nAn independent, privacy-first, offline-capable Android companion app for students of **Atma Ram Sanatan Dharma College (ARSD), University of Delhi**, built natively with **Kotlin** and **Jetpack Compose (Material 3)**.\n\nARSD Campus brings your student portal attendance, internal marks, timetable, NEP 2022/UGCF college Excel timetables, DU exam date sheets, syllabi, study notes, previous year question papers, and official notices together in one clean native app — with **zero intermediary servers**.\n\n> **Download:** Get the latest signed APK from [**GitHub Releases**](https://github.com/shubham-sharma-06543/ARSD-Campus/releases/latest) or update directly inside the app via **Profile → Settings → App updates & GitHub**.\n\n---\n\n## Disclaimer (Please Read)\n\n- **Unofficial Student Project:** ARSD Campus is an independent open-source project built by **Shubham Sharma** to make campus life easier and more accessible. It is **not** officially affiliat",
+      "releases": [
+        {
+          "tag_name": "v2.3.8",
+          "html_url": "https://github.com/shubham-sharma-06543/ARSD-Campus/releases/tag/v2.3.8"
+        },
+        {
+          "tag_name": "v2.3.7",
+          "html_url": "https://github.com/shubham-sharma-06543/ARSD-Campus/releases/tag/v2.3.7"
+        }
+      ]
+    },
+    "shubham-sharma-06543.github.io": {
+      "commits": [
+        {
+          "sha": "1f6defa",
+          "message": "chore: sync live GitHub stats, repo details, and sitemap",
+          "date": "2026-12-13T04:32:27Z"
+        },
+        {
+          "sha": "f04e05e",
+          "message": "chore: sync live GitHub stats, repo details, and sitemap",
+          "date": "2026-12-12T09:39:48Z"
+        },
+        {
+          "sha": "802fccc",
+          "message": "chore: sync live GitHub stats, repo details, and sitemap",
+          "date": "2026-12-11T15:13:44Z"
+        },
+        {
+          "sha": "48a407e",
+          "message": "chore: sync live GitHub stats, repo details, and sitemap",
+          "date": "2026-12-10T22:53:24Z"
+        },
+        {
+          "sha": "62158b2",
+          "message": "chore: sync live GitHub stats, repo details, and sitemap",
+          "date": "2026-12-10T03:10:44Z"
+        }
+      ],
+      "readme": "# shubham-sharma-06543.github.io\n\nMy personal portfolio and project hub — built as a fast static site with semantic HTML, custom CSS, and modular Vanilla JavaScript.\n\nLive site: **[https://shubham-sharma-06543.github.io/](https://shubham-sharma-06543.github.io/)**\n\n## Why I built it this way\n\nI wanted a portfolio that stays up to date on its own without rebuilding or editing HTML every time I push new code. Instead of heavy frameworks or static boilerplate, the site pulls live data directly from GitHub on page load, caches it locally in the browser, and falls back cleanly to a daily-updated snapshot when offline or rate-limited.\n\n## What’s inside\n\n- **5 pages + custom 404** — Home (`index.html`), Work (`work.html`), About (`about.html`), Certificates (`certificates.html`), Contact (`contact.html`), and `404.html`\n- **Live GitHub integration** — Profile stats, repositories with conditional demo/topic metadata, authored pull requests (`is:merged`, `open`, external repos), and recent 30-day public events\n- **Custom SVG charts** — 16-week contribution velocity area graph, codebase language breakdown donut & bar, and a 52-week contribution heatmap with a modal breakdown by month\n- **Device-specific navigation** — Fixed bottom navigation dock on phones, compact top bar on tablets, and full desktop header with a `Ctrl+K` Command Palette that also searches live GitHub repos\n- **Light & Dark themes** — Persisted in `localStorage` with pre-paint initialization so switching pages never ",
+      "releases": []
+    },
     "file-transfer-system": {
       "commits": [
         {
@@ -153,37 +247,6 @@
         }
       ],
       "readme": "# File Transfer System\n\nA small app that receives a file from someone over the web. You run it, share the page link, and the file they upload is saved on your machine. A window on screen logs each upload and reads it out loud when a file arrives.\n\nBuilt with Python, Flask and PyQt5.\n\n## How to run\n\nInstall the dependencies, then start the app:\n\n```\npip install flask pyqt5 pyttsx3 pygame\npython app.py\n```\n\nThe Flask page runs on port 5000, so the link you share is your machine's address at that port.\n\n## Where files go\n\nFiles are saved to `uploads/<their name>/`, next to `app.py`. Uploads up to 20 GB are accepted, and a file with the same name is kept as `name (2).ext` instead of being overwritten.\n",
-      "releases": []
-    },
-    "shubham-sharma-06543.github.io": {
-      "commits": [
-        {
-          "sha": "f04e05e",
-          "message": "chore: sync live GitHub stats, repo details, and sitemap",
-          "date": "2026-12-12T09:39:48Z"
-        },
-        {
-          "sha": "802fccc",
-          "message": "chore: sync live GitHub stats, repo details, and sitemap",
-          "date": "2026-12-11T15:13:44Z"
-        },
-        {
-          "sha": "48a407e",
-          "message": "chore: sync live GitHub stats, repo details, and sitemap",
-          "date": "2026-12-10T22:53:24Z"
-        },
-        {
-          "sha": "62158b2",
-          "message": "chore: sync live GitHub stats, repo details, and sitemap",
-          "date": "2026-12-10T03:10:44Z"
-        },
-        {
-          "sha": "4347f87",
-          "message": "chore: sync live GitHub stats, repo details, and sitemap",
-          "date": "2026-12-09T11:32:03Z"
-        }
-      ],
-      "readme": "# shubham-sharma-06543.github.io\n\nMy personal portfolio and project hub — built as a fast static site with semantic HTML, custom CSS, and modular Vanilla JavaScript.\n\nLive site: **[https://shubham-sharma-06543.github.io/](https://shubham-sharma-06543.github.io/)**\n\n## Why I built it this way\n\nI wanted a portfolio that stays up to date on its own without rebuilding or editing HTML every time I push new code. Instead of heavy frameworks or static boilerplate, the site pulls live data directly from GitHub on page load, caches it locally in the browser, and falls back cleanly to a daily-updated snapshot when offline or rate-limited.\n\n## What’s inside\n\n- **5 pages + custom 404** — Home (`index.html`), Work (`work.html`), About (`about.html`), Certificates (`certificates.html`), Contact (`contact.html`), and `404.html`\n- **Live GitHub integration** — Profile stats, repositories with conditional demo/topic metadata, authored pull requests (`is:merged`, `open`, external repos), and recent 30-day public events\n- **Custom SVG charts** — 16-week contribution velocity area graph, codebase language breakdown donut & bar, and a 52-week contribution heatmap with a modal breakdown by month\n- **Device-specific navigation** — Fixed bottom navigation dock on phones, compact top bar on tablets, and full desktop header with a `Ctrl+K` Command Palette that also searches live GitHub repos\n- **Light & Dark themes** — Persisted in `localStorage` with pre-paint initialization so switching pages never ",
       "releases": []
     },
     "whatSnap": {
@@ -555,6 +618,34 @@
   ],
   "events": [
     {
+      "id": "30056722774",
+      "type": "PushEvent",
+      "created_at": "2026-12-12T23:56:55Z",
+      "repo": {
+        "name": "shubham-sharma-06543/shubham-sharma-06543"
+      },
+      "payload": {
+        "action": null,
+        "ref_type": null,
+        "ref": "refs/heads/main",
+        "size": null
+      }
+    },
+    {
+      "id": "30050756600",
+      "type": "PushEvent",
+      "created_at": "2026-12-13T00:01:56Z",
+      "repo": {
+        "name": "shubham-sharma-06543/shubham-sharma-06543"
+      },
+      "payload": {
+        "action": null,
+        "ref_type": null,
+        "ref": "refs/heads/main",
+        "size": null
+      }
+    },
+    {
       "id": "22982231504",
       "type": "IssueCommentEvent",
       "created_at": "2026-12-10T16:01:42Z",
@@ -866,34 +957,6 @@
       "id": "22625075368",
       "type": "IssuesEvent",
       "created_at": "2026-12-08T02:00:14Z",
-      "repo": {
-        "name": "aryanchoudharypro/whatSnap"
-      },
-      "payload": {
-        "action": "opened",
-        "ref_type": null,
-        "ref": null,
-        "size": null
-      }
-    },
-    {
-      "id": "22624992510",
-      "type": "IssuesEvent",
-      "created_at": "2026-12-08T01:59:15Z",
-      "repo": {
-        "name": "aryanchoudharypro/whatSnap"
-      },
-      "payload": {
-        "action": "opened",
-        "ref_type": null,
-        "ref": null,
-        "size": null
-      }
-    },
-    {
-      "id": "22624311458",
-      "type": "IssuesEvent",
-      "created_at": "2026-12-08T01:51:20Z",
       "repo": {
         "name": "aryanchoudharypro/whatSnap"
       },
