@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T21:44:35.557Z",
+  "generatedAt": "2026-12-14T14:15:45.623Z",
   "profile": {
     "login": "shubham-sharma-06543",
     "name": "Shubham Sharma",
@@ -12,14 +12,14 @@
     "html_url": "https://github.com/shubham-sharma-06543"
   },
   "insights": {
-    "currentStreak": 2,
+    "currentStreak": 3,
     "longestStreak": 13,
     "mostActiveWeekday": "Saturday",
     "mergedPrs": 18,
     "externalReposCount": 2
   },
   "languages": {
-    "Kotlin": 959688,
+    "Kotlin": 1183259,
     "HTML": 110276,
     "JavaScript": 91874,
     "CSS": 31217,
@@ -43,7 +43,7 @@
       ],
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-13T15:35:51Z",
+      "pushed_at": "2026-12-14T13:59:57Z",
       "html_url": "https://github.com/shubham-sharma-06543/ARSD-Campus",
       "homepage": "https://github.com/shubham-sharma-06543/ARSD-Campus/releases",
       "fork": false
@@ -67,7 +67,7 @@
       ],
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-13T04:32:28Z",
+      "pushed_at": "2026-12-13T21:44:36Z",
       "html_url": "https://github.com/shubham-sharma-06543/shubham-sharma-06543.github.io",
       "homepage": "https://shubham-sharma-06543.github.io/",
       "fork": false
@@ -155,45 +155,50 @@
     "ARSD-Campus": {
       "commits": [
         {
-          "sha": "1f9de1b",
-          "message": "Note the faculty rules and the What's new section in the change list",
-          "date": "2026-12-13T15:26:17Z"
+          "sha": "c278d6c",
+          "message": "Release 2.4.22",
+          "date": "2026-12-14T13:55:59Z"
         },
         {
-          "sha": "de7d5c4",
-          "message": "Fix the two tests the new rules broke",
-          "date": "2026-12-13T15:23:17Z"
+          "sha": "60b01c4",
+          "message": "Rebuild the updater: a resume that stays correct, real progress, a named step for every failure",
+          "date": "2026-12-14T13:51:56Z"
         },
         {
-          "sha": "98bd97c",
-          "message": "Identify a teacher by their code, and say so when a paper has two",
-          "date": "2026-12-13T15:21:20Z"
+          "sha": "dbfdc9c",
+          "message": "Release 2.4.21",
+          "date": "2026-12-14T13:07:58Z"
         },
         {
-          "sha": "229e8fd",
-          "message": "Fix the compile errors the past papers wiring introduced",
-          "date": "2026-12-13T15:19:06Z"
+          "sha": "333f709",
+          "message": "Keep the last crash on the phone, and stop the update tap from closing the app",
+          "date": "2026-12-14T13:04:05Z"
         },
         {
-          "sha": "4a3d4c9",
-          "message": "Read past papers from the library that has them, and put the whole change list in the update screen",
-          "date": "2026-12-13T15:17:36Z"
+          "sha": "303245e",
+          "message": "Release 2.4.20",
+          "date": "2026-12-14T10:42:07Z"
         }
       ],
       "readme": "# ARSD Campus\n\n[![Android CI](https://github.com/shubham-sharma-06543/ARSD-Campus/actions/workflows/ci.yml/badge.svg)](https://github.com/shubham-sharma-06543/ARSD-Campus/actions/workflows/ci.yml)\n[![Latest Release](https://img.shields.io/github/v/release/shubham-sharma-06543/ARSD-Campus?label=Release)](https://github.com/shubham-sharma-06543/ARSD-Campus/releases/latest)\n[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)\n![Android Min SDK 21](https://img.shields.io/badge/Android-5.0%2B%20(API%2021--35)-3DDC84)\n\nAn independent, privacy-first, offline-capable Android companion app for students of **Atma Ram Sanatan Dharma College (ARSD), University of Delhi**, built natively with **Kotlin** and **Jetpack Compose (Material 3)**.\n\nARSD Campus brings your student portal attendance, internal marks, timetable, NEP 2022/UGCF college Excel timetables, DU exam date sheets, syllabi, study notes, previous year question papers, and official notices together in one clean native app — with **zero intermediary servers**.\n\n> **Download:** Get the latest signed APK from [**GitHub Releases**](https://github.com/shubham-sharma-06543/ARSD-Campus/releases/latest) or update directly inside the app via **Profile → Settings → App updates & GitHub**.\n\n---\n\n## Disclaimer (Please Read)\n\n- **Unofficial Student Project:** ARSD Campus is an independent open-source project built by **Shubham Sharma** to make campus life easier and more accessible. It is **not** officially affiliat",
       "releases": [
         {
-          "tag_name": "v2.3.8",
-          "html_url": "https://github.com/shubham-sharma-06543/ARSD-Campus/releases/tag/v2.3.8"
+          "tag_name": "v2.4.22",
+          "html_url": "https://github.com/shubham-sharma-06543/ARSD-Campus/releases/tag/v2.4.22"
         },
         {
-          "tag_name": "v2.3.7",
-          "html_url": "https://github.com/shubham-sharma-06543/ARSD-Campus/releases/tag/v2.3.7"
+          "tag_name": "v2.4.21",
+          "html_url": "https://github.com/shubham-sharma-06543/ARSD-Campus/releases/tag/v2.4.21"
         }
       ]
     },
     "shubham-sharma-06543.github.io": {
       "commits": [
+        {
+          "sha": "bab021e",
+          "message": "chore: sync live GitHub stats, repo details, and sitemap",
+          "date": "2026-12-13T21:44:35Z"
+        },
         {
           "sha": "1f6defa",
           "message": "chore: sync live GitHub stats, repo details, and sitemap",
@@ -213,11 +218,6 @@
           "sha": "48a407e",
           "message": "chore: sync live GitHub stats, repo details, and sitemap",
           "date": "2026-12-10T22:53:24Z"
-        },
-        {
-          "sha": "62158b2",
-          "message": "chore: sync live GitHub stats, repo details, and sitemap",
-          "date": "2026-12-10T03:10:44Z"
         }
       ],
       "readme": "# shubham-sharma-06543.github.io\n\nMy personal portfolio and project hub — built as a fast static site with semantic HTML, custom CSS, and modular Vanilla JavaScript.\n\nLive site: **[https://shubham-sharma-06543.github.io/](https://shubham-sharma-06543.github.io/)**\n\n## Why I built it this way\n\nI wanted a portfolio that stays up to date on its own without rebuilding or editing HTML every time I push new code. Instead of heavy frameworks or static boilerplate, the site pulls live data directly from GitHub on page load, caches it locally in the browser, and falls back cleanly to a daily-updated snapshot when offline or rate-limited.\n\n## What’s inside\n\n- **5 pages + custom 404** — Home (`index.html`), Work (`work.html`), About (`about.html`), Certificates (`certificates.html`), Contact (`contact.html`), and `404.html`\n- **Live GitHub integration** — Profile stats, repositories with conditional demo/topic metadata, authored pull requests (`is:merged`, `open`, external repos), and recent 30-day public events\n- **Custom SVG charts** — 16-week contribution velocity area graph, codebase language breakdown donut & bar, and a 52-week contribution heatmap with a modal breakdown by month\n- **Device-specific navigation** — Fixed bottom navigation dock on phones, compact top bar on tablets, and full desktop header with a `Ctrl+K` Command Palette that also searches live GitHub repos\n- **Light & Dark themes** — Persisted in `localStorage` with pre-paint initialization so switching pages never ",
@@ -618,11 +618,11 @@
   ],
   "events": [
     {
-      "id": "30056722774",
+      "id": "30138905956",
       "type": "PushEvent",
-      "created_at": "2026-12-12T23:56:55Z",
+      "created_at": "2026-12-14T08:38:45Z",
       "repo": {
-        "name": "shubham-sharma-06543/shubham-sharma-06543"
+        "name": "shubham-sharma-06543/ARSD-Campus"
       },
       "payload": {
         "action": null,
@@ -632,11 +632,11 @@
       }
     },
     {
-      "id": "30050756600",
+      "id": "30138825400",
       "type": "PushEvent",
-      "created_at": "2026-12-13T00:01:56Z",
+      "created_at": "2026-12-13T14:27:00Z",
       "repo": {
-        "name": "shubham-sharma-06543/shubham-sharma-06543"
+        "name": "shubham-sharma-06543/ARSD-Campus"
       },
       "payload": {
         "action": null,
@@ -646,324 +646,324 @@
       }
     },
     {
-      "id": "22982231504",
-      "type": "IssueCommentEvent",
-      "created_at": "2026-12-10T16:01:42Z",
+      "id": "30136582094",
+      "type": "PushEvent",
+      "created_at": "2026-12-13T15:26:19Z",
       "repo": {
-        "name": "aryanchoudharypro/whatSnap"
+        "name": "shubham-sharma-06543/ARSD-Campus"
       },
       "payload": {
-        "action": "created",
+        "action": null,
         "ref_type": null,
-        "ref": null,
+        "ref": "refs/heads/dev/fix-2.3.8",
         "size": null
       }
     },
     {
-      "id": "22981497555",
-      "type": "IssuesEvent",
-      "created_at": "2026-12-10T15:55:12Z",
+      "id": "30135782377",
+      "type": "PushEvent",
+      "created_at": "2026-12-13T15:19:08Z",
       "repo": {
-        "name": "aryanchoudharypro/whatSnap"
+        "name": "shubham-sharma-06543/ARSD-Campus"
       },
       "payload": {
-        "action": "reopened",
+        "action": null,
         "ref_type": null,
-        "ref": null,
+        "ref": "refs/heads/dev/fix-2.3.8",
         "size": null
       }
     },
     {
-      "id": "22981099345",
-      "type": "IssueCommentEvent",
-      "created_at": "2026-12-10T15:51:53Z",
+      "id": "30133338623",
+      "type": "CreateEvent",
+      "created_at": "2026-12-13T13:33:57Z",
       "repo": {
-        "name": "aryanchoudharypro/whatSnap"
+        "name": "shubham-sharma-06543/ARSD-Campus"
       },
       "payload": {
-        "action": "created",
-        "ref_type": null,
-        "ref": null,
+        "action": null,
+        "ref_type": "branch",
+        "ref": "dev/fix-2.3.2",
         "size": null
       }
     },
     {
-      "id": "22981097895",
-      "type": "IssuesEvent",
-      "created_at": "2026-12-10T15:51:54Z",
+      "id": "30126259600",
+      "type": "CreateEvent",
+      "created_at": "2026-12-13T13:47:18Z",
       "repo": {
-        "name": "aryanchoudharypro/whatSnap"
+        "name": "shubham-sharma-06543/ARSD-Campus"
       },
       "payload": {
-        "action": "closed",
-        "ref_type": null,
-        "ref": null,
+        "action": null,
+        "ref_type": "branch",
+        "ref": "dev/fix-2.3.3",
         "size": null
       }
     },
     {
-      "id": "22629026497",
-      "type": "IssuesEvent",
-      "created_at": "2026-12-08T02:49:53Z",
+      "id": "30125447101",
+      "type": "CreateEvent",
+      "created_at": "2026-12-14T06:36:44Z",
       "repo": {
-        "name": "aryanchoudharypro/whatSnap"
+        "name": "shubham-sharma-06543/ARSD-Campus"
       },
       "payload": {
-        "action": "opened",
-        "ref_type": null,
-        "ref": null,
+        "action": null,
+        "ref_type": "branch",
+        "ref": "ci/notices-fix",
         "size": null
       }
     },
     {
-      "id": "22628971986",
-      "type": "IssuesEvent",
-      "created_at": "2026-12-08T02:49:12Z",
+      "id": "30124865074",
+      "type": "CreateEvent",
+      "created_at": "2026-12-14T06:44:39Z",
       "repo": {
-        "name": "aryanchoudharypro/whatSnap"
+        "name": "shubham-sharma-06543/ARSD-Campus"
       },
       "payload": {
-        "action": "opened",
-        "ref_type": null,
-        "ref": null,
+        "action": null,
+        "ref_type": "branch",
+        "ref": "dev/release-2.4.14",
         "size": null
       }
     },
     {
-      "id": "22628912443",
-      "type": "IssuesEvent",
-      "created_at": "2026-12-08T02:48:23Z",
+      "id": "30124852137",
+      "type": "PushEvent",
+      "created_at": "2026-12-14T06:44:32Z",
       "repo": {
-        "name": "aryanchoudharypro/whatSnap"
+        "name": "shubham-sharma-06543/ARSD-Campus"
       },
       "payload": {
-        "action": "opened",
+        "action": null,
         "ref_type": null,
-        "ref": null,
+        "ref": "refs/heads/main",
         "size": null
       }
     },
     {
-      "id": "22626212513",
-      "type": "IssuesEvent",
-      "created_at": "2026-12-08T02:14:06Z",
+      "id": "30124134886",
+      "type": "PushEvent",
+      "created_at": "2026-12-13T13:25:31Z",
       "repo": {
-        "name": "aryanchoudharypro/whatSnap"
+        "name": "shubham-sharma-06543/ARSD-Campus"
       },
       "payload": {
-        "action": "opened",
+        "action": null,
         "ref_type": null,
-        "ref": null,
+        "ref": "refs/heads/main",
         "size": null
       }
     },
     {
-      "id": "22626114773",
-      "type": "IssuesEvent",
-      "created_at": "2026-12-08T02:12:54Z",
+      "id": "30119543802",
+      "type": "PushEvent",
+      "created_at": "2026-12-14T05:53:59Z",
       "repo": {
-        "name": "aryanchoudharypro/whatSnap"
+        "name": "shubham-sharma-06543/ARSD-Campus"
       },
       "payload": {
-        "action": "opened",
+        "action": null,
         "ref_type": null,
-        "ref": null,
+        "ref": "refs/heads/main",
         "size": null
       }
     },
     {
-      "id": "22625902437",
-      "type": "IssuesEvent",
-      "created_at": "2026-12-08T02:10:14Z",
+      "id": "30119333693",
+      "type": "PushEvent",
+      "created_at": "2026-12-14T05:39:08Z",
       "repo": {
-        "name": "aryanchoudharypro/whatSnap"
+        "name": "shubham-sharma-06543/ARSD-Campus"
       },
       "payload": {
-        "action": "opened",
+        "action": null,
         "ref_type": null,
-        "ref": null,
+        "ref": "refs/heads/main",
         "size": null
       }
     },
     {
-      "id": "22625852105",
-      "type": "IssuesEvent",
-      "created_at": "2026-12-08T02:09:38Z",
+      "id": "30117995301",
+      "type": "PushEvent",
+      "created_at": "2026-12-13T13:39:17Z",
       "repo": {
-        "name": "aryanchoudharypro/whatSnap"
+        "name": "shubham-sharma-06543/ARSD-Campus"
       },
       "payload": {
-        "action": "opened",
+        "action": null,
         "ref_type": null,
-        "ref": null,
+        "ref": "refs/heads/main",
         "size": null
       }
     },
     {
-      "id": "22625807167",
-      "type": "IssuesEvent",
-      "created_at": "2026-12-08T02:09:05Z",
+      "id": "30115424852",
+      "type": "PushEvent",
+      "created_at": "2026-12-13T15:26:20Z",
       "repo": {
-        "name": "aryanchoudharypro/whatSnap"
+        "name": "shubham-sharma-06543/ARSD-Campus"
       },
       "payload": {
-        "action": "opened",
+        "action": null,
         "ref_type": null,
-        "ref": null,
+        "ref": "refs/heads/main",
         "size": null
       }
     },
     {
-      "id": "22625758436",
-      "type": "IssuesEvent",
-      "created_at": "2026-12-08T02:08:30Z",
+      "id": "30114917866",
+      "type": "PushEvent",
+      "created_at": "2026-12-13T15:21:21Z",
       "repo": {
-        "name": "aryanchoudharypro/whatSnap"
+        "name": "shubham-sharma-06543/ARSD-Campus"
       },
       "payload": {
-        "action": "opened",
+        "action": null,
         "ref_type": null,
-        "ref": null,
+        "ref": "refs/heads/dev/fix-2.3.8",
         "size": null
       }
     },
     {
-      "id": "22625706806",
-      "type": "IssuesEvent",
-      "created_at": "2026-12-08T02:07:53Z",
+      "id": "30113124955",
+      "type": "PushEvent",
+      "created_at": "2026-12-13T11:34:45Z",
       "repo": {
-        "name": "aryanchoudharypro/whatSnap"
+        "name": "shubham-sharma-06543/ARSD-Campus"
       },
       "payload": {
-        "action": "opened",
+        "action": null,
         "ref_type": null,
-        "ref": null,
+        "ref": "refs/heads/main",
         "size": null
       }
     },
     {
-      "id": "22625645288",
-      "type": "IssuesEvent",
-      "created_at": "2026-12-08T02:07:08Z",
+      "id": "30112349245",
+      "type": "CreateEvent",
+      "created_at": "2026-12-14T04:31:07Z",
       "repo": {
-        "name": "aryanchoudharypro/whatSnap"
+        "name": "shubham-sharma-06543/ARSD-Campus"
       },
       "payload": {
-        "action": "opened",
-        "ref_type": null,
-        "ref": null,
+        "action": null,
+        "ref_type": "branch",
+        "ref": "dev/fix-2.4.8",
         "size": null
       }
     },
     {
-      "id": "22625570870",
-      "type": "IssuesEvent",
-      "created_at": "2026-12-08T02:06:13Z",
+      "id": "30110710877",
+      "type": "CreateEvent",
+      "created_at": "2026-12-13T14:33:48Z",
       "repo": {
-        "name": "aryanchoudharypro/whatSnap"
+        "name": "shubham-sharma-06543/ARSD-Campus"
       },
       "payload": {
-        "action": "opened",
-        "ref_type": null,
-        "ref": null,
+        "action": null,
+        "ref_type": "branch",
+        "ref": "dev/fix-2.3.6",
         "size": null
       }
     },
     {
-      "id": "22625489478",
-      "type": "IssuesEvent",
-      "created_at": "2026-12-08T02:05:09Z",
+      "id": "30109966142",
+      "type": "CreateEvent",
+      "created_at": "2026-12-13T14:24:20Z",
       "repo": {
-        "name": "aryanchoudharypro/whatSnap"
+        "name": "shubham-sharma-06543/ARSD-Campus"
       },
       "payload": {
-        "action": "opened",
-        "ref_type": null,
-        "ref": null,
+        "action": null,
+        "ref_type": "branch",
+        "ref": "dev/fix-2.3.5",
         "size": null
       }
     },
     {
-      "id": "22625427800",
-      "type": "IssuesEvent",
-      "created_at": "2026-12-08T02:04:23Z",
+      "id": "30108282081",
+      "type": "PushEvent",
+      "created_at": "2026-12-14T03:56:23Z",
       "repo": {
-        "name": "aryanchoudharypro/whatSnap"
+        "name": "shubham-sharma-06543/ARSD-Campus"
       },
       "payload": {
-        "action": "opened",
+        "action": null,
         "ref_type": null,
-        "ref": null,
+        "ref": "refs/heads/main",
         "size": null
       }
     },
     {
-      "id": "22625366433",
-      "type": "IssuesEvent",
-      "created_at": "2026-12-08T02:03:39Z",
+      "id": "30108012396",
+      "type": "PushEvent",
+      "created_at": "2026-12-13T15:23:18Z",
       "repo": {
-        "name": "aryanchoudharypro/whatSnap"
+        "name": "shubham-sharma-06543/ARSD-Campus"
       },
       "payload": {
-        "action": "opened",
+        "action": null,
         "ref_type": null,
-        "ref": null,
+        "ref": "refs/heads/dev/fix-2.3.8",
         "size": null
       }
     },
     {
-      "id": "22625302377",
-      "type": "IssuesEvent",
-      "created_at": "2026-12-08T02:02:54Z",
+      "id": "30107755695",
+      "type": "CreateEvent",
+      "created_at": "2026-12-14T03:49:42Z",
       "repo": {
-        "name": "aryanchoudharypro/whatSnap"
+        "name": "shubham-sharma-06543/ARSD-Campus"
       },
       "payload": {
-        "action": "opened",
-        "ref_type": null,
-        "ref": null,
+        "action": null,
+        "ref_type": "branch",
+        "ref": "dev/fix-2.4.6",
         "size": null
       }
     },
     {
-      "id": "22625235174",
-      "type": "IssuesEvent",
-      "created_at": "2026-12-08T02:02:08Z",
+      "id": "30106117723",
+      "type": "PushEvent",
+      "created_at": "2026-12-13T15:04:01Z",
       "repo": {
-        "name": "aryanchoudharypro/whatSnap"
+        "name": "shubham-sharma-06543/ARSD-Campus"
       },
       "payload": {
-        "action": "opened",
+        "action": null,
         "ref_type": null,
-        "ref": null,
+        "ref": "refs/heads/main",
         "size": null
       }
     },
     {
-      "id": "22625179527",
-      "type": "IssuesEvent",
-      "created_at": "2026-12-08T02:01:27Z",
+      "id": "30103947114",
+      "type": "CreateEvent",
+      "created_at": "2026-12-14T03:08:50Z",
       "repo": {
-        "name": "aryanchoudharypro/whatSnap"
+        "name": "shubham-sharma-06543/ARSD-Campus"
       },
       "payload": {
-        "action": "opened",
-        "ref_type": null,
-        "ref": null,
+        "action": null,
+        "ref_type": "branch",
+        "ref": "dev/fix-2.4.4",
         "size": null
       }
     },
     {
-      "id": "22625075368",
-      "type": "IssuesEvent",
-      "created_at": "2026-12-08T02:00:14Z",
+      "id": "30103423833",
+      "type": "PushEvent",
+      "created_at": "2026-12-13T14:52:28Z",
       "repo": {
-        "name": "aryanchoudharypro/whatSnap"
+        "name": "shubham-sharma-06543/ARSD-Campus"
       },
       "payload": {
-        "action": "opened",
+        "action": null,
         "ref_type": null,
-        "ref": null,
+        "ref": "refs/heads/dev/fix-2.3.6",
         "size": null
       }
     }
