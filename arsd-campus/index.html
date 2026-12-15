@@ -187,6 +187,23 @@ section{padding:clamp(34px,4.6vw,64px) 0}
   .btn{width:100%}
   .cta{gap:10px}
 }
+/* planned */
+.plan{padding:clamp(30px,4.2vw,58px) 0}
+.plan-box{border:1px dashed var(--line);border-radius:var(--radius-lg);padding:clamp(20px,3.2vw,36px);background:var(--surface)}
+@media (prefers-color-scheme: light){.plan-box{background:var(--surface-2)}}
+.plan .head{margin-bottom:clamp(16px,2.2vw,24px)}
+.plan .kicker{color:var(--dim)}
+.plan-chip{display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--warn);border:1px solid currentColor;border-radius:var(--pill);padding:2px 9px;margin-right:8px;position:relative;top:-1px}
+.plan-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media (max-width:820px){.plan-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:540px){.plan-grid{grid-template-columns:1fr}}
+.plan-grid li{border:1px dashed var(--line);border-radius:14px;padding:14px 16px}
+.plan-grid h3{font-family:var(--font-body);font-size:1rem;font-weight:700;margin:0 0 3px;letter-spacing:-.01em;color:var(--text)}
+.plan-grid p{margin:0;color:var(--muted);font-size:var(--step--1);line-height:1.5}
+/* closing */
+.closing{padding:clamp(44px,6vw,86px) 0;text-align:center;border-top:1px solid var(--line-soft)}
+.closing h2{font-size:var(--step-3);max-width:20em;margin:0 auto 12px;text-wrap:balance}
+.closing p{color:var(--muted);max-width:38em;margin:0 auto}
 </style>
 </head>
 <body>
@@ -307,6 +324,29 @@ section{padding:clamp(34px,4.6vw,64px) 0}
       <figure><img src="https://cdn.jsdelivr.net/gh/shubham-sharma-06543/ARSD-Campus@main/docs/screens/channel-large-file.png" width="560" height="1243" alt="A channel post with a file larger than 30 MB, showing the file name, its size and a line saying it is too large to open here." loading="lazy"><figcaption>A file over 30 MB says its name and size instead of failing silently.</figcaption></figure>
     </div>
     <p style="color:var(--muted);margin-top:16px">Photos, PDFs and documents open inside the app, a copy stays on the phone so a second visit is instant, and the whole history is there to scroll back through. It is part of the current release, 2.5.11. Every ARSD student can use the app, any batch and any course; if your batch has its own channel and you want it added, <a href="mailto:shubham.ss06543@gmail.com">write to me</a>.</p>
+  </div>
+</section>
+
+<section id="next" class="plan" aria-labelledby="next-h">
+  <div class="wrap">
+    <div class="plan-box">
+      <div class="head">
+        <span class="kicker">Planned, not shipped</span>
+        <h2 id="next-h">Coming next</h2>
+        <p><span class="plan-chip">Planned</span> All of these are planned. None of them is in the app yet.</p>
+      </div>
+      <ul class="plan-grid">
+        <li><h3>Notifications</h3><p>A new post reaches you straight away, with the photo and two buttons.</p></li>
+        <li><h3>College announcements</h3><p>The college's own announcement channel, readable inside the app in its own place.</p></li>
+        <li><h3>A rebuilt Home</h3><p>Next exam first, then updates, attendance, notices and today's timetable.</p></li>
+        <li><h3>A home screen widget</h3><p>Attendance and the next exam at a glance.</p></li>
+        <li><h3>Add to calendar</h3><p>Add an exam to the phone's calendar in one tap.</p></li>
+        <li><h3>Export as a PDF</h3><p>Export your own record as a PDF.</p></li>
+        <li><h3>One search box</h3><p>Search across notices, papers and faculty.</p></li>
+        <li><h3>An offline pack</h3><p>Keep what you have opened readable without a connection.</p></li>
+        <li><h3>A marks planner</h3><p>What you need in the next test to reach a target.</p></li>
+      </ul>
+    </div>
   </div>
 </section>
 
@@ -433,6 +473,13 @@ section{padding:clamp(34px,4.6vw,64px) 0}
     </p>
   </div>
 </section>
+<section class="closing" aria-labelledby="close-h">
+  <div class="wrap">
+    <h2 id="close-h">One app instead of four websites.</h2>
+    <p>Attendance and marks from the portal. Notices from the college site. Your papers from DU's date sheet. Posts from the channel. They all sit in one place now. The college and the university still run all of it, and their own pages are still the ones that count.</p>
+  </div>
+</section>
+
 </main>
 
 <footer class="site-footer">
