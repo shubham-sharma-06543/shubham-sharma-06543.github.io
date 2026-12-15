@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T12:34:10.563Z",
+  "generatedAt": "2026-12-15T12:49:20.982Z",
   "profile": {
     "login": "shubham-sharma-06543",
     "name": "Shubham Sharma",
@@ -19,7 +19,7 @@
     "externalReposCount": 1
   },
   "languages": {
-    "HTML": 110276,
+    "HTML": 147161,
     "JavaScript": 91874,
     "CSS": 31217,
     "Kotlin": 1400625,
@@ -45,7 +45,7 @@
       ],
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-15T12:33:59Z",
+      "pushed_at": "2026-12-15T12:48:59Z",
       "html_url": "https://github.com/shubham-sharma-06543/shubham-sharma-06543.github.io",
       "homepage": "https://shubham-sharma-06543.github.io/",
       "fork": false
@@ -67,7 +67,7 @@
       ],
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-15T12:33:26Z",
+      "pushed_at": "2026-12-15T12:48:17Z",
       "html_url": "https://github.com/shubham-sharma-06543/ARSD-Campus",
       "homepage": "https://github.com/shubham-sharma-06543/ARSD-Campus/releases",
       "fork": false
@@ -155,6 +155,16 @@
     "shubham-sharma-06543.github.io": {
       "commits": [
         {
+          "sha": "c5cfc3b",
+          "message": "Refactor CSS for theme colors and layout improvements",
+          "date": "2026-12-15T12:48:59Z"
+        },
+        {
+          "sha": "f99626a",
+          "message": "chore: sync live GitHub stats, repo details, and sitemap",
+          "date": "2026-12-15T12:34:10Z"
+        },
+        {
           "sha": "1e30186",
           "message": "Rebuild the page around the exam screen",
           "date": "2026-12-15T12:33:58Z"
@@ -168,16 +178,6 @@
           "sha": "c87934a",
           "message": "Say the app is for every batch",
           "date": "2026-12-15T12:05:12Z"
-        },
-        {
-          "sha": "24dbfa1",
-          "message": "chore: sync live GitHub stats, repo details, and sitemap",
-          "date": "2026-12-15T11:57:50Z"
-        },
-        {
-          "sha": "3951ca2",
-          "message": "Put the details behind expandable blocks",
-          "date": "2026-12-15T11:57:38Z"
         }
       ],
       "readme": "# shubham-sharma-06543.github.io\n\nMy personal portfolio and project hub — built as a fast static site with semantic HTML, custom CSS, and modular Vanilla JavaScript.\n\nLive site: **[https://shubham-sharma-06543.github.io/](https://shubham-sharma-06543.github.io/)**\n\n## Why I built it this way\n\nI wanted a portfolio that stays up to date on its own without rebuilding or editing HTML every time I push new code. Instead of heavy frameworks or static boilerplate, the site pulls live data directly from GitHub on page load, caches it locally in the browser, and falls back cleanly to a daily-updated snapshot when offline or rate-limited.\n\n## What’s inside\n\n- **5 pages + custom 404** — Home (`index.html`), Work (`work.html`), About (`about.html`), Certificates (`certificates.html`), Contact (`contact.html`), and `404.html`\n- **Live GitHub integration** — Profile stats, repositories with conditional demo/topic metadata, authored pull requests (`is:merged`, `open`, external repos), and recent 30-day public events\n- **Custom SVG charts** — 16-week contribution velocity area graph, codebase language breakdown donut & bar, and a 52-week contribution heatmap with a modal breakdown by month\n- **Device-specific navigation** — Fixed bottom navigation dock on phones, compact top bar on tablets, and full desktop header with a `Ctrl+K` Command Palette that also searches live GitHub repos\n- **Light & Dark themes** — Persisted in `localStorage` with pre-paint initialization so switching pages never ",
@@ -185,6 +185,16 @@
     },
     "ARSD-Campus": {
       "commits": [
+        {
+          "sha": "cde3113",
+          "message": "Add the site's preview image and icons",
+          "date": "2026-12-15T12:47:23Z"
+        },
+        {
+          "sha": "5a6b733",
+          "message": "Add scheduled probe workflow with cron job",
+          "date": "2026-12-15T12:41:31Z"
+        },
         {
           "sha": "392c879",
           "message": "Add app screens for the website",
@@ -199,16 +209,6 @@
           "sha": "4481841",
           "message": "Changelog: the channel list is the whole history, not a Load more button",
           "date": "2026-12-15T11:54:06Z"
-        },
-        {
-          "sha": "effd2e9",
-          "message": "Feed: the channel list is the whole history, so no dead Load more button",
-          "date": "2026-12-15T11:53:11Z"
-        },
-        {
-          "sha": "1769643",
-          "message": "2.5.11: version bump and changelog for the channel release",
-          "date": "2026-12-15T11:50:53Z"
         }
       ],
       "readme": "# ARSD Campus\n\n[![Android CI](https://github.com/shubham-sharma-06543/ARSD-Campus/actions/workflows/ci.yml/badge.svg)](https://github.com/shubham-sharma-06543/ARSD-Campus/actions/workflows/ci.yml)\n[![Latest Release](https://img.shields.io/github/v/release/shubham-sharma-06543/ARSD-Campus?label=Release)](https://github.com/shubham-sharma-06543/ARSD-Campus/releases/latest)\n[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)\n![Android Min SDK 21](https://img.shields.io/badge/Android-5.0%2B%20(API%2021--35)-3DDC84)\n\nAn independent, privacy-first, offline-capable Android companion app for students of **Atma Ram Sanatan Dharma College (ARSD), University of Delhi**, built natively with **Kotlin** and **Jetpack Compose (Material 3)**.\n\nARSD Campus brings your student portal attendance, internal marks, timetable, NEP 2022/UGCF college Excel timetables, DU exam date sheets, syllabi, study notes, previous year question papers, and official notices together in one clean native app — with **zero intermediary servers**.\n\n> **Download:** Get the latest signed APK from [**GitHub Releases**](https://github.com/shubham-sharma-06543/ARSD-Campus/releases/latest) or update directly inside the app via **Profile → Settings → App updates & GitHub**.\n\n---\n\n## Disclaimer (Please Read)\n\n- **Unofficial Student Project:** ARSD Campus is an independent open-source project built by **Shubham Sharma** to make campus life easier and more accessible. It is **not** officially affiliat",
@@ -638,6 +638,20 @@
   ],
   "events": [
     {
+      "id": "30237477918",
+      "type": "PushEvent",
+      "created_at": "2026-12-14T03:15:30Z",
+      "repo": {
+        "name": "shubham-sharma-06543/ARSD-Campus"
+      },
+      "payload": {
+        "action": null,
+        "ref_type": null,
+        "ref": "refs/heads/main",
+        "size": null
+      }
+    },
+    {
       "id": "30236446790",
       "type": "PushEvent",
       "created_at": "2026-12-15T01:22:14Z",
@@ -970,20 +984,6 @@
         "action": null,
         "ref_type": null,
         "ref": "refs/heads/main",
-        "size": null
-      }
-    },
-    {
-      "id": "30215913694",
-      "type": "CreateEvent",
-      "created_at": "2026-12-14T04:10:24Z",
-      "repo": {
-        "name": "shubham-sharma-06543/ARSD-Campus"
-      },
-      "payload": {
-        "action": null,
-        "ref_type": "branch",
-        "ref": "dev/fix-2.4.7",
         "size": null
       }
     }
