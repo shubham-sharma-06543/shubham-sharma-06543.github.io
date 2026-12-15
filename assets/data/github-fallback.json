@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T12:05:33.649Z",
+  "generatedAt": "2026-12-15T12:34:10.563Z",
   "profile": {
     "login": "shubham-sharma-06543",
     "name": "Shubham Sharma",
@@ -45,7 +45,7 @@
       ],
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-15T12:05:12Z",
+      "pushed_at": "2026-12-15T12:33:59Z",
       "html_url": "https://github.com/shubham-sharma-06543/shubham-sharma-06543.github.io",
       "homepage": "https://shubham-sharma-06543.github.io/",
       "fork": false
@@ -67,7 +67,7 @@
       ],
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-15T12:04:02Z",
+      "pushed_at": "2026-12-15T12:33:26Z",
       "html_url": "https://github.com/shubham-sharma-06543/ARSD-Campus",
       "homepage": "https://github.com/shubham-sharma-06543/ARSD-Campus/releases",
       "fork": false
@@ -155,6 +155,16 @@
     "shubham-sharma-06543.github.io": {
       "commits": [
         {
+          "sha": "1e30186",
+          "message": "Rebuild the page around the exam screen",
+          "date": "2026-12-15T12:33:58Z"
+        },
+        {
+          "sha": "3abc282",
+          "message": "chore: sync live GitHub stats, repo details, and sitemap",
+          "date": "2026-12-15T12:05:33Z"
+        },
+        {
           "sha": "c87934a",
           "message": "Say the app is for every batch",
           "date": "2026-12-15T12:05:12Z"
@@ -168,16 +178,6 @@
           "sha": "3951ca2",
           "message": "Put the details behind expandable blocks",
           "date": "2026-12-15T11:57:38Z"
-        },
-        {
-          "sha": "5cf3214",
-          "message": "chore: sync live GitHub stats, repo details, and sitemap",
-          "date": "2026-12-15T11:56:57Z"
-        },
-        {
-          "sha": "0e63049",
-          "message": "Say who I am in the intro",
-          "date": "2026-12-15T11:56:43Z"
         }
       ],
       "readme": "# shubham-sharma-06543.github.io\n\nMy personal portfolio and project hub — built as a fast static site with semantic HTML, custom CSS, and modular Vanilla JavaScript.\n\nLive site: **[https://shubham-sharma-06543.github.io/](https://shubham-sharma-06543.github.io/)**\n\n## Why I built it this way\n\nI wanted a portfolio that stays up to date on its own without rebuilding or editing HTML every time I push new code. Instead of heavy frameworks or static boilerplate, the site pulls live data directly from GitHub on page load, caches it locally in the browser, and falls back cleanly to a daily-updated snapshot when offline or rate-limited.\n\n## What’s inside\n\n- **5 pages + custom 404** — Home (`index.html`), Work (`work.html`), About (`about.html`), Certificates (`certificates.html`), Contact (`contact.html`), and `404.html`\n- **Live GitHub integration** — Profile stats, repositories with conditional demo/topic metadata, authored pull requests (`is:merged`, `open`, external repos), and recent 30-day public events\n- **Custom SVG charts** — 16-week contribution velocity area graph, codebase language breakdown donut & bar, and a 52-week contribution heatmap with a modal breakdown by month\n- **Device-specific navigation** — Fixed bottom navigation dock on phones, compact top bar on tablets, and full desktop header with a `Ctrl+K` Command Palette that also searches live GitHub repos\n- **Light & Dark themes** — Persisted in `localStorage` with pre-paint initialization so switching pages never ",
@@ -186,40 +186,40 @@
     "ARSD-Campus": {
       "commits": [
         {
-          "sha": "30b8db0",
+          "sha": "392c879",
+          "message": "Add app screens for the website",
+          "date": "2026-12-15T12:33:25Z"
+        },
+        {
+          "sha": "b90437d",
           "message": "Merge branch 'dev/you-tab'",
-          "date": "2026-12-15T11:12:07Z"
+          "date": "2026-12-15T12:11:27Z"
         },
         {
-          "sha": "dfc9dbd",
-          "message": "A feed timestamp reads on Android 6, and a post keeps its stated links",
-          "date": "2026-12-15T11:11:56Z"
+          "sha": "4481841",
+          "message": "Changelog: the channel list is the whole history, not a Load more button",
+          "date": "2026-12-15T11:54:06Z"
         },
         {
-          "sha": "9f25710",
-          "message": "The feed keeps a voice note's length and the links a post states",
-          "date": "2026-12-15T10:58:17Z"
+          "sha": "effd2e9",
+          "message": "Feed: the channel list is the whole history, so no dead Load more button",
+          "date": "2026-12-15T11:53:11Z"
         },
         {
-          "sha": "c36c6a1",
-          "message": "Merge branch 'dev/you-tab'",
-          "date": "2026-12-15T10:53:43Z"
-        },
-        {
-          "sha": "5a79d1d",
-          "message": "2.5.10.3: every regular sheet, any script, and no warning on a row that is right",
-          "date": "2026-12-15T10:53:28Z"
+          "sha": "1769643",
+          "message": "2.5.11: version bump and changelog for the channel release",
+          "date": "2026-12-15T11:50:53Z"
         }
       ],
       "readme": "# ARSD Campus\n\n[![Android CI](https://github.com/shubham-sharma-06543/ARSD-Campus/actions/workflows/ci.yml/badge.svg)](https://github.com/shubham-sharma-06543/ARSD-Campus/actions/workflows/ci.yml)\n[![Latest Release](https://img.shields.io/github/v/release/shubham-sharma-06543/ARSD-Campus?label=Release)](https://github.com/shubham-sharma-06543/ARSD-Campus/releases/latest)\n[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)\n![Android Min SDK 21](https://img.shields.io/badge/Android-5.0%2B%20(API%2021--35)-3DDC84)\n\nAn independent, privacy-first, offline-capable Android companion app for students of **Atma Ram Sanatan Dharma College (ARSD), University of Delhi**, built natively with **Kotlin** and **Jetpack Compose (Material 3)**.\n\nARSD Campus brings your student portal attendance, internal marks, timetable, NEP 2022/UGCF college Excel timetables, DU exam date sheets, syllabi, study notes, previous year question papers, and official notices together in one clean native app — with **zero intermediary servers**.\n\n> **Download:** Get the latest signed APK from [**GitHub Releases**](https://github.com/shubham-sharma-06543/ARSD-Campus/releases/latest) or update directly inside the app via **Profile → Settings → App updates & GitHub**.\n\n---\n\n## Disclaimer (Please Read)\n\n- **Unofficial Student Project:** ARSD Campus is an independent open-source project built by **Shubham Sharma** to make campus life easier and more accessible. It is **not** officially affiliat",
       "releases": [
         {
-          "tag_name": "v2.5.10.3",
-          "html_url": "https://github.com/shubham-sharma-06543/ARSD-Campus/releases/tag/v2.5.10.3"
+          "tag_name": "v2.5.11",
+          "html_url": "https://github.com/shubham-sharma-06543/ARSD-Campus/releases/tag/v2.5.11"
         },
         {
-          "tag_name": "v2.5.10.2",
-          "html_url": "https://github.com/shubham-sharma-06543/ARSD-Campus/releases/tag/v2.5.10.2"
+          "tag_name": "v2.5.10.3",
+          "html_url": "https://github.com/shubham-sharma-06543/ARSD-Campus/releases/tag/v2.5.10.3"
         }
       ]
     },
@@ -638,6 +638,34 @@
   ],
   "events": [
     {
+      "id": "30236446790",
+      "type": "PushEvent",
+      "created_at": "2026-12-15T01:22:14Z",
+      "repo": {
+        "name": "shubham-sharma-06543/ARSD-Campus"
+      },
+      "payload": {
+        "action": null,
+        "ref_type": null,
+        "ref": "refs/heads/dev/you-tab",
+        "size": null
+      }
+    },
+    {
+      "id": "30234927403",
+      "type": "CreateEvent",
+      "created_at": "2026-12-14T13:04:10Z",
+      "repo": {
+        "name": "shubham-sharma-06543/ARSD-Campus"
+      },
+      "payload": {
+        "action": null,
+        "ref_type": "branch",
+        "ref": "dev/update-crash-guard",
+        "size": null
+      }
+    },
+    {
       "id": "30234085164",
       "type": "PushEvent",
       "created_at": "2026-12-14T13:11:53Z",
@@ -956,34 +984,6 @@
         "action": null,
         "ref_type": "branch",
         "ref": "dev/fix-2.4.7",
-        "size": null
-      }
-    },
-    {
-      "id": "30215787609",
-      "type": "CreateEvent",
-      "created_at": "2026-12-14T08:55:53Z",
-      "repo": {
-        "name": "shubham-sharma-06543/ARSD-Campus"
-      },
-      "payload": {
-        "action": null,
-        "ref_type": "branch",
-        "ref": "dev/release-2.4.16",
-        "size": null
-      }
-    },
-    {
-      "id": "30214555747",
-      "type": "PushEvent",
-      "created_at": "2026-12-14T10:18:21Z",
-      "repo": {
-        "name": "shubham-sharma-06543/ARSD-Campus"
-      },
-      "payload": {
-        "action": null,
-        "ref_type": null,
-        "ref": "refs/heads/main",
         "size": null
       }
     }
