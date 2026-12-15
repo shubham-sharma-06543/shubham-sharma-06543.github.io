@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T14:15:58.001Z",
+  "generatedAt": "2026-12-15T14:19:11.857Z",
   "profile": {
     "login": "shubham-sharma-06543",
     "name": "Shubham Sharma",
@@ -45,7 +45,7 @@
       ],
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-15T14:15:45Z",
+      "pushed_at": "2026-12-15T14:18:57Z",
       "html_url": "https://github.com/shubham-sharma-06543/shubham-sharma-06543.github.io",
       "homepage": "https://shubham-sharma-06543.github.io/",
       "fork": false
@@ -67,7 +67,7 @@
       ],
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-15T14:11:53Z",
+      "pushed_at": "2026-12-15T14:17:22Z",
       "html_url": "https://github.com/shubham-sharma-06543/ARSD-Campus",
       "homepage": "https://github.com/shubham-sharma-06543/ARSD-Campus/releases",
       "fork": false
@@ -155,6 +155,16 @@
     "shubham-sharma-06543.github.io": {
       "commits": [
         {
+          "sha": "2e7293c",
+          "message": "Keep planned items to work that is not shipped yet",
+          "date": "2026-12-15T14:18:56Z"
+        },
+        {
+          "sha": "141c74c",
+          "message": "chore: sync live GitHub stats, repo details, and sitemap",
+          "date": "2026-12-15T14:15:58Z"
+        },
+        {
           "sha": "7347bd6",
           "message": "Add the planned work and a closing line",
           "date": "2026-12-15T14:15:45Z"
@@ -168,16 +178,6 @@
           "sha": "4fe1746",
           "message": "chore: sync live GitHub stats, repo details, and sitemap",
           "date": "2026-12-15T12:53:32Z"
-        },
-        {
-          "sha": "eb326dc",
-          "message": "Centre the copy beside the tall screenshots",
-          "date": "2026-12-15T12:53:09Z"
-        },
-        {
-          "sha": "18bb2bd",
-          "message": "chore: sync live GitHub stats, repo details, and sitemap",
-          "date": "2026-12-15T12:49:21Z"
         }
       ],
       "readme": "# shubham-sharma-06543.github.io\n\nMy personal portfolio and project hub — built as a fast static site with semantic HTML, custom CSS, and modular Vanilla JavaScript.\n\nLive site: **[https://shubham-sharma-06543.github.io/](https://shubham-sharma-06543.github.io/)**\n\n## Why I built it this way\n\nI wanted a portfolio that stays up to date on its own without rebuilding or editing HTML every time I push new code. Instead of heavy frameworks or static boilerplate, the site pulls live data directly from GitHub on page load, caches it locally in the browser, and falls back cleanly to a daily-updated snapshot when offline or rate-limited.\n\n## What’s inside\n\n- **5 pages + custom 404** — Home (`index.html`), Work (`work.html`), About (`about.html`), Certificates (`certificates.html`), Contact (`contact.html`), and `404.html`\n- **Live GitHub integration** — Profile stats, repositories with conditional demo/topic metadata, authored pull requests (`is:merged`, `open`, external repos), and recent 30-day public events\n- **Custom SVG charts** — 16-week contribution velocity area graph, codebase language breakdown donut & bar, and a 52-week contribution heatmap with a modal breakdown by month\n- **Device-specific navigation** — Fixed bottom navigation dock on phones, compact top bar on tablets, and full desktop header with a `Ctrl+K` Command Palette that also searches live GitHub repos\n- **Light & Dark themes** — Persisted in `localStorage` with pre-paint initialization so switching pages never ",
@@ -186,29 +186,29 @@
     "ARSD-Campus": {
       "commits": [
         {
-          "sha": "fc5d474",
-          "message": "Merge branch dev/2.5.13: the record that keeps itself current",
-          "date": "2026-12-15T13:33:22Z"
+          "sha": "8e0893a",
+          "message": "2.5.14: a post opens with its title, and names the channel it came from",
+          "date": "2026-12-15T14:17:18Z"
         },
         {
-          "sha": "fc5d5ec",
-          "message": "2.5.13: version bump and changelog for the record that keeps itself current",
-          "date": "2026-12-15T13:29:11Z"
+          "sha": "09311b3",
+          "message": "The notification says its category in words and never reads an address aloud",
+          "date": "2026-12-15T14:11:52Z"
         },
         {
-          "sha": "94c95c9",
-          "message": "A switch for the record note, so it can be turned off without losing the rest",
-          "date": "2026-12-15T13:27:31Z"
+          "sha": "f5de9d0",
+          "message": "The debug build has its own entry, so only the release app can receive a push",
+          "date": "2026-12-15T14:09:42Z"
         },
         {
-          "sha": "33c515a",
-          "message": "One quiet notification when a sync finds a real change in his record",
-          "date": "2026-12-15T13:23:03Z"
+          "sha": "0127614",
+          "message": "A post opens with its title, and the receive side for a pushed post",
+          "date": "2026-12-15T14:08:28Z"
         },
         {
-          "sha": "eadeea1",
-          "message": "The difference a sync found, so a notification only speaks when something really changed",
-          "date": "2026-12-15T13:14:21Z"
+          "sha": "b48fef8",
+          "message": "The date under the title is not a second heading",
+          "date": "2026-12-15T14:06:41Z"
         }
       ],
       "readme": "# ARSD Campus\n\n[![Android CI](https://github.com/shubham-sharma-06543/ARSD-Campus/actions/workflows/ci.yml/badge.svg)](https://github.com/shubham-sharma-06543/ARSD-Campus/actions/workflows/ci.yml)\n[![Latest Release](https://img.shields.io/github/v/release/shubham-sharma-06543/ARSD-Campus?label=Release)](https://github.com/shubham-sharma-06543/ARSD-Campus/releases/latest)\n[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)\n![Android Min SDK 21](https://img.shields.io/badge/Android-5.0%2B%20(API%2021--35)-3DDC84)\n\nAn independent, privacy-first, offline-capable Android companion app for students of **Atma Ram Sanatan Dharma College (ARSD), University of Delhi**, built natively with **Kotlin** and **Jetpack Compose (Material 3)**.\n\nARSD Campus brings your student portal attendance, internal marks, timetable, NEP 2022/UGCF college Excel timetables, DU exam date sheets, syllabi, study notes, previous year question papers, and official notices together in one clean native app — with **zero intermediary servers**.\n\n> **Download:** Get the latest signed APK from [**GitHub Releases**](https://github.com/shubham-sharma-06543/ARSD-Campus/releases/latest) or update directly inside the app via **Profile → Settings → App updates & GitHub**.\n\n---\n\n## Disclaimer (Please Read)\n\n- **Unofficial Student Project:** ARSD Campus is an independent open-source project built by **Shubham Sharma** to make campus life easier and more accessible. It is **not** officially affiliat",
