@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T14:19:11.857Z",
+  "generatedAt": "2026-12-15T14:24:34.783Z",
   "profile": {
     "login": "shubham-sharma-06543",
     "name": "Shubham Sharma",
@@ -45,7 +45,7 @@
       ],
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-15T14:18:57Z",
+      "pushed_at": "2026-12-15T14:24:21Z",
       "html_url": "https://github.com/shubham-sharma-06543/shubham-sharma-06543.github.io",
       "homepage": "https://shubham-sharma-06543.github.io/",
       "fork": false
@@ -155,6 +155,16 @@
     "shubham-sharma-06543.github.io": {
       "commits": [
         {
+          "sha": "6cf58d5",
+          "message": "Swap in notification settings, add the 2.5.13 record line",
+          "date": "2026-12-15T14:24:21Z"
+        },
+        {
+          "sha": "bb79344",
+          "message": "chore: sync live GitHub stats, repo details, and sitemap",
+          "date": "2026-12-15T14:19:12Z"
+        },
+        {
           "sha": "2e7293c",
           "message": "Keep planned items to work that is not shipped yet",
           "date": "2026-12-15T14:18:56Z"
@@ -168,16 +178,6 @@
           "sha": "7347bd6",
           "message": "Add the planned work and a closing line",
           "date": "2026-12-15T14:15:45Z"
-        },
-        {
-          "sha": "5f6a5bf",
-          "message": "chore: sync live GitHub stats, repo details, and sitemap",
-          "date": "2026-12-15T13:59:36Z"
-        },
-        {
-          "sha": "4fe1746",
-          "message": "chore: sync live GitHub stats, repo details, and sitemap",
-          "date": "2026-12-15T12:53:32Z"
         }
       ],
       "readme": "# shubham-sharma-06543.github.io\n\nMy personal portfolio and project hub — built as a fast static site with semantic HTML, custom CSS, and modular Vanilla JavaScript.\n\nLive site: **[https://shubham-sharma-06543.github.io/](https://shubham-sharma-06543.github.io/)**\n\n## Why I built it this way\n\nI wanted a portfolio that stays up to date on its own without rebuilding or editing HTML every time I push new code. Instead of heavy frameworks or static boilerplate, the site pulls live data directly from GitHub on page load, caches it locally in the browser, and falls back cleanly to a daily-updated snapshot when offline or rate-limited.\n\n## What’s inside\n\n- **5 pages + custom 404** — Home (`index.html`), Work (`work.html`), About (`about.html`), Certificates (`certificates.html`), Contact (`contact.html`), and `404.html`\n- **Live GitHub integration** — Profile stats, repositories with conditional demo/topic metadata, authored pull requests (`is:merged`, `open`, external repos), and recent 30-day public events\n- **Custom SVG charts** — 16-week contribution velocity area graph, codebase language breakdown donut & bar, and a 52-week contribution heatmap with a modal breakdown by month\n- **Device-specific navigation** — Fixed bottom navigation dock on phones, compact top bar on tablets, and full desktop header with a `Ctrl+K` Command Palette that also searches live GitHub repos\n- **Light & Dark themes** — Persisted in `localStorage` with pre-paint initialization so switching pages never ",
