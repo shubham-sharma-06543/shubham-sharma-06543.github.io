@@ -106,6 +106,12 @@ section{padding:clamp(34px,4.5vw,58px) 0}
 .tagline{display:inline-block;font-size:.7rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;background:var(--blue);color:#fff;border-radius:6px;padding:2px 7px}
 /* features */
 [hidden]{display:none!important}
+.block{border:1px solid var(--line);border-radius:14px;background:var(--surface);margin:12px 0;max-width:none}
+.block>summary{padding:16px 18px;font-size:1.02rem}
+.block>summary span.q{color:var(--muted);font-weight:600;font-size:.92rem;display:block;margin-top:2px}
+.block .body{padding:0 18px 16px}
+.block .body p:last-child{margin-bottom:0}
+.block[open]>summary{border-bottom:1px solid var(--line-soft);margin-bottom:12px}
 .fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px 26px;list-style:none;padding:0;margin:0}
 .fgrid li{display:flex;gap:10px;align-items:flex-start;color:var(--muted);font-size:.98rem;padding:8px 0;border-bottom:1px solid var(--line-soft)}
 .fgrid svg{width:18px;height:18px;flex:none;margin-top:4px;color:var(--green)}
@@ -268,6 +274,51 @@ details .body{padding:0 16px 14px;color:var(--muted);font-size:.94rem}
   </div>
 </section>
 
+
+<section class="alt" aria-labelledby="more-h">
+  <div class="wrap">
+    <div class="head"><span class="kicker">More, if you want it</span><h2 id="more-h">The details</h2><p>Everything below is optional reading. Open what you need.</p></div>
+
+    <details class="block">
+      <summary>College Telegram channel, and how it works<span class="q">Notices from the channel and the college website in one place</span></summary>
+      <div class="body">
+        <p>The college posts exam notices, seating plans and last-minute changes on its Telegram channel. The app reads that channel and shows the posts in Notices, beside the notices from the college website, so you do not need Telegram or an account to see them.</p>
+        <p>Each post keeps its date and exact time. Photos, PDFs and documents open inside the app, and links in a post are tappable. You can scroll back through the whole history, and a copy stays on your phone so it opens instantly.</p>
+        <p>It covers the first-year 2026&ndash;2030 batch. From another batch and want your channel added? <a href="mailto:shubham.ss06543@gmail.com">Write to me</a>.</p>
+      </div>
+    </details>
+
+    <details class="block">
+      <summary>Where your data goes<span class="q">Your login, your marks, and what leaves the phone</span></summary>
+      <div class="body">
+        <p>The app has no server of its own. It signs in to the college portal the way a browser does and keeps the result on your phone, encrypted with Android's keystore. There is no analytics, no ads and no third-party crash reporting.</p>
+        <p>HTTPS only for anything that carries your login. Signing out wipes the session and the saved data. The code is public, so you can check all of this yourself.</p>
+      </div>
+    </details>
+
+    <details class="block">
+      <summary>Questions students ask<span class="q">Is it official, will it work for my course, is it free</span></summary>
+      <div class="body">
+        <p><strong>Is it official?</strong> No. It is made by a student, not by the college or the university. It reads the same pages you can open yourself.</p>
+        <p><strong>Will it work for my course?</strong> Yes, for any ARSD student: BA Programme, BSc Honours, Masters. The date sheet is matched against the paper codes your own portal page gives the app.</p>
+        <p><strong>Does it cost anything?</strong> No. No ads, nothing locked behind a payment.</p>
+        <p><strong>Is my password safe?</strong> It goes only to the college portal over HTTPS and is stored encrypted on your phone. Sign out to clear it.</p>
+        <p><strong>Why is it not on the Play Store?</strong> It is a student project, published as a signed APK on GitHub. That is also why Android asks you to allow the install once.</p>
+        <p><strong>Will an update lose my timetable?</strong> No. Every update is signed with the same key and installs over the old version.</p>
+      </div>
+    </details>
+
+    <details class="block">
+      <summary>About me<span class="q">Who writes the app, and why</span></summary>
+      <div class="body">
+        <p>I am Shubham Sharma, a BA (Hons) Political Science student at Atma Ram Sanatan Dharma College, University of Delhi. I build websites and apps, and this one started as a fix for my own week.</p>
+        <p>It is free and the code is public. If something is wrong, tell me and it gets fixed. That is the whole arrangement.</p>
+        <p><a href="https://shubham-sharma-06543.github.io/" rel="noopener">Portfolio</a> &middot; <a href="https://github.com/shubham-sharma-06543" rel="noopener">GitHub</a> &middot; <a href="https://www.linkedin.com/in/shubham-sharma-fullstack/" rel="noopener">LinkedIn</a> &middot; <a href="https://www.instagram.com/btw.shubh.544/" rel="noopener">Instagram</a></p>
+      </div>
+    </details>
+  </div>
+</section>
+
 <section id="screens" aria-labelledby="screens-h" hidden>
   <div class="wrap">
     <div class="head"><span class="kicker">Screens</span><h2 id="screens-h">In the app</h2></div>
@@ -278,7 +329,9 @@ details .body{padding:0 16px 14px;color:var(--muted);font-size:.94rem}
 <section id="whats-new" aria-labelledby="wn-h">
   <div class="wrap">
     <div class="head"><span class="kicker">Latest release</span><h2 id="wn-h">What's new</h2></div>
-    <div class="wn">
+    <details class="block" style="margin-top:0">
+      <summary>Release notes<span class="q">What changed in the newest version</span></summary>
+      <div class="wn" style="border:0;padding:0;background:none">
       <div class="wn-head">
         <span class="wn-ver" data-version>v2.5.10.3</span>
         <span class="wn-date" data-date>15 December 2026</span>
@@ -286,7 +339,8 @@ details .body{padding:0 16px 14px;color:var(--muted);font-size:.94rem}
       </div>
       <div class="wn-body" id="wn-body" aria-live="polite"><p class="wn-load">Loading the newest release notes…</p></div>
       <p class="wn-note" id="wn-note">Read from the release page on GitHub.</p>
-    </div>
+      </div>
+    </details>
   </div>
 </section>
 
