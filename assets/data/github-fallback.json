@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T12:49:20.982Z",
+  "generatedAt": "2026-12-15T12:53:32.102Z",
   "profile": {
     "login": "shubham-sharma-06543",
     "name": "Shubham Sharma",
@@ -19,13 +19,35 @@
     "externalReposCount": 1
   },
   "languages": {
+    "Kotlin": 1400625,
+    "Python": 57648,
     "HTML": 147161,
     "JavaScript": 91874,
-    "CSS": 31217,
-    "Kotlin": 1400625,
-    "Python": 57648
+    "CSS": 31217
   },
   "repos": [
+    {
+      "name": "ARSD-Campus",
+      "description": "Unofficial, privacy-first Android companion for ARSD College (University of Delhi) — attendance & IA planner, NEP 2022 Auto Timetable, DU exams, syllabi, notices & in-app GitHub updates.",
+      "language": "Kotlin",
+      "languages_url": "https://api.github.com/repos/shubham-sharma-06543/ARSD-Campus/languages",
+      "topics": [
+        "android",
+        "arsd-college",
+        "delhi-university",
+        "jetpack-compose",
+        "kotlin",
+        "material3",
+        "offline-first",
+        "student-portal"
+      ],
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-15T12:53:24Z",
+      "html_url": "https://github.com/shubham-sharma-06543/ARSD-Campus",
+      "homepage": "https://github.com/shubham-sharma-06543/ARSD-Campus/releases",
+      "fork": false
+    },
     {
       "name": "shubham-sharma-06543.github.io",
       "description": "Personal portfolio website built with HTML, CSS, and Vanilla JS, featuring live GitHub stats, activity graphs, and multi-device UI.",
@@ -45,31 +67,9 @@
       ],
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-15T12:48:59Z",
+      "pushed_at": "2026-12-15T12:53:09Z",
       "html_url": "https://github.com/shubham-sharma-06543/shubham-sharma-06543.github.io",
       "homepage": "https://shubham-sharma-06543.github.io/",
-      "fork": false
-    },
-    {
-      "name": "ARSD-Campus",
-      "description": "Unofficial, privacy-first Android companion for ARSD College (University of Delhi) — attendance & IA planner, NEP 2022 Auto Timetable, DU exams, syllabi, notices & in-app GitHub updates.",
-      "language": "Kotlin",
-      "languages_url": "https://api.github.com/repos/shubham-sharma-06543/ARSD-Campus/languages",
-      "topics": [
-        "android",
-        "arsd-college",
-        "delhi-university",
-        "jetpack-compose",
-        "kotlin",
-        "material3",
-        "offline-first",
-        "student-portal"
-      ],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "pushed_at": "2026-12-15T12:48:17Z",
-      "html_url": "https://github.com/shubham-sharma-06543/ARSD-Campus",
-      "homepage": "https://github.com/shubham-sharma-06543/ARSD-Campus/releases",
       "fork": false
     },
     {
@@ -152,37 +152,6 @@
     }
   ],
   "repoDetails": {
-    "shubham-sharma-06543.github.io": {
-      "commits": [
-        {
-          "sha": "c5cfc3b",
-          "message": "Refactor CSS for theme colors and layout improvements",
-          "date": "2026-12-15T12:48:59Z"
-        },
-        {
-          "sha": "f99626a",
-          "message": "chore: sync live GitHub stats, repo details, and sitemap",
-          "date": "2026-12-15T12:34:10Z"
-        },
-        {
-          "sha": "1e30186",
-          "message": "Rebuild the page around the exam screen",
-          "date": "2026-12-15T12:33:58Z"
-        },
-        {
-          "sha": "3abc282",
-          "message": "chore: sync live GitHub stats, repo details, and sitemap",
-          "date": "2026-12-15T12:05:33Z"
-        },
-        {
-          "sha": "c87934a",
-          "message": "Say the app is for every batch",
-          "date": "2026-12-15T12:05:12Z"
-        }
-      ],
-      "readme": "# shubham-sharma-06543.github.io\n\nMy personal portfolio and project hub — built as a fast static site with semantic HTML, custom CSS, and modular Vanilla JavaScript.\n\nLive site: **[https://shubham-sharma-06543.github.io/](https://shubham-sharma-06543.github.io/)**\n\n## Why I built it this way\n\nI wanted a portfolio that stays up to date on its own without rebuilding or editing HTML every time I push new code. Instead of heavy frameworks or static boilerplate, the site pulls live data directly from GitHub on page load, caches it locally in the browser, and falls back cleanly to a daily-updated snapshot when offline or rate-limited.\n\n## What’s inside\n\n- **5 pages + custom 404** — Home (`index.html`), Work (`work.html`), About (`about.html`), Certificates (`certificates.html`), Contact (`contact.html`), and `404.html`\n- **Live GitHub integration** — Profile stats, repositories with conditional demo/topic metadata, authored pull requests (`is:merged`, `open`, external repos), and recent 30-day public events\n- **Custom SVG charts** — 16-week contribution velocity area graph, codebase language breakdown donut & bar, and a 52-week contribution heatmap with a modal breakdown by month\n- **Device-specific navigation** — Fixed bottom navigation dock on phones, compact top bar on tablets, and full desktop header with a `Ctrl+K` Command Palette that also searches live GitHub repos\n- **Light & Dark themes** — Persisted in `localStorage` with pre-paint initialization so switching pages never ",
-      "releases": []
-    },
     "ARSD-Campus": {
       "commits": [
         {
@@ -222,6 +191,37 @@
           "html_url": "https://github.com/shubham-sharma-06543/ARSD-Campus/releases/tag/v2.5.10.3"
         }
       ]
+    },
+    "shubham-sharma-06543.github.io": {
+      "commits": [
+        {
+          "sha": "eb326dc",
+          "message": "Centre the copy beside the tall screenshots",
+          "date": "2026-12-15T12:53:09Z"
+        },
+        {
+          "sha": "18bb2bd",
+          "message": "chore: sync live GitHub stats, repo details, and sitemap",
+          "date": "2026-12-15T12:49:21Z"
+        },
+        {
+          "sha": "c5cfc3b",
+          "message": "Refactor CSS for theme colors and layout improvements",
+          "date": "2026-12-15T12:48:59Z"
+        },
+        {
+          "sha": "f99626a",
+          "message": "chore: sync live GitHub stats, repo details, and sitemap",
+          "date": "2026-12-15T12:34:10Z"
+        },
+        {
+          "sha": "1e30186",
+          "message": "Rebuild the page around the exam screen",
+          "date": "2026-12-15T12:33:58Z"
+        }
+      ],
+      "readme": "# shubham-sharma-06543.github.io\n\nMy personal portfolio and project hub — built as a fast static site with semantic HTML, custom CSS, and modular Vanilla JavaScript.\n\nLive site: **[https://shubham-sharma-06543.github.io/](https://shubham-sharma-06543.github.io/)**\n\n## Why I built it this way\n\nI wanted a portfolio that stays up to date on its own without rebuilding or editing HTML every time I push new code. Instead of heavy frameworks or static boilerplate, the site pulls live data directly from GitHub on page load, caches it locally in the browser, and falls back cleanly to a daily-updated snapshot when offline or rate-limited.\n\n## What’s inside\n\n- **5 pages + custom 404** — Home (`index.html`), Work (`work.html`), About (`about.html`), Certificates (`certificates.html`), Contact (`contact.html`), and `404.html`\n- **Live GitHub integration** — Profile stats, repositories with conditional demo/topic metadata, authored pull requests (`is:merged`, `open`, external repos), and recent 30-day public events\n- **Custom SVG charts** — 16-week contribution velocity area graph, codebase language breakdown donut & bar, and a 52-week contribution heatmap with a modal breakdown by month\n- **Device-specific navigation** — Fixed bottom navigation dock on phones, compact top bar on tablets, and full desktop header with a `Ctrl+K` Command Palette that also searches live GitHub repos\n- **Light & Dark themes** — Persisted in `localStorage` with pre-paint initialization so switching pages never ",
+      "releases": []
     },
     "whatSnap": {
       "commits": [
