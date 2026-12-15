@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T11:51:29.210Z",
+  "generatedAt": "2026-12-15T11:55:49.173Z",
   "profile": {
     "login": "shubham-sharma-06543",
     "name": "Shubham Sharma",
@@ -45,7 +45,7 @@
       ],
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-15T11:51:18Z",
+      "pushed_at": "2026-12-15T11:55:30Z",
       "html_url": "https://github.com/shubham-sharma-06543/shubham-sharma-06543.github.io",
       "homepage": "https://shubham-sharma-06543.github.io/",
       "fork": false
@@ -67,7 +67,7 @@
       ],
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-15T11:50:58Z",
+      "pushed_at": "2026-12-15T11:54:54Z",
       "html_url": "https://github.com/shubham-sharma-06543/ARSD-Campus",
       "homepage": "https://github.com/shubham-sharma-06543/ARSD-Campus/releases",
       "fork": false
@@ -155,6 +155,16 @@
     "shubham-sharma-06543.github.io": {
       "commits": [
         {
+          "sha": "e23e4b6",
+          "message": "Rewrite the page shorter, with a comparison",
+          "date": "2026-12-15T11:55:30Z"
+        },
+        {
+          "sha": "8dec1ff",
+          "message": "chore: sync live GitHub stats, repo details, and sitemap",
+          "date": "2026-12-15T11:51:29Z"
+        },
+        {
           "sha": "3b71aaa",
           "message": "Reword the page in plain terms",
           "date": "2026-12-15T11:51:17Z"
@@ -168,16 +178,6 @@
           "sha": "df26d4d",
           "message": "Use the app icon for link previews",
           "date": "2026-12-15T11:48:36Z"
-        },
-        {
-          "sha": "2e5e949",
-          "message": "chore: sync live GitHub stats, repo details, and sitemap",
-          "date": "2026-12-15T11:46:22Z"
-        },
-        {
-          "sha": "27b3138",
-          "message": "Add the ARSD Campus app page",
-          "date": "2026-12-15T11:46:09Z"
         }
       ],
       "readme": "# shubham-sharma-06543.github.io\n\nMy personal portfolio and project hub — built as a fast static site with semantic HTML, custom CSS, and modular Vanilla JavaScript.\n\nLive site: **[https://shubham-sharma-06543.github.io/](https://shubham-sharma-06543.github.io/)**\n\n## Why I built it this way\n\nI wanted a portfolio that stays up to date on its own without rebuilding or editing HTML every time I push new code. Instead of heavy frameworks or static boilerplate, the site pulls live data directly from GitHub on page load, caches it locally in the browser, and falls back cleanly to a daily-updated snapshot when offline or rate-limited.\n\n## What’s inside\n\n- **5 pages + custom 404** — Home (`index.html`), Work (`work.html`), About (`about.html`), Certificates (`certificates.html`), Contact (`contact.html`), and `404.html`\n- **Live GitHub integration** — Profile stats, repositories with conditional demo/topic metadata, authored pull requests (`is:merged`, `open`, external repos), and recent 30-day public events\n- **Custom SVG charts** — 16-week contribution velocity area graph, codebase language breakdown donut & bar, and a 52-week contribution heatmap with a modal breakdown by month\n- **Device-specific navigation** — Fixed bottom navigation dock on phones, compact top bar on tablets, and full desktop header with a `Ctrl+K` Command Palette that also searches live GitHub repos\n- **Light & Dark themes** — Persisted in `localStorage` with pre-paint initialization so switching pages never ",
@@ -638,6 +638,20 @@
   ],
   "events": [
     {
+      "id": "30233562736",
+      "type": "CreateEvent",
+      "created_at": "2026-12-14T13:08:00Z",
+      "repo": {
+        "name": "shubham-sharma-06543/ARSD-Campus"
+      },
+      "payload": {
+        "action": null,
+        "ref_type": "branch",
+        "ref": "dev/release-2.4.21",
+        "size": null
+      }
+    },
+    {
       "id": "30233338733",
       "type": "CreateEvent",
       "created_at": "2026-12-14T10:10:41Z",
@@ -970,20 +984,6 @@
         "action": null,
         "ref_type": "branch",
         "ref": "dev/study-defaults",
-        "size": null
-      }
-    },
-    {
-      "id": "30213203348",
-      "type": "CreateEvent",
-      "created_at": "2026-12-14T16:57:34Z",
-      "repo": {
-        "name": "shubham-sharma-06543/ARSD-Campus"
-      },
-      "payload": {
-        "action": null,
-        "ref_type": "branch",
-        "ref": "dev/tap-guard-position",
         "size": null
       }
     }
