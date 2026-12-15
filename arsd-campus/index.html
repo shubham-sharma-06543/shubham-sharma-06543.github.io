@@ -3,22 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ARSD Campus — the ARSD student app, made by a student</title>
-<meta name="description" content="One Android app for ARSD College students: attendance, marks, timetable, your own exam date sheet and college notices. Sign in once, press Refresh, and everything syncs. Free, made by a student, not run by the college.">
+<title>ARSD Campus — find your next exam, see your papers in one place</title>
+<meta name="description" content="ARSD Campus brings your personal DU date sheet, attendance, internal marks, timetable and college notices into one Android app. Sign in with your ARSD account and tap Refresh whenever you need an update. Free, ad-free, Android 6.0+.">
 <meta name="theme-color" content="#0B1220">
 <link rel="canonical" href="https://shubham-sharma-06543.github.io/arsd-campus/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ARSD Campus">
-<meta property="og:title" content="ARSD Campus — the ARSD student app, made by a student">
-<meta property="og:description" content="Attendance, marks, timetable, your own date sheet and notices in one free Android app. Sign in once, press Refresh. Made by a student, not run by the college.">
+<meta property="og:title" content="ARSD Campus — find your next exam, see your papers in one place">
+<meta property="og:description" content="Your personal DU date sheet, attendance, marks, timetable and college notices in one Android app. Free, ad-free, Android 6.0+.">
 <meta property="og:url" content="https://shubham-sharma-06543.github.io/arsd-campus/">
 <meta property="og:image" content="https://cdn.jsdelivr.net/gh/shubham-sharma-06543/ARSD-Campus@main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png">
 <meta property="og:image:width" content="192">
 <meta property="og:image:height" content="192">
 <meta property="og:image:alt" content="ARSD Campus app icon">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="ARSD Campus — the ARSD student app, made by a student">
-<meta name="twitter:description" content="Attendance, marks, timetable, your own date sheet and notices in one free Android app.">
+<meta name="twitter:title" content="ARSD Campus — find your next exam, see your papers in one place">
+<meta name="twitter:description" content="Your personal DU date sheet, attendance, marks, timetable and notices in one Android app.">
 <meta name="twitter:image" content="https://cdn.jsdelivr.net/gh/shubham-sharma-06543/ARSD-Campus@main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 108 108'%3E%3Crect width='108' height='108' rx='26' fill='%230B1220'/%3E%3Ccircle cx='54' cy='54' r='33.75' fill='none' stroke='%23F1F5F9' stroke-width='14'/%3E%3Crect x='42' y='42' width='24' height='24' rx='5.25' fill='%239AC2FF'/%3E%3C/svg%3E">
 <style>
@@ -26,145 +26,136 @@
 :root{
   --bg:#0B1220;--bg-2:#0E1728;--surface:#121C2E;--surface-2:#16233A;
   --line:#233350;--line-soft:#1B2740;
-  --text:#EDF2FA;--muted:#AEBBCF;--dim:#8494AC;
+  --text:#EDF2FA;--muted:#B4C1D4;--dim:#8A9AB1;
   --accent:#9AC2FF;--blue:#2F6BE0;--blue-hi:#3D7BF0;--green:#3DDC84;--amber:#F5C26B;
-  --radius:16px;--radius-pill:999px;--maxw:1060px;
+  --radius:16px;--radius-pill:999px;--maxw:1080px;
   --font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;
   --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
-  --shadow:0 20px 50px rgba(0,0,0,.45);
+  --shadow:0 24px 60px rgba(0,0,0,.5);
 }
 @media (prefers-color-scheme: light){
   :root{--bg:#F6F8FC;--bg-2:#FFFFFF;--surface:#FFFFFF;--surface-2:#EFF3FA;--line:#D5DEEB;--line-soft:#E3EAF3;
-  --text:#0B1220;--muted:#42506A;--dim:#5A687E;--accent:#1E5AC8;--blue:#1E5AC8;--blue-hi:#17489F;
-  --shadow:0 16px 40px rgba(11,18,32,.10)}
+  --text:#0B1220;--muted:#3F4D66;--dim:#59677D;--accent:#1E5AC8;--blue:#1E5AC8;--blue-hi:#17489F;
+  --shadow:0 20px 45px rgba(11,18,32,.14)}
 }
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font);font-size:17px;line-height:1.62;-webkit-font-smoothing:antialiased}
 img{max-width:100%;height:auto;display:block}
 a{color:var(--accent);text-underline-offset:3px}
-h1,h2,h3{line-height:1.18;letter-spacing:-.02em;margin:0 0 .5em}
-h1{font-size:clamp(2rem,4.6vw,3.1rem);font-weight:800}
-h2{font-size:clamp(1.4rem,3vw,1.95rem);font-weight:800}
-h3{font-size:1.05rem;font-weight:700;letter-spacing:-.01em}
+h1,h2,h3{line-height:1.16;letter-spacing:-.022em;margin:0 0 .5em}
+h1{font-size:clamp(2.05rem,4.6vw,3.15rem);font-weight:800}
+h2{font-size:clamp(1.45rem,3vw,2rem);font-weight:800}
+h3{font-size:1.12rem;font-weight:700}
 p{margin:0 0 .9em}
-ul{margin:0;padding-left:1.1em}
 :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
 .wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 20px}
 .skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#0B1220;padding:12px 18px;font-weight:700;z-index:99}
 .skip:focus{left:0}
-.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
-/* header */
 .site-header{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid var(--line-soft)}
-.site-header .wrap{display:flex;align-items:center;gap:14px;min-height:64px}
+.site-header .wrap{display:flex;align-items:center;gap:14px;min-height:62px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--text);font-weight:800}
-.brand svg{width:32px;height:32px;flex:none}
-.brand small{display:block;font-size:.72rem;font-weight:600;color:var(--muted)}
-.nav{margin-left:auto;display:flex;align-items:center;gap:4px}
-.nav a{color:var(--muted);text-decoration:none;font-size:.94rem;font-weight:600;padding:10px 11px;border-radius:10px}
+.brand svg{width:30px;height:30px;flex:none}
+.brand small{display:block;font-size:.71rem;font-weight:600;color:var(--muted)}
+.nav{margin-left:auto;display:flex;align-items:center;gap:2px}
+.nav a{color:var(--muted);text-decoration:none;font-size:.93rem;font-weight:600;padding:9px 10px;border-radius:9px}
 .nav a:hover{color:var(--text);background:var(--surface-2)}
 .nav a.btn-primary,.nav a.btn-primary:hover{color:#fff}
-@media (max-width:780px){.nav a.opt{display:none}}
-/* buttons */
+@media (max-width:820px){.nav a.opt{display:none}}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:13px 22px;border-radius:var(--radius-pill);font-weight:700;text-decoration:none;border:1px solid transparent}
 .btn svg{width:19px;height:19px;flex:none}
-.btn-primary{background:var(--blue);color:#fff;box-shadow:0 10px 26px rgba(47,107,224,.3)}
+.btn-primary{background:var(--blue);color:#fff;box-shadow:0 12px 30px rgba(47,107,224,.32)}
 .btn-primary:hover{background:var(--blue-hi)}
 .btn-ghost{background:transparent;color:var(--text);border-color:var(--line)}
 .btn-ghost:hover{background:var(--surface-2)}
-.btn-sm{min-height:40px;padding:8px 16px;font-size:.9rem}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.btn-sm{min-height:38px;padding:7px 14px;font-size:.88rem}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 /* hero */
-.hero{position:relative;overflow:hidden;padding:clamp(34px,5vw,60px) 0 clamp(30px,4vw,48px);border-bottom:1px solid var(--line-soft)}
-.hero::before{content:"";position:absolute;inset:-40% -10% auto -25%;height:130%;background:radial-gradient(55% 55% at 22% 12%,rgba(47,107,224,.32),transparent 70%);pointer-events:none}
-@media (prefers-color-scheme: light){.hero::before{background:radial-gradient(55% 55% at 22% 12%,rgba(47,107,224,.14),transparent 70%)}}
-.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,56px);align-items:center}
-@media (max-width:880px){.hero .wrap{grid-template-columns:1fr}.hero-visual{order:-1;justify-content:flex-start}}
-.hero-visual svg{width:min(240px,52vw);filter:drop-shadow(0 20px 40px rgba(0,0,0,.45))}
-.hi{display:block;font-size:1.02rem;font-weight:700;color:var(--accent);margin-bottom:10px}
-.lead{font-size:clamp(1.02rem,2vw,1.15rem);color:var(--muted);max-width:34em}
-.cta-row{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 12px}
-.meta{font-size:.92rem;color:var(--dim);margin:0}
+.hero{position:relative;overflow:hidden;padding:clamp(26px,4vw,52px) 0 clamp(26px,4vw,46px)}
+.hero::before{content:"";position:absolute;inset:-45% -10% auto -25%;height:130%;background:radial-gradient(52% 52% at 20% 10%,rgba(47,107,224,.34),transparent 70%);pointer-events:none}
+@media (prefers-color-scheme: light){.hero::before{background:radial-gradient(52% 52% at 20% 10%,rgba(47,107,224,.15),transparent 70%)}}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.72fr);gap:clamp(24px,4vw,52px);align-items:center}
+@media (max-width:900px){.hero .wrap{grid-template-columns:1fr}.hero-shot{order:2;max-width:340px;margin:8px auto 0}}
+.hero h1{margin-bottom:14px}
+.lead{font-size:clamp(1.03rem,1.9vw,1.16rem);color:var(--muted);max-width:33em}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 12px}
+.flags{margin:0;color:var(--dim);font-size:.94rem}
+.meta{font-size:.9rem;color:var(--dim);margin:10px 0 0}
 .meta strong{color:var(--text)}
-.flags{margin:16px 0 0;font-size:.9rem;color:var(--dim)}
-.flags span{display:inline-block;margin-right:14px}
+/* phone frame */
+.phone{width:100%;max-width:352px;margin:0 auto;border-radius:36px;padding:9px;background:linear-gradient(160deg,#2C3D5C,#0F1929 62%);border:1px solid var(--line);box-shadow:var(--shadow)}
+.phone img{width:100%;border-radius:28px;background:#fff}
+.shot-cap{font-size:.85rem;color:var(--dim);text-align:center;margin:12px auto 0;max-width:34em}
 /* sections */
-section{padding:clamp(34px,4.5vw,58px) 0}
+section{padding:clamp(30px,4vw,54px) 0}
 .alt{background:var(--bg-2);border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft)}
-.head{max-width:40em;margin-bottom:clamp(18px,2.5vw,28px)}
+.head{max-width:44em;margin-bottom:clamp(16px,2.2vw,26px)}
 .head p{color:var(--muted);margin:0}
-.kicker{display:block;font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
+.kicker{display:block;font-size:.77rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
+/* split rows */
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.62fr);gap:clamp(22px,4vw,48px);align-items:center;padding:clamp(18px,2.6vw,30px) 0}
+.split+.split{border-top:1px solid var(--line-soft)}
+.split.rev .txt{order:2}
+@media (max-width:820px){.split{grid-template-columns:1fr}.split .txt,.split.rev .txt{order:0}.split .shot{order:1;max-width:300px;margin:0 auto}}
+.split .shot img{width:100%;max-width:300px;margin:0 auto;border-radius:26px;border:1px solid var(--line);box-shadow:var(--shadow);background:#fff}
+.split h2,.split h3{margin-bottom:10px}
+.split p{color:var(--muted);margin:0}
+/* q table */
+.qa{display:grid;gap:10px;max-width:52em}
+.qa .row{border:1px solid var(--line);border-radius:14px;background:var(--surface);padding:14px 16px}
+.qa .q{font-weight:700;margin:0 0 4px}
+.qa .a{margin:0;color:var(--muted);font-size:.97rem}
 /* compare */
-.compare{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,20px)}
+.compare{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,18px)}
 @media (max-width:820px){.compare{grid-template-columns:1fr}}
-.col{border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);padding:clamp(16px,2.2vw,22px)}
-.col.mine{border-color:var(--blue);box-shadow:0 12px 30px rgba(47,107,224,.18)}
-.col h3{margin-bottom:10px;display:flex;align-items:center;gap:8px}
-.col ul{list-style:none;padding:0;margin:0;color:var(--muted);font-size:.95rem}
-.col li{margin:.45em 0;padding-left:18px;position:relative}
-.col li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--dim)}
+.col{border:1px solid var(--line);border-radius:14px;background:var(--surface);padding:16px 18px}
+.col.mine{border-color:var(--blue)}
+.col h3{margin-bottom:8px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.col ul{list-style:none;padding:0;margin:0;color:var(--muted);font-size:.94rem}
+.col li{margin:.4em 0;padding-left:16px;position:relative}
+.col li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--dim)}
 .col.mine li::before{background:var(--green)}
-.tagline{display:inline-block;font-size:.7rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;background:var(--blue);color:#fff;border-radius:6px;padding:2px 7px}
-/* features */
-[hidden]{display:none!important}
-.block{border:1px solid var(--line);border-radius:14px;background:var(--surface);margin:12px 0;max-width:none}
-.block>summary{padding:16px 18px;font-size:1.02rem}
-.block>summary span.q{color:var(--muted);font-weight:600;font-size:.92rem;display:block;margin-top:2px}
-.block .body{padding:0 18px 16px}
-.block .body p:last-child{margin-bottom:0}
-.block[open]>summary{border-bottom:1px solid var(--line-soft);margin-bottom:12px}
-.fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px 26px;list-style:none;padding:0;margin:0}
-.fgrid li{display:flex;gap:10px;align-items:flex-start;color:var(--muted);font-size:.98rem;padding:8px 0;border-bottom:1px solid var(--line-soft)}
-.fgrid svg{width:18px;height:18px;flex:none;margin-top:4px;color:var(--green)}
-.fgrid strong{color:var(--text);font-weight:700}
-/* what's new */
-.wn{border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);padding:clamp(16px,2.4vw,24px)}
-.wn-head{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;padding-bottom:12px;border-bottom:1px solid var(--line-soft);margin-bottom:14px}
-.wn-ver{font-family:var(--mono);font-size:.98rem;font-weight:700;background:var(--surface-2);border:1px solid var(--line);padding:3px 10px;border-radius:8px}
-.wn-date{color:var(--dim);font-size:.9rem}
-.wn-body{font-size:.96rem;color:var(--muted)}
-.wn-body h3,.wn-body h4{font-size:.95rem;color:var(--text);margin:14px 0 6px}
-.wn-body h3:first-child,.wn-body h4:first-child{margin-top:0}
-.wn-body ul{margin:0 0 6px;padding-left:1.1em}
-.wn-note{margin:12px 0 0;font-size:.86rem;color:var(--dim)}
-.wn-load{color:var(--dim)}
-/* shots */
-.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px;align-items:start}
-.shots figure{margin:0;display:flex;flex-direction:column;gap:8px;align-items:center}
-.phone{width:100%;max-width:200px;border-radius:28px;padding:7px;background:linear-gradient(160deg,#2A3A57,#101A2B 60%);border:1px solid var(--line);box-shadow:var(--shadow)}
-.phone img{width:100%;border-radius:22px}
-.shots figcaption{font-size:.86rem;color:var(--muted);text-align:center}
+.tagline{font-size:.68rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;background:var(--blue);color:#fff;border-radius:5px;padding:2px 6px}
 /* steps */
 .steps{list-style:none;margin:0;padding:0;counter-reset:s;max-width:46em}
-.steps li{counter-increment:s;position:relative;padding:0 0 16px 46px}
-.steps li::before{content:counter(s);position:absolute;left:0;top:-2px;width:32px;height:32px;border-radius:50%;background:var(--surface);border:1px solid var(--line);color:var(--accent);font-weight:800;display:flex;align-items:center;justify-content:center;font-size:.95rem}
+.steps li{counter-increment:s;position:relative;padding:0 0 14px 44px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--surface);border:1px solid var(--line);color:var(--accent);font-weight:800;display:flex;align-items:center;justify-content:center;font-size:.92rem}
 .steps strong{display:block}
-.steps p{margin:2px 0 0;color:var(--muted);font-size:.95rem}
-details{border:1px solid var(--line);border-radius:12px;background:var(--surface);margin-top:16px;max-width:46em}
-summary{cursor:pointer;padding:13px 16px;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:12px}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";color:var(--accent);font-weight:400}
-details[open] summary::after{content:"–"}
-details .body{padding:0 16px 14px;color:var(--muted);font-size:.94rem}
+.steps p{margin:2px 0 0;color:var(--muted);font-size:.94rem}
+/* details */
+.block{border:1px solid var(--line);border-radius:14px;background:var(--surface);margin:10px 0}
+.block>summary{cursor:pointer;padding:15px 17px;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.block>summary::-webkit-details-marker{display:none}
+.block>summary::after{content:"+";color:var(--accent);font-weight:400;font-size:1.2rem}
+.block[open]>summary::after{content:"–"}
+.block>summary .q{display:block;color:var(--muted);font-weight:600;font-size:.9rem;margin-top:2px}
+.block .body{padding:0 17px 15px;color:var(--muted);font-size:.96rem}
+.block .body p:last-child{margin-bottom:0}
+.block[open]>summary{border-bottom:1px solid var(--line-soft);margin-bottom:12px}
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:8px}
+@media (max-width:820px){.gal{grid-template-columns:1fr}.gal img{max-width:280px;margin:0 auto}}
+.gal figure{margin:0}
+.gal img{width:100%;border-radius:22px;border:1px solid var(--line);box-shadow:var(--shadow);background:#fff}
+.gal figcaption{font-size:.85rem;color:var(--dim);margin-top:8px;text-align:center}
 /* footer */
-.site-footer{border-top:1px solid var(--line-soft);background:var(--bg-2);padding:clamp(28px,4vw,44px) 0 26px;font-size:.93rem}
-.foot{display:flex;flex-wrap:wrap;gap:18px 40px;justify-content:space-between;padding-bottom:18px;border-bottom:1px solid var(--line-soft)}
+.site-footer{border-top:1px solid var(--line-soft);background:var(--bg-2);padding:clamp(26px,3.6vw,42px) 0 24px;font-size:.93rem}
+.foot{display:flex;flex-wrap:wrap;gap:16px 36px;justify-content:space-between;padding-bottom:16px;border-bottom:1px solid var(--line-soft)}
 .foot-brand{display:flex;gap:12px;align-items:flex-start;max-width:34em}
-.foot-brand svg{width:40px;height:40px;flex:none}
+.foot-brand svg{width:38px;height:38px;flex:none}
 .foot-brand p{color:var(--muted);margin:4px 0 0}
 .foot nav ul{list-style:none;padding:0;margin:0}
-.foot nav li{margin:.35em 0}
+.foot nav li{margin:.32em 0}
 .foot nav a{color:var(--muted);text-decoration:none}
 .foot nav a:hover{color:var(--text);text-decoration:underline}
-.legal{padding-top:16px;color:var(--dim);font-size:.85rem}
-.legal p{margin:0 0 .5em}
-@media (max-width:560px){.site-header .wrap{min-height:58px;gap:8px}.brand{font-size:.96rem}.brand small{display:none}.brand svg{width:28px;height:28px}.nav .btn-sm{min-height:38px;padding:7px 13px;font-size:.86rem}.hero-visual svg{width:150px}}
+.legal{padding-top:14px;color:var(--dim);font-size:.84rem}
+.legal p{margin:0 0 .45em}
+@media (max-width:560px){.site-header .wrap{min-height:56px;gap:8px}.brand{font-size:.95rem}.brand small{display:none}.brand svg{width:27px;height:27px}.nav .btn-sm{min-height:36px;padding:6px 12px;font-size:.85rem}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
 <svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
   <symbol id="i-dl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 20h16"/></symbol>
-  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></symbol>
   <symbol id="i-gh" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></symbol>
 </svg>
 
@@ -176,7 +167,8 @@ details .body{padding:0 16px 14px;color:var(--muted);font-size:.94rem}
     </a>
     <nav class="nav" aria-label="Page sections">
       <a class="opt" href="#why">Why</a>
-      <a class="opt" href="#features">Features</a>
+      <a class="opt" href="#screens">Screens</a>
+      <a class="opt" href="#telegram">Channel</a>
       <a class="opt" href="#install">Install</a>
       <a class="btn btn-primary btn-sm" href="https://github.com/shubham-sharma-06543/ARSD-Campus/releases/latest" data-download>
         <svg aria-hidden="true"><use href="#i-dl"/></svg> Download
@@ -191,33 +183,111 @@ details .body{padding:0 16px 14px;color:var(--muted);font-size:.94rem}
 <section class="hero" aria-labelledby="hero-h">
   <div class="wrap">
     <div>
-      <p class="hi">Shubham Sharma &middot; BA (Hons) Political Science, ARSD</p>
-      <h1 id="hero-h">One app for everything the portal makes you hunt for</h1>
-      <p class="lead">I am Shubham Sharma, a BA (Hons) Political Science student at ARSD, and I build apps. Getting one answer meant four websites and logging in again and again, so I wrote one app for every ARSD student: attendance, marks, timetable, your own date sheet and the college notices in a single place. Sign in once, press Refresh, and it is all there.</p>
-      <div class="cta-row">
+      <h1 id="hero-h">Find your next exam. See your papers in one place.</h1>
+      <p class="lead">ARSD Campus brings your personal DU date sheet, attendance, internal marks, timetable and college notices into one Android app. Sign in with your ARSD account and tap Refresh whenever you need an update.</p>
+      <div class="cta">
         <a class="btn btn-primary" href="https://github.com/shubham-sharma-06543/ARSD-Campus/releases/latest" data-download>
-          <svg aria-hidden="true"><use href="#i-dl"/></svg> Download the app
+          <svg aria-hidden="true"><use href="#i-dl"/></svg> Download for Android
         </a>
-        <a class="btn btn-ghost" href="https://github.com/shubham-sharma-06543/ARSD-Campus" rel="noopener">
-          <svg aria-hidden="true"><use href="#i-gh"/></svg> See the code
-        </a>
+        <a class="btn btn-ghost" href="#screens">See the app in action</a>
       </div>
-      <p class="meta" id="release-meta" aria-live="polite">Version <strong data-version>2.5.10.3</strong> &middot; <span data-size>9 MB</span> &middot; <span data-date>15 December 2026</span></p>
-      <p class="flags"><span>Free, no ads</span><span>Beta, improving every week</span><span>Not run by the college</span></p>
+      <p class="flags">Free &middot; Ad-free &middot; Android 6.0+</p>
+      <p class="meta" id="release-meta" aria-live="polite">Version <strong data-version>2.5.11</strong> &middot; <span data-size>9 MB</span> &middot; <span data-date>15 December 2026</span></p>
     </div>
-    <div class="hero-visual">
-      <svg viewBox="0 0 108 108" role="img" aria-label="ARSD Campus app icon"><rect width="108" height="108" rx="26" fill="#0B1220"/><circle cx="54" cy="54" r="33.75" fill="none" stroke="#F1F5F9" stroke-width="14"/><rect x="42" y="42" width="24" height="24" rx="5.25" fill="#9AC2FF"/></svg>
+    <div class="hero-shot">
+      <div class="phone"><img src="https://cdn.jsdelivr.net/gh/shubham-sharma-06543/ARSD-Campus@main/docs/screens/exams.png" width="560" height="1243" alt="ARSD Campus Exams screen: a list of upcoming papers with dates, times and a countdown, and an Add all to calendar button." fetchpriority="high"></div>
+      <p class="shot-cap">Academics &rsaquo; Exams. Your papers with the date, the published session and the countdown. Rendered from the app's own Compose tree with sample data.</p>
     </div>
+  </div>
+</section>
+
+<section class="alt" aria-labelledby="code-h">
+  <div class="wrap split">
+    <div class="txt">
+      <h2 id="code-h">Same paper code. Different semester. Different exam.</h2>
+      <p>DU schedules can list the same paper code for multiple semesters. ARSD Campus uses your registered papers and semester to find the sitting that belongs to you.</p>
+      <p style="margin-top:12px">It also keeps a paper whose title DU prints in Hindi or another script, because it matches on the code and the semester, not on the English spelling.</p>
+    </div>
+    <div class="shot"><img src="https://cdn.jsdelivr.net/gh/shubham-sharma-06543/ARSD-Campus@main/docs/screens/exams-closeup.png" width="560" height="622" alt="Close-up of the Exams screen: four papers with their dates, times and days remaining." loading="lazy"></div>
   </div>
 </section>
 
 <section id="why" aria-labelledby="why-h">
   <div class="wrap">
     <div class="head">
-      <span class="kicker">Why another app</span>
-      <h2 id="why-h">Three ways to see the same portal</h2>
-      <p>I used both of these before writing a line of code.</p>
+      <span class="kicker">Why I built this</span>
+      <h2 id="why-h">A student, a portal, and one too many logins</h2>
     </div>
+    <div style="max-width:44em">
+      <p>I am Shubham Sharma, a BA (Hons) Political Science student at ARSD. I build websites and apps, and I made this one for our college.</p>
+      <p>Every week was the same routine. The portal for attendance and internal marks. The college website for notices. DU's exam site for a PDF that lists every course's date sheet. Telegram for whatever the college posted that day. Then I would scroll that PDF looking for my own paper code, in whatever script the row happened to be printed in. Nothing was saved, and every visit started with a login.</p>
+      <p>ArsdSaathi, the app many of us used, had its own problems: to sync, you had to sign out and sign in again every time.</p>
+      <p>So I wrote one app that keeps you signed in, pulls everything with one Refresh, and matches the date sheet to the papers your own portal page already knows. It started as a fix for my own week. It is for every ARSD student now, any batch and any course.</p>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="screens" aria-labelledby="screens-h">
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker">In the app</span>
+      <h2 id="screens-h">Three screens you will use every week</h2>
+    </div>
+    <div class="split">
+      <div class="txt">
+        <h3>Your papers, in exam order</h3>
+        <p>See the dates and published exam sessions matched to the papers on your portal. Each row carries its day, its time and how many days are left.</p>
+      </div>
+      <div class="shot"><img src="https://cdn.jsdelivr.net/gh/shubham-sharma-06543/ARSD-Campus@main/docs/screens/exams.png" width="560" height="1243" alt="Exams screen listing Political Theory, Indian Government and Politics, Comparative Government and Politics and Introduction to Political Economy with dates and times." loading="lazy"></div>
+    </div>
+    <div class="split rev">
+      <div class="txt">
+        <h3>Can I miss Friday's class?</h3>
+        <p>Try adding an absence and see what it would do to your attendance before you decide. The calculator works against your target, and the overall ring shows the internal marks your percentage earns.</p>
+      </div>
+      <div class="shot"><img src="https://cdn.jsdelivr.net/gh/shubham-sharma-06543/ARSD-Campus@main/docs/screens/attendance.png" width="560" height="1243" alt="Attendance screen with an overall percentage ring, a subject list and the what-if stepper for adding or skipping classes." loading="lazy"></div>
+    </div>
+    <div class="split">
+      <div class="txt">
+        <h3>Still signed in. Ready to refresh.</h3>
+        <p>Open the app, tap Refresh, and see when your portal records were last synced. Today's class, your attendance and the newest college posts sit on the same screen.</p>
+      </div>
+      <div class="shot"><img src="https://cdn.jsdelivr.net/gh/shubham-sharma-06543/ARSD-Campus@main/docs/screens/home.png" width="560" height="1243" alt="Home screen with a greeting, the class happening now, overall attendance, and the newest posts from the college channel." loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section id="telegram" aria-labelledby="tg-h" data-requires="2.5.11">
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker">Notices</span>
+      <h2 id="tg-h">The college's Telegram channel, without opening Telegram</h2>
+      <p>The channel for the first-year 2026&ndash;2030 batch is run by me. Exam notices, seating plans and last-minute changes go out there first, so the app reads it for you and puts it in Notices as its own tab, beside the notices from the college website. You do not need Telegram or an account to see any of it.</p>
+    </div>
+    <div class="gal">
+      <figure><img src="https://cdn.jsdelivr.net/gh/shubham-sharma-06543/ARSD-Campus@main/docs/screens/channel.png" width="560" height="1243" alt="Notices tab showing the college channel's posts, newest first, each with its date and time." loading="lazy"><figcaption>The channel tab: posts newest first, each with its exact date and time.</figcaption></figure>
+      <figure><img src="https://cdn.jsdelivr.net/gh/shubham-sharma-06543/ARSD-Campus@main/docs/screens/channel-post.png" width="560" height="1243" alt="A single channel post opened inside the app, with its caption, its time and tappable links." loading="lazy"><figcaption>A post opened inside the app, links tappable.</figcaption></figure>
+      <figure><img src="https://cdn.jsdelivr.net/gh/shubham-sharma-06543/ARSD-Campus@main/docs/screens/channel-large-file.png" width="560" height="1243" alt="A channel post with a document the app will not open, showing its name, its size and a line saying it is too large to open here." loading="lazy"><figcaption>A file the app will not open says its name, its size and that it is too large, instead of failing silently.</figcaption></figure>
+    </div>
+    <p style="color:var(--muted);margin-top:16px">Photos, PDFs and documents open inside the app, a copy stays on the phone so a second visit is instant, and the whole history is there to scroll back through. It is part of the current release, 2.5.11. Every ARSD student can use the app, any batch and any course; if your batch has its own channel and you want it added, <a href="mailto:shubham.ss06543@gmail.com">write to me</a>.</p>
+  </div>
+</section>
+
+<section class="alt" id="answers" aria-labelledby="ans-h">
+  <div class="wrap">
+    <div class="head"><span class="kicker">Straight answers</span><h2 id="ans-h">Four questions students actually ask</h2></div>
+    <div class="qa">
+      <div class="row"><p class="q">Mera next paper kab hai?</p><p class="a">The app matches your registered paper codes to the DU date sheets and shows the exam date, the session and a countdown.</p></div>
+      <div class="row"><p class="q">Attendance dekhne ke liye phir login karna padega?</p><p class="a">Sign in once and your login stays saved on the phone. Press Refresh whenever you want the latest records.</p></div>
+      <div class="row"><p class="q">Ek class miss karun toh kya hoga?</p><p class="a">Add or skip a class in the attendance calculator and see the effect on your percentage before you decide.</p></div>
+      <div class="row"><p class="q">College ne kya update dala?</p><p class="a">ARSD and DU notices arrive in one feed, and the channel's posts sit in their own tab beside them.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="compare" aria-labelledby="cmp-h">
+  <div class="wrap">
+    <div class="head"><span class="kicker">Why another app</span><h2 id="cmp-h">Three ways to see the same portal</h2><p>I used both of these before writing a line of code.</p></div>
     <div class="compare">
       <div class="col">
         <h3>The ARSD portal website</h3>
@@ -238,8 +308,8 @@ details .body{padding:0 16px 14px;color:var(--muted);font-size:.94rem}
         <h3>ARSD Campus <span class="tagline">This one</span></h3>
         <ul>
           <li>Sign in once. It stays signed in.</li>
-          <li>One Refresh syncs everything at once: attendance, marks, timetable, date sheet, notices.</li>
-          <li>The date sheet shows only your papers, matched from your own portal page.</li>
+          <li>One Refresh syncs attendance, marks, timetable, date sheet and notices.</li>
+          <li>The date sheet shows only your papers.</li>
           <li>Everything stays readable offline, with the time it was fetched.</li>
         </ul>
       </div>
@@ -247,46 +317,28 @@ details .body{padding:0 16px 14px;color:var(--muted);font-size:.94rem}
   </div>
 </section>
 
-<section class="alt" id="features" aria-labelledby="features-h">
+<section class="alt" id="install" aria-labelledby="install-h">
   <div class="wrap">
-    <div class="head">
-      <span class="kicker">What it does</span>
-      <h2 id="features-h">One line each</h2>
-    </div>
-    <ul class="fgrid">
-      <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Attendance</strong> with the IA bonus it earns, and a what-if stepper for skipped classes.</span></li>
-      <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Marks</strong> per paper: internal assessment, tutorial, class test, assignment.</span></li>
-      <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Timetable</strong> with today's class on top, and a QR code to share it.</span></li>
-      <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Auto timetable</strong> reads the college's Excel sheets and fills your week.</span></li>
-      <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Date sheet</strong> with only your papers, their time and a countdown.</span></li>
-      <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Papers and teachers</strong>, your mentor, and the exam form choices.</span></li>
-      <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Syllabus</strong> matched to your course, opened inside the app.</span></li>
-      <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Question papers</strong> from the DU bank, picked for your subjects.</span></li>
-      <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Notices</strong> from the college and DU in one feed, with a NEW mark.</span></li>
-      <li data-requires="2.5.11" hidden><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>College Telegram channel</strong> in the same place, so you can skip the app.</span></li>
-      <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Campus info</strong>: calendar, holidays, help desk, societies, departments.</span></li>
-      <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Works offline</strong>, and every screen says when it was fetched.</span></li>
-      <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Dark, light, high contrast</strong>, and an optional app lock.</span></li>
-      <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Updates itself</strong> from GitHub, with the notes and a checksum.</span></li>
-      <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>PDF export</strong> of your attendance and marks.</span></li>
-      <li><svg aria-hidden="true"><use href="#i-check"/></svg><span><strong>Any course</strong>: BA Programme, BSc Honours, Masters.</span></li>
-    </ul>
+    <div class="head"><span class="kicker">Install</span><h2 id="install-h">Three taps and a sign-in</h2></div>
+    <ol class="steps">
+      <li><strong>Download the APK</strong><p>About <span data-size>9 MB</span>, straight from GitHub.</p></li>
+      <li><strong>Open it and allow the install</strong><p>Android asks once: tap Settings, then allow installs from this source.</p></li>
+      <li><strong>Sign in with your college login</strong><p>Then press Refresh and everything arrives.</p></li>
+    </ol>
+    <details class="block" style="margin-top:16px">
+      <summary>If the install is blocked, or Play Protect warns<span class="q">The rest of the install help</span></summary>
+      <div class="body">
+        <p>Play Protect warns about any app that does not come from the Play Store: tap <strong>More details</strong>, then <strong>Install anyway</strong>.</p>
+        <p>If a file manager refuses, download again in Chrome and open it from Chrome's own Downloads screen, or allow Chrome in Settings &rsaquo; Apps &rsaquo; Special access &rsaquo; Install unknown apps.</p>
+        <p>Updates install over the old version with the same signing key, so your data stays. You need Android 6.0 or newer and about 10 MB of space.</p>
+      </div>
+    </details>
   </div>
 </section>
 
-
-<section class="alt" aria-labelledby="more-h">
+<section id="more" aria-labelledby="more-h">
   <div class="wrap">
-    <div class="head"><span class="kicker">More, if you want it</span><h2 id="more-h">The details</h2><p>Everything below is optional reading. Open what you need.</p></div>
-
-    <details class="block">
-      <summary>College Telegram channel, and how it works<span class="q">Notices from the channel and the college website in one place</span></summary>
-      <div class="body">
-        <p>The college's first-year 2026&ndash;2030 channel, which I run, posts exam notices, seating plans and last-minute changes. The app reads that channel and shows the posts in Notices, beside the notices from the college website, so you do not need Telegram or an account to see them.</p>
-        <p>Each post keeps its date and exact time. Photos, PDFs and documents open inside the app, and links in a post are tappable. You can scroll back through the whole history, and a copy stays on your phone so it opens instantly.</p>
-        <p>The app itself is for every ARSD student, any batch and any course. If your batch has its own channel and you want it added, <a href="mailto:shubham.ss06543@gmail.com">write to me</a>.</p>
-      </div>
-    </details>
+    <div class="head"><span class="kicker">More, if you want it</span><h2 id="more-h">The details</h2><p>Open what you need. Everything here is optional reading.</p></div>
 
     <details class="block">
       <summary>Where your data goes<span class="q">Your login, your marks, and what leaves the phone</span></summary>
@@ -297,7 +349,7 @@ details .body{padding:0 16px 14px;color:var(--muted);font-size:.94rem}
     </details>
 
     <details class="block">
-      <summary>Questions students ask<span class="q">Is it official, will it work for my course, is it free</span></summary>
+      <summary>Questions students ask<span class="q">Is it official, my course, free, Play Store, updates</span></summary>
       <div class="body">
         <p><strong>Is it official?</strong> No. It is made by a student, not by the college or the university. It reads the same pages you can open yourself.</p>
         <p><strong>Will it work for my course?</strong> Yes, for any ARSD student: BA Programme, BSc Honours, Masters. The date sheet is matched against the paper codes your own portal page gives the app.</p>
@@ -309,61 +361,25 @@ details .body{padding:0 16px 14px;color:var(--muted);font-size:.94rem}
     </details>
 
     <details class="block">
-      <summary>About me<span class="q">Who writes the app, and why</span></summary>
+      <summary>How it is built<span class="q">Kotlin, Jetpack Compose, and no server of mine</span></summary>
       <div class="body">
-        <p>I am Shubham Sharma, a BA (Hons) Political Science student at Atma Ram Sanatan Dharma College, University of Delhi. I build websites and apps, and this one started as a fix for my own week.</p>
-        <p>It is free and the code is public. If something is wrong, tell me and it gets fixed. That is the whole arrangement.</p>
-        <p><a href="https://shubham-sharma-06543.github.io/" rel="noopener">Portfolio</a> &middot; <a href="https://github.com/shubham-sharma-06543" rel="noopener">GitHub</a> &middot; <a href="https://www.linkedin.com/in/shubham-sharma-fullstack/" rel="noopener">LinkedIn</a> &middot; <a href="https://www.instagram.com/btw.shubh.544/" rel="noopener">Instagram</a></p>
+        <p>Native Android in Kotlin with Jetpack Compose (Material 3). The portal and the university pages are read on the phone, the Excel timetables are parsed on the phone, and nothing goes through a server I run. Releases are built and signed by GitHub Actions, with the SHA-256 published beside each APK.</p>
+        <p><a href="https://github.com/shubham-sharma-06543/ARSD-Campus" rel="noopener">The source is on GitHub</a>, under the MIT licence.</p>
       </div>
     </details>
-  </div>
-</section>
 
-<section id="screens" aria-labelledby="screens-h" hidden>
-  <div class="wrap">
-    <div class="head"><span class="kicker">Screens</span><h2 id="screens-h">In the app</h2></div>
-    <div class="shots" id="shot-list"></div>
-  </div>
-</section>
-
-<section id="whats-new" aria-labelledby="wn-h">
-  <div class="wrap">
-    <div class="head"><span class="kicker">Latest release</span><h2 id="wn-h">What's new</h2></div>
-    <details class="block" style="margin-top:0">
+    <details class="block">
       <summary>Release notes<span class="q">What changed in the newest version</span></summary>
-      <div class="wn" style="border:0;padding:0;background:none">
-      <div class="wn-head">
-        <span class="wn-ver" data-version>v2.5.10.3</span>
-        <span class="wn-date" data-date>15 December 2026</span>
-        <a class="btn btn-ghost btn-sm" href="https://github.com/shubham-sharma-06543/ARSD-Campus/releases" style="margin-left:auto">All releases</a>
-      </div>
-      <div class="wn-body" id="wn-body" aria-live="polite"><p class="wn-load">Loading the newest release notes…</p></div>
-      <p class="wn-note" id="wn-note">Read from the release page on GitHub.</p>
-      </div>
-    </details>
-  </div>
-</section>
-
-<section class="alt" id="install" aria-labelledby="install-h">
-  <div class="wrap">
-    <div class="head"><span class="kicker">Install</span><h2 id="install-h">Three taps and a sign-in</h2></div>
-    <ol class="steps">
-      <li><strong>Download the APK</strong><p>About <span data-size>9 MB</span>, straight from GitHub.</p></li>
-      <li><strong>Open it and allow the install</strong><p>Android will ask once: tap Settings, then allow installs from this source.</p></li>
-      <li><strong>Sign in with your college login</strong><p>That is it. Press Refresh and everything arrives.</p></li>
-    </ol>
-    <details>
-      <summary>If the install is blocked, or Play Protect warns</summary>
       <div class="body">
-        <p>Play Protect shows a warning for any app that does not come from the Play Store: tap <strong>More details</strong>, then <strong>Install anyway</strong>.</p>
-        <p>If a file manager refuses, download again in Chrome and open it from Chrome's own Downloads screen, or allow Chrome in Settings &rsaquo; Apps &rsaquo; Special access &rsaquo; Install unknown apps.</p>
-        <p>Updates install over the old version with the same signing key, so your data stays. You need Android 5.0 or newer and about 10 MB of space.</p>
+        <p><span class="wn-ver" data-version style="font-family:var(--mono);font-size:.92rem;background:var(--surface-2);border:1px solid var(--line);padding:2px 8px;border-radius:6px">v2.5.11</span> <span data-date style="color:var(--dim)"></span></p>
+        <div id="wn-body" aria-live="polite"><p>Loading the newest release notes…</p></div>
+        <p><a href="https://github.com/shubham-sharma-06543/ARSD-Campus/releases" rel="noopener">All releases and their notes</a></p>
       </div>
     </details>
   </div>
 </section>
 
-<section id="contact" aria-labelledby="contact-h">
+<section class="alt" id="contact" aria-labelledby="contact-h">
   <div class="wrap">
     <div class="head">
       <span class="kicker">Contact</span>
@@ -407,255 +423,95 @@ details .body{padding:0 16px 14px;color:var(--muted);font-size:.94rem}
     </div>
   </div>
 </footer>
+
 <script>
 (function () {
   "use strict";
   var REPO = "shubham-sharma-06543/ARSD-Campus";
   var API = "https://api.github.com/repos/" + REPO + "/releases/latest";
   var RAW = "https://raw.githubusercontent.com/" + REPO + "/main/docs/CHANGELOG.md";
-
-  function $(sel, root) { return (root || document).querySelector(sel); }
-  function $all(sel) { return Array.prototype.slice.call(document.querySelectorAll(sel)); }
-  function el(tag, cls, text) {
-    var n = document.createElement(tag);
-    if (cls) n.className = cls;
-    if (text != null) n.textContent = text;
-    return n;
-  }
-  function fmtSize(bytes) {
-    if (!bytes) return "";
-    var mb = bytes / 1048576;
-    return (mb >= 10 ? Math.round(mb) : Math.round(mb * 10) / 10) + " MB";
-  }
-  function fmtDate(iso) {
-    if (!iso) return "";
-    var d = new Date(iso);
-    if (isNaN(d)) return "";
-    try {
-      return d.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
-    } catch (e) {
-      return d.toDateString();
-    }
-  }
-
-  /* ---- small, safe markdown renderer (no innerHTML anywhere) ---- */
-  function inline(target, text) {
-    var re = /(\*\*[^*]+\*\*|`[^`]+`|\[[^\]]+\]\([^)\s]+\))/g;
-    var last = 0, m;
+  function $(s, r) { return (r || document).querySelector(s); }
+  function $all(s) { return Array.prototype.slice.call(document.querySelectorAll(s)); }
+  function el(t, c, x) { var n = document.createElement(t); if (c) n.className = c; if (x != null) n.textContent = x; return n; }
+  function fmtSize(b) { if (!b) return ""; var mb = b / 1048576; return (mb >= 10 ? Math.round(mb) : Math.round(mb * 10) / 10) + " MB"; }
+  function fmtDate(iso) { if (!iso) return ""; var d = new Date(iso); if (isNaN(d)) return ""; try { return d.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" }); } catch (e) { return d.toDateString(); } }
+  function inline(t, text) {
+    var re = /(\*\*[^*]+\*\*|`[^`]+`|\[[^\]]+\]\([^)\s]+\))/g, last = 0, m;
     while ((m = re.exec(text)) !== null) {
-      if (m.index > last) target.appendChild(document.createTextNode(text.slice(last, m.index)));
+      if (m.index > last) t.appendChild(document.createTextNode(text.slice(last, m.index)));
       var tok = m[0];
-      if (tok.indexOf("**") === 0) {
-        target.appendChild(el("strong", null, tok.slice(2, -2)));
-      } else if (tok.charAt(0) === "`") {
-        target.appendChild(el("code", null, tok.slice(1, -1)));
-      } else {
-        var label = tok.slice(1, tok.indexOf("]"));
-        var href = tok.slice(tok.indexOf("](") + 2, -1);
-        if (/^https?:\/\//i.test(href)) {
-          var a = el("a", null, label);
-          a.href = href;
-          a.rel = "noopener";
-          target.appendChild(a);
-        } else {
-          target.appendChild(document.createTextNode(label));
-        }
+      if (tok.indexOf("**") === 0) t.appendChild(el("strong", null, tok.slice(2, -2)));
+      else if (tok.charAt(0) === "`") t.appendChild(el("code", null, tok.slice(1, -1)));
+      else {
+        var label = tok.slice(1, tok.indexOf("]")), href = tok.slice(tok.indexOf("](") + 2, -1);
+        if (/^https?:\/\//i.test(href)) { var a = el("a", null, label); a.href = href; a.rel = "noopener"; t.appendChild(a); }
+        else t.appendChild(document.createTextNode(label));
       }
       last = re.lastIndex;
     }
-    if (last < text.length) target.appendChild(document.createTextNode(text.slice(last)));
+    if (last < text.length) t.appendChild(document.createTextNode(text.slice(last)));
   }
-
-  function renderMarkdown(container, md) {
-    container.textContent = "";
-    var lines = String(md).replace(/\r/g, "").split("\n");
+  function renderMd(box, md) {
+    box.textContent = "";
     var list = null;
-    function closeList() { list = null; }
-    lines.forEach(function (raw) {
+    String(md).replace(/\r/g, "").split("\n").forEach(function (raw) {
       var line = raw.trim();
-      if (!line) { closeList(); return; }
+      if (!line) { list = null; return; }
       var h = /^(#{1,6})\s+(.*)$/.exec(line);
-      if (h) {
-        closeList();
-        var level = h[1].length >= 3 ? "h4" : "h3";
-        var head = el(level);
-        inline(head, h[2]);
-        container.appendChild(head);
-        return;
-      }
+      if (h) { list = null; var hd = el(h[1].length >= 3 ? "h4" : "h3"); hd.style.margin = "12px 0 4px"; hd.style.fontSize = ".95rem"; hd.style.color = "var(--text)"; inline(hd, h[2]); box.appendChild(hd); return; }
       var li = /^[-*]\s+(.*)$/.exec(line);
-      if (li) {
-        if (!list) { list = el("ul"); container.appendChild(list); }
-        var item = el("li");
-        inline(item, li[1]);
-        list.appendChild(item);
-        return;
-      }
-      closeList();
-      var p = el("p");
-      inline(p, line);
-      container.appendChild(p);
+      if (li) { if (!list) { list = el("ul"); list.style.margin = "0 0 6px"; box.appendChild(list); } var it = el("li"); inline(it, li[1]); list.appendChild(it); return; }
+      list = null; var p = el("p"); inline(p, line); box.appendChild(p);
     });
   }
-
-  /* ---- screenshots (added only when real files exist) ---- */
-  var SHOTS = window.ARSD_SHOTS || [];
-  var shotWrap = $("#shot-list");
-  if (shotWrap && SHOTS.length) {
-    shotWrap.textContent = "";
-    SHOTS.forEach(function (s) {
-      var fig = el("figure");
-      var ph = el("div", "phone");
-      var img = el("img");
-      img.src = s.src;
-      img.width = 720;
-      img.height = 1600;
-      img.loading = "lazy";
-      img.decoding = "async";
-      img.alt = s.alt;
-      ph.appendChild(img);
-      var cap = el("figcaption");
-      cap.appendChild(el("strong", null, s.title));
-      cap.appendChild(document.createTextNode(s.note));
-      fig.appendChild(ph);
-      fig.appendChild(cap);
-      shotWrap.appendChild(fig);
-    });
-  } else if (shotWrap) {
-    var sec = document.getElementById("screens");
-    if (sec && sec.parentNode) sec.parentNode.removeChild(sec);
-  }
-
-  /* ---- release data ---- */
-  function setVersion(v) {
-    if (!v) return;
-    var clean = String(v).replace(/^v/i, "");
-    $all("[data-version]").forEach(function (n) { n.textContent = clean; });
-    $all("code").forEach(function (n) {
-      if (/^ARSD-Campus-v[\d.]+-release\.apk$/.test(n.textContent)) {
-        n.textContent = "ARSD-Campus-v" + clean + "-release.apk";
-      }
-    });
-  }
-  function setMeta(sel, text) {
-    $all("[data-" + sel + "]").forEach(function (n) { n.textContent = text; });
-  }
-
-  function versionAtLeast(tag, min) {
+  function atLeast(tag, min) {
     var a = String(tag || "").replace(/^v/i, "").split(".").map(function (n) { return parseInt(n, 10) || 0; });
-    for (var i = 0; i < min.length; i++) {
-      var x = a[i] || 0;
-      if (x > min[i]) return true;
-      if (x < min[i]) return false;
-    }
+    for (var i = 0; i < min.length; i++) { var x = a[i] || 0; if (x > min[i]) return true; if (x < min[i]) return false; }
     return true;
   }
-  function revealFor(version) {
-    $all("[data-requires]").forEach(function (n) {
-      var min = n.getAttribute("data-requires").split(".").map(function (x) { return parseInt(x, 10) || 0; });
-      if (versionAtLeast(version, min)) n.removeAttribute("hidden");
-    });
+  function setText(sel, v) { $all("[data-" + sel + "]").forEach(function (n) { n.textContent = v; }); }
+  function changelogSection(md, v) {
+    var parts = String(md).replace(/\r/g, "").split(/\n(?=##\s)/), want = String(v || "").replace(/^v/i, ""), hit = null;
+    parts.forEach(function (b) { if (hit) return; var f = b.split("\n")[0] || ""; if (f.indexOf("##") === 0 && want && f.indexOf(want) !== -1) hit = b; });
+    if (!hit) parts.forEach(function (b) { if (hit) return; if ((b.split("\n")[0] || "").indexOf("## [") === 0) hit = b; });
+    return hit ? hit.replace(/^##[^\n]*\n/, "").trim() : "";
   }
-
-  function applyRelease(rel) {
-    if (!rel) return;
-    revealFor(rel.tag_name || rel.name);
-    setVersion(rel.tag_name || rel.name);
-    var apk = (rel.assets || []).filter(function (a) {
-      return /\.apk$/i.test(a.name || "");
-    })[0];
-    if (apk) {
-      $all("[data-download]").forEach(function (a) {
-        a.href = apk.browser_download_url;
-        a.setAttribute("download", apk.name);
-      });
-      if (apk.size) setMeta("size", fmtSize(apk.size));
-    }
-    var when = fmtDate(rel.published_at);
-    if (when) setMeta("date", when);
+  function notes(md, note) {
+    var box = $("#wn-body"); if (!box) return;
+    renderMd(box, md);
+    if (note) { var p = el("p", null, note); p.style.fontSize = ".86rem"; p.style.color = "var(--dim)"; box.appendChild(p); }
   }
-
-  function changelogSection(md, version) {
-    var text = String(md).replace(/\r/g, "");
-    var want = String(version || "").replace(/^v/i, "");
-    var parts = text.split(/\n(?=##\s)/);
-    var match = null;
-    parts.forEach(function (block) {
-      if (match) return;
-      var first = block.split("\n")[0] || "";
-      if (first.indexOf("##") !== 0) return;
-      if (want && first.indexOf(want) !== -1) match = block;
-    });
-    if (!match) {
-      parts.forEach(function (block) {
-        if (match) return;
-        if ((block.split("\n")[0] || "").indexOf("## [") === 0) match = block;
-      });
-    }
-    if (!match) return "";
-    var body = match.replace(/^##[^\n]*\n/, "");
-    return body.trim();
+  function fromChangelog(v, note) {
+    fetch(RAW, { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error("cl"); return r.text(); })
+      .then(function (md) { var b = changelogSection(md, v); if (!b) throw new Error("none"); notes(b, note); })
+      .catch(function () { var box = $("#wn-body"); if (box) { box.textContent = ""; box.appendChild(el("p", null, "The notes could not be loaded here. The download button still works and opens the newest release on GitHub.")); } });
   }
-
-  function showNotes(md, opts) {
-    var box = $("#wn-body");
-    if (!box) return;
-    renderMarkdown(box, md);
-    var note = $("#wn-note");
-    if (note && opts && opts.note) {
-      note.textContent = "";
-      note.appendChild(document.createTextNode(opts.note + " "));
-      var a = el("a", null, "Open the latest release");
-      a.href = "https://github.com/" + REPO + "/releases/latest";
-      a.rel = "noopener";
-      note.appendChild(a);
-    }
-  }
-
-  function loadChangelogNotes(version, reason) {
-    fetch(RAW, { cache: "no-store" })
-      .then(function (r) { if (!r.ok) throw new Error("changelog " + r.status); return r.text(); })
-      .then(function (md) {
-        var body = changelogSection(md, version);
-        if (!body) throw new Error("no section");
-        showNotes(body, { note: reason });
-      })
-      .catch(function () {
-        var box = $("#wn-body");
-        if (!box) return;
-        box.textContent = "";
-        var p = el("p", null, "The release notes could not be loaded here. The download button still works and opens the newest release on GitHub.");
-        box.appendChild(p);
-      });
-  }
-
-  var status = $("#release-meta");
-  if (status) status.setAttribute("aria-busy", "true");
-
+  var st = $("#release-meta"); if (st) st.setAttribute("aria-busy", "true");
   fetch(API, { cache: "no-store", headers: { Accept: "application/vnd.github+json" } })
-    .then(function (r) {
-      if (!r.ok) throw new Error("release " + r.status);
-      return r.json();
-    })
+    .then(function (r) { if (!r.ok) throw new Error("api " + r.status); return r.json(); })
     .then(function (rel) {
-      applyRelease(rel);
+      var v = rel.tag_name || rel.name;
+      setText("version", String(v).replace(/^v/i, ""));
+      var apk = (rel.assets || []).filter(function (a) { return /\.apk$/i.test(a.name || ""); })[0];
+      if (apk) {
+        $all("[data-download]").forEach(function (a) { a.href = apk.browser_download_url; a.setAttribute("download", apk.name); });
+        if (apk.size) setText("size", fmtSize(apk.size));
+      }
+      var d = fmtDate(rel.published_at); if (d) setText("date", d);
+      $all("[data-requires]").forEach(function (n) {
+        var min = n.getAttribute("data-requires").split(".").map(function (x) { return parseInt(x, 10) || 0; });
+        if (atLeast(v, min)) n.removeAttribute("hidden");
+      });
       var body = (rel.body || "").trim();
       var plain = body.replace(/[*_`]/g, "").replace(/\s+/g, " ").trim();
-      var onlyLink = !plain || /^Full Changelog: https?:\/\/\S+$/i.test(plain);
-      if (onlyLink) {
-        loadChangelogNotes(rel.tag_name, "The release page on GitHub only links to the full changelog, so the notes below are read from the project's changelog file for this version.");
-      } else {
-        showNotes(body, { note: "Read from the release page on GitHub." });
-      }
+      if (!plain || /^Full Changelog: https?:\/\/\S+$/i.test(plain)) {
+        fromChangelog(v, "The release page on GitHub only links to the full changelog, so these notes are read from the project's changelog file for this version.");
+      } else { notes(body, ""); }
     })
-    .catch(function () {
-      loadChangelogNotes("", "GitHub could not be reached from this browser, so the newest notes may be a version behind. The download button still opens the latest release.");
-    })
-    .then(function () {
-      if (status) status.removeAttribute("aria-busy");
-    });
-
-  var y = $("#year");
-  if (y) y.textContent = String(new Date().getFullYear());
+    .catch(function () { fromChangelog("", "GitHub could not be reached from this browser, so these notes may be a version behind. The download button still opens the latest release."); })
+    .then(function () { if (st) st.removeAttribute("aria-busy"); });
+  var y = $("#year"); if (y) y.textContent = String(new Date().getFullYear());
 })();
 </script>
+</body>
+</html>
