@@ -310,6 +310,7 @@ async function run() {
   const sitemapPath = path.resolve(process.cwd(), 'sitemap.xml');
   const urls = [
     'https://shubham-sharma-06543.github.io/',
+    'https://shubham-sharma-06543.github.io/arsd-campus/',
     'https://shubham-sharma-06543.github.io/work.html',
     'https://shubham-sharma-06543.github.io/about.html',
     'https://shubham-sharma-06543.github.io/certificates.html',
