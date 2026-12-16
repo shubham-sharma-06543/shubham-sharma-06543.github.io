@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Work — Shubham Sharma</title>
+<meta name="description" content="Projects by Shubham Sharma: ARSD Campus for Android, the DivyaAbility Foundation website and portals, StoreMate billing, a file transfer tool, and merged open-source fixes to whatSnap.">
+<link rel="canonical" href="https://shubham-sharma-06543.github.io/work.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Work — Shubham Sharma">
+<meta property="og:description" content="An Android app students use daily, client platforms, and open-source fixes.">
+<meta property="og:image" content="https://shubham-sharma-06543.github.io/assets/images/og-banner.png">
+<meta name="theme-color" content="#0A0910">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="/assets/css/site.css">
+<script>document.documentElement.classList.add('js');</script>
+<script src="/assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/index.html">
+      <span class="brand-mark" aria-hidden="true">SS</span>
+      <span><span class="brand-name">Shubham Sharma</span><span class="brand-role">Developer · Delhi</span></span>
+    </a>
+    <button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>Menu</button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="/index.html">Home</a>
+      <a href="/work.html" aria-current="page">Work</a>
+      <a href="/arsd-campus/">ARSD Campus</a>
+      <a href="/about.html">About</a>
+      <a href="/contact.html">Contact</a>
+    </nav>
+    <div class="header-tools">
+      <button class="icon-btn" type="button" data-theme-toggle aria-pressed="false"><span data-theme-label>Light</span>&nbsp;theme</button>
+      <a class="btn btn-primary" href="https://github.com/shubham-sharma-06543/ARSD-Campus/releases/latest/download/ARSD-Campus-latest.apk" data-download>Download the app</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Work</p>
+      <h1>Things I built, and <span class="serif">what they do</span>.</h1>
+      <p class="lede">Client platforms, an Android app students open every day, and open-source fixes. Client repositories stay private; everything public is linked.</p>
+    </div>
+  </section>
+
+  <section class="section" id="arsd-campus" aria-labelledby="w1">
+    <div class="wrap split">
+      <div>
+        <span class="mono">01 / Android app</span>
+        <h2 id="w1" style="margin-top:.6rem">ARSD Campus</h2>
+        <p style="color:var(--muted)">An Android companion for students of ARSD College, University of Delhi. Attendance with a what-if planner, internal marks, the timetable, DU exam dates, syllabi, previous-year papers and the college's notices, read from the student portal with the student's own login.</p>
+        <div class="hero-sub" style="margin:1.2rem 0">
+          <span class="chip">Kotlin</span><span class="chip">Jetpack Compose</span><span class="chip">Android 6.0+</span><span class="chip">Open source</span>
+        </div>
+        <div class="btn-row" style="margin-top:0">
+          <a class="btn btn-primary" href="/arsd-campus/">About the app</a>
+          <a class="btn btn-ghost" href="https://github.com/shubham-sharma-06543/ARSD-Campus" rel="noopener">Source</a>
+        </div>
+      </div>
+      <div class="prose">
+        <h3>The problem it answers</h3>
+        <p>Attendance and internal marks live in the college portal. Notices live on the college website. Exam dates live in a DU PDF that lists every course at once. Nothing is saved, and every visit starts with a login.</p>
+        <h3>What I did</h3>
+        <p>One app that keeps the student signed in, pulls everything on one Refresh, matches the DU date sheet to the papers the student's own portal page already lists, and keeps the last copy of every record on the phone so it opens without a connection.</p>
+        <p>It is released continuously, each release with a changelog entry in the app and in the repository, and it updates itself over GitHub with the same signing key every time.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="divyaability" aria-labelledby="w2">
+    <div class="wrap split">
+      <div>
+        <span class="mono">02 / Platform</span>
+        <h2 id="w2" style="margin-top:.6rem">DivyaAbility Foundation</h2>
+        <p style="color:var(--muted)">The public website and the systems behind it for a disability rights organisation: a learning platform, content management, and a scribe booking portal, built in PHP and MySQL and running on their servers.</p>
+        <div class="hero-sub" style="margin:1.2rem 0">
+          <span class="chip">PHP</span><span class="chip">MySQL</span><span class="chip">LMS and CMS</span><span class="chip">Booking</span>
+        </div>
+        <div class="btn-row" style="margin-top:0">
+          <a class="btn btn-primary" href="https://divyaability.org" rel="noopener">divyaability.org</a>
+        </div>
+      </div>
+      <div class="prose">
+        <h3>What it covers</h3>
+        <ul>
+          <li>The public site: pages the team edits itself, without a developer.</li>
+          <li>A learning platform with courses, lessons and student accounts.</li>
+          <li>A scribe booking portal: a student who needs a writer for an exam books one, and the team sees the request.</li>
+          <li>Database design, permissions, backups and deployment.</li>
+        </ul>
+        <h3>Also written there</h3>
+        <p>A full-stack web development curriculum, from the first HTML page to APIs and deployment, for people starting from nothing.</p>
+        <p>Client work: the repository is private and stays with the foundation.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="storemate" aria-labelledby="w3">
+    <div class="wrap split">
+      <div>
+        <span class="mono">03 / Desktop tool</span>
+        <h2 id="w3" style="margin-top:.6rem">StoreMate</h2>
+        <p style="color:var(--muted)">A point-of-sale and inventory tool for a small shop, in a terminal window. Cart billing, GST worked out automatically, stock that updates itself as things are sold, and sales reports.</p>
+        <div class="hero-sub" style="margin:1.2rem 0">
+          <span class="chip">Python</span><span class="chip">MySQL</span><span class="chip">Keyboard only</span>
+        </div>
+        <div class="btn-row" style="margin-top:0">
+          <a class="btn btn-primary" href="https://github.com/shubham-sharma-06543/storemate" rel="noopener">Source</a>
+        </div>
+      </div>
+      <div class="prose">
+        <h3>Why a terminal</h3>
+        <p>It runs on the shop's old computer, needs no browser, and works entirely from the keyboard: no mouse, no hovering, nothing to mis-click. The person at the counter can bill a customer without looking away from the screen.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="file-transfer" aria-labelledby="w4">
+    <div class="wrap split">
+      <div>
+        <span class="mono">04 / Small tool</span>
+        <h2 id="w4" style="margin-top:.6rem">File transfer system</h2>
+        <p style="color:var(--muted)">Share a link, and whatever someone uploads lands on your own machine. A Python and Flask server with a small desktop window for the person receiving, built to move files between two computers without a cloud account.</p>
+        <div class="hero-sub" style="margin:1.2rem 0">
+          <span class="chip">Python</span><span class="chip">Flask</span><span class="chip">PyQt5</span>
+        </div>
+        <div class="btn-row" style="margin-top:0">
+          <a class="btn btn-primary" href="https://github.com/shubham-sharma-06543/file-transfer-system" rel="noopener">Source</a>
+        </div>
+      </div>
+      <div class="prose">
+        <h3>What it is for</h3>
+        <p>Sending a file to someone who does not use the same chat app as you, or does not want it sitting in someone else's storage. The file goes straight to the receiver's disk.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="whatsnap" aria-labelledby="w5">
+    <div class="wrap split">
+      <div>
+        <span class="mono">05 / Open source</span>
+        <h2 id="w5" style="margin-top:.6rem">whatSnap</h2>
+        <p style="color:var(--muted)">Merged fixes to whatSnap, an accessible WhatsApp client for Windows. The project is Aryan's; my changes go upstream, not into a fork of my own.</p>
+        <div class="hero-sub" style="margin:1.2rem 0">
+          <span class="chip">Desktop UI</span><span class="chip">Keyboard</span><span class="chip">Screen readers</span>
+        </div>
+        <div class="btn-row" style="margin-top:0">
+          <a class="btn btn-primary" href="https://github.com/search?q=author%3Ashubham-sharma-06543+type%3Apr+is%3Amerged" rel="noopener">Merged pull requests</a>
+          <a class="btn btn-ghost" href="https://github.com/aryanchoudharypro/whatSnap" rel="noopener">The project</a>
+        </div>
+      </div>
+      <div class="prose">
+        <h3>What I changed</h3>
+        <ul>
+          <li>Settings split into their own pages, instead of one long list.</li>
+          <li>Chat navigation, menus and contact and group dialogs that keep focus where the reader expects it.</li>
+          <li>Privacy controls and scheduled messages that behave under the keyboard alone.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="phone-dialer" aria-labelledby="w6">
+    <div class="wrap split">
+      <div>
+        <span class="mono">06 / In progress</span>
+        <h2 id="w6" style="margin-top:.6rem">Phone dialer</h2>
+        <p style="color:var(--muted)">An Android dialer built for a screen reader first: every key, contact and call action reachable by touch and by reading order, with the numbers read out the way they are spoken, not the way they are printed.</p>
+        <div class="hero-sub" style="margin:1.2rem 0">
+          <span class="chip">Kotlin</span><span class="chip">Android</span><span class="chip">In progress</span>
+        </div>
+        <div class="btn-row" style="margin-top:0">
+          <a class="btn btn-primary" href="https://github.com/shubham-sharma-06543/phone-dialer" rel="noopener">Source</a>
+        </div>
+      </div>
+      <div class="prose">
+        <h3>Where it is</h3>
+        <p>Working, not finished. It is on GitHub while it is being built, which is also where its release notes go.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="this-site" aria-labelledby="w7">
+    <div class="wrap split">
+      <div>
+        <span class="mono">07 / This site</span>
+        <h2 id="w7" style="margin-top:.6rem">shubham-sharma-06543.github.io</h2>
+        <p style="color:var(--muted)">Hand-written HTML and one stylesheet. No framework, no build step, no analytics, no cookies. The download button asks GitHub for the newest release when the page loads, so the site cannot hand out an old APK.</p>
+        <div class="hero-sub" style="margin:1.2rem 0">
+          <span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">A little JavaScript</span>
+        </div>
+        <div class="btn-row" style="margin-top:0">
+          <a class="btn btn-primary" href="https://github.com/shubham-sharma-06543/shubham-sharma-06543.github.io" rel="noopener">Source</a>
+        </div>
+      </div>
+      <div class="prose">
+        <h3>Why it is built this way</h3>
+        <p>A portfolio should load on a bad connection. Every page here is one HTML file and one CSS file, with no blocking script and no font that has to arrive before the words do.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="repos">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-index">08</span>
+        <div>
+          <h2 id="repos">Repositories</h2>
+          <p>Public code, as it is today.</p>
+        </div>
+      </div>
+      <div class="work-list">
+        <a class="work-row" href="https://github.com/shubham-sharma-06543/ARSD-Campus" rel="noopener">
+          <span class="n">01</span>
+          <div><h3>ARSD-Campus</h3><p>The Android app, with its changelog, its build files and every release.</p></div>
+          <span class="go">GitHub →</span>
+        </a>
+        <a class="work-row" href="https://github.com/shubham-sharma-06543/storemate" rel="noopener">
+          <span class="n">02</span>
+          <div><h3>storemate</h3><p>Retail billing and inventory in a terminal.</p></div>
+          <span class="go">GitHub →</span>
+        </a>
+        <a class="work-row" href="https://github.com/shubham-sharma-06543/file-transfer-system" rel="noopener">
+          <span class="n">03</span>
+          <div><h3>file-transfer-system</h3><p>Share a link, receive the file on your own machine.</p></div>
+          <span class="go">GitHub →</span>
+        </a>
+        <a class="work-row" href="https://github.com/shubham-sharma-06543/phone-dialer" rel="noopener">
+          <span class="n">04</span>
+          <div><h3>phone-dialer</h3><p>An accessible Android dialer, in progress.</p></div>
+          <span class="go">GitHub →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="/index.html">
+          <span class="brand-mark" aria-hidden="true">SS</span>
+          <span><span class="brand-name">Shubham Sharma</span><span class="brand-role">Developer · Delhi</span></span>
+        </a>
+        <p>Websites, portals and Android apps, built end to end.</p>
+      </div>
+      <div>
+        <h2>Pages</h2>
+        <ul>
+          <li><a href="/index.html">Home</a></li>
+          <li><a href="/work.html">Work</a></li>
+          <li><a href="/about.html">About</a></li>
+          <li><a href="/certificates.html">Credentials</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>ARSD Campus</h2>
+        <ul>
+          <li><a href="/arsd-campus/">About the app</a></li>
+          <li><a href="https://github.com/shubham-sharma-06543/ARSD-Campus/releases/latest/download/ARSD-Campus-latest.apk" data-download>Download the APK</a></li>
+          <li><a href="https://github.com/shubham-sharma-06543/ARSD-Campus" rel="noopener">Source code</a></li>
+          <li><a href="https://github.com/shubham-sharma-06543/ARSD-Campus/releases" rel="noopener">All releases</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Elsewhere</h2>
+        <ul>
+          <li><a href="https://github.com/shubham-sharma-06543" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/shubham-sharma-fullstack/" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://instagram.com/btw.shubh.544" rel="noopener">Instagram</a></li>
+          <li><a href="mailto:shubham.ss06543@gmail.com">Email</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-note">
+      <span>© <span data-year>2026</span> Shubham Sharma</span>
+      <span>Hand-written HTML and CSS. No trackers, no cookies, no pop-ups.</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
