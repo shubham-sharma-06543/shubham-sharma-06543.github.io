@@ -129,8 +129,15 @@
       .then(function (r) { if (!r.ok) throw new Error('http ' + r.status); return r.json(); })
       .then(applyRelease)
       .catch(function () {
-        /* The links already point at the newest release page, so a failed
-           lookup costs nothing: the reader still lands on the newest build. */
+        /* The static links point at the permanent releases/latest path, so the
+           download still lands on the newest build. Say plainly that the
+           version details did not load rather than showing a stale one. */
+        document.querySelectorAll('[data-version]').forEach(function (el) {
+          el.textContent = 'latest release';
+        });
+        document.querySelectorAll('[data-size],[data-released]').forEach(function (el) {
+          el.textContent = '';
+        });
       });
   }
 
