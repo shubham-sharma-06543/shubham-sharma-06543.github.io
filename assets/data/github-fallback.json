@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T06:36:40.134Z",
+  "generatedAt": "2026-12-18T12:52:35.087Z",
   "profile": {
     "login": "shubham-sharma-06543",
     "name": "Shubham Sharma",
@@ -19,13 +19,35 @@
     "externalReposCount": 1
   },
   "languages": {
-    "HTML": 207543,
+    "Kotlin": 2074650,
+    "Python": 60041,
+    "HTML": 167274,
     "JavaScript": 91874,
-    "CSS": 31217,
-    "Kotlin": 1731929,
-    "Python": 60041
+    "CSS": 31217
   },
   "repos": [
+    {
+      "name": "ARSD-Campus",
+      "description": "Unofficial, privacy-first Android companion for ARSD College (University of Delhi) — attendance & IA planner, NEP 2022 Auto Timetable, DU exams, syllabi, notices & in-app GitHub updates.",
+      "language": "Kotlin",
+      "languages_url": "https://api.github.com/repos/shubham-sharma-06543/ARSD-Campus/languages",
+      "topics": [
+        "android",
+        "arsd-college",
+        "delhi-university",
+        "jetpack-compose",
+        "kotlin",
+        "material3",
+        "offline-first",
+        "student-portal"
+      ],
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-18T12:48:12Z",
+      "html_url": "https://github.com/shubham-sharma-06543/ARSD-Campus",
+      "homepage": "https://github.com/shubham-sharma-06543/ARSD-Campus/releases",
+      "fork": false
+    },
     {
       "name": "shubham-sharma-06543.github.io",
       "description": "Personal portfolio website built with HTML, CSS, and Vanilla JS, featuring live GitHub stats, activity graphs, and multi-device UI.",
@@ -45,31 +67,9 @@
       ],
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-18T06:36:24Z",
+      "pushed_at": "2026-12-18T06:36:41Z",
       "html_url": "https://github.com/shubham-sharma-06543/shubham-sharma-06543.github.io",
       "homepage": "https://shubham-sharma-06543.github.io/",
-      "fork": false
-    },
-    {
-      "name": "ARSD-Campus",
-      "description": "Unofficial, privacy-first Android companion for ARSD College (University of Delhi) — attendance & IA planner, NEP 2022 Auto Timetable, DU exams, syllabi, notices & in-app GitHub updates.",
-      "language": "Kotlin",
-      "languages_url": "https://api.github.com/repos/shubham-sharma-06543/ARSD-Campus/languages",
-      "topics": [
-        "android",
-        "arsd-college",
-        "delhi-university",
-        "jetpack-compose",
-        "kotlin",
-        "material3",
-        "offline-first",
-        "student-portal"
-      ],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "pushed_at": "2026-12-18T06:04:17Z",
-      "html_url": "https://github.com/shubham-sharma-06543/ARSD-Campus",
-      "homepage": "https://github.com/shubham-sharma-06543/ARSD-Campus/releases",
       "fork": false
     },
     {
@@ -152,8 +152,53 @@
     }
   ],
   "repoDetails": {
+    "ARSD-Campus": {
+      "commits": [
+        {
+          "sha": "58d43f7",
+          "message": "Release 4.1.3: Community links, brand icons, TalkBack refresh, and notices fix",
+          "date": "2026-12-18T12:31:07Z"
+        },
+        {
+          "sha": "91ec0cd",
+          "message": "Release 4.1.2: College crest website icon and verified developer social links",
+          "date": "2026-12-18T11:37:51Z"
+        },
+        {
+          "sha": "0013c92",
+          "message": "Release 4.1.1: Security, lifecycle, parser, updater, and accessibility audit",
+          "date": "2026-12-18T11:06:46Z"
+        },
+        {
+          "sha": "17449f3",
+          "message": "Audit: fix security, lifecycle, parser, UI, TalkBack, and updater bugs",
+          "date": "2026-12-18T10:50:09Z"
+        },
+        {
+          "sha": "705cb8e",
+          "message": "Release 4.1.0: College per-type attendance, regular-only datesheets, eye-comfort theme, and top-bar quick links",
+          "date": "2026-12-18T09:27:03Z"
+        }
+      ],
+      "readme": "# ARSD Campus\n\n[![Android CI](https://github.com/shubham-sharma-06543/ARSD-Campus/actions/workflows/ci.yml/badge.svg)](https://github.com/shubham-sharma-06543/ARSD-Campus/actions/workflows/ci.yml)\n[![Latest Release](https://img.shields.io/github/v/release/shubham-sharma-06543/ARSD-Campus?label=Release)](https://github.com/shubham-sharma-06543/ARSD-Campus/releases/latest)\n[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)\n![Android 6.0+](https://img.shields.io/badge/Android-6.0%2B%20(API%2023--35)-3DDC84)\n\nAn Android app for students of Atma Ram Sanatan Dharma College, University of Delhi. It shows\nattendance, marks, timetable, exam dates, syllabi and papers from the college's own student\nportal, in one place, and keeps the last copy on the phone so it opens without a connection.\n\nKotlin and Jetpack Compose. One APK for every phone: no native libraries, no splits.\n\n> **Download:** the latest signed APK is on [GitHub Releases](https://github.com/shubham-sharma-06543/ARSD-Campus/releases/latest), or update from inside the app.\n\n## Not an official app\n\nARSD Campus is a personal student project by **Shubham Sharma**. It is not affiliated with,\nendorsed by, or maintained by Atma Ram Sanatan Dharma College or the University of Delhi. The\ncollege's name and crest belong to the college; the crest appears on the About screen only to say\nwhich college the app is for.\n\nFor anything that changes your record, the college's own pages are the authority, and the app",
+      "releases": [
+        {
+          "tag_name": "v4.1.3",
+          "html_url": "https://github.com/shubham-sharma-06543/ARSD-Campus/releases/tag/v4.1.3"
+        },
+        {
+          "tag_name": "v4.1.2",
+          "html_url": "https://github.com/shubham-sharma-06543/ARSD-Campus/releases/tag/v4.1.2"
+        }
+      ]
+    },
     "shubham-sharma-06543.github.io": {
       "commits": [
+        {
+          "sha": "fa5e95d",
+          "message": "chore: sync live GitHub stats, repo details, and sitemap",
+          "date": "2026-12-18T06:36:40Z"
+        },
         {
           "sha": "65635a6",
           "message": "Redesign ARSD Campus showcase page for v4.0.0 release",
@@ -173,55 +218,10 @@
           "sha": "6475435",
           "message": "chore: sync live GitHub stats, repo details, and sitemap",
           "date": "2026-12-17T13:12:59Z"
-        },
-        {
-          "sha": "92f5098",
-          "message": "chore: sync live GitHub stats, repo details, and sitemap",
-          "date": "2026-12-17T05:57:04Z"
         }
       ],
       "readme": "# shubham-sharma-06543.github.io\n\nMy personal portfolio and project hub — built as a fast static site with semantic HTML, custom CSS, and modular Vanilla JavaScript.\n\nLive site: **[https://shubham-sharma-06543.github.io/](https://shubham-sharma-06543.github.io/)**\n\n## Why I built it this way\n\nI wanted a portfolio that stays up to date on its own without rebuilding or editing HTML every time I push new code. Instead of heavy frameworks or static boilerplate, the site pulls live data directly from GitHub on page load, caches it locally in the browser, and falls back cleanly to a daily-updated snapshot when offline or rate-limited.\n\n## What’s inside\n\n- **5 pages + custom 404** — Home (`index.html`), Work (`work.html`), About (`about.html`), Certificates (`certificates.html`), Contact (`contact.html`), and `404.html`\n- **Live GitHub integration** — Profile stats, repositories with conditional demo/topic metadata, authored pull requests (`is:merged`, `open`, external repos), and recent 30-day public events\n- **Custom SVG charts** — 16-week contribution velocity area graph, codebase language breakdown donut & bar, and a 52-week contribution heatmap with a modal breakdown by month\n- **Device-specific navigation** — Fixed bottom navigation dock on phones, compact top bar on tablets, and full desktop header with a `Ctrl+K` Command Palette that also searches live GitHub repos\n- **Light & Dark themes** — Persisted in `localStorage` with pre-paint initialization so switching pages never ",
       "releases": []
-    },
-    "ARSD-Campus": {
-      "commits": [
-        {
-          "sha": "17cc137",
-          "message": "4.0.0",
-          "date": "2026-12-18T05:57:56Z"
-        },
-        {
-          "sha": "f54f360",
-          "message": "chore: resolve final Kotlin compiler warnings in notifications, home, and scaffold",
-          "date": "2026-12-18T05:47:30Z"
-        },
-        {
-          "sha": "5feaa4b",
-          "message": "app: harden GitHub updater, fix sync/dialog layout bugs, and complete accessibility polish across Notices, You, Viewers",
-          "date": "2026-12-18T05:37:14Z"
-        },
-        {
-          "sha": "6f6abd4",
-          "message": "academics: fix exam missing-key bug, modernize UI, and enforce 48dp + TalkBack actions",
-          "date": "2026-12-18T05:03:56Z"
-        },
-        {
-          "sha": "cf36803",
-          "message": "Redesign Attendance and Subject Detail screens with tap-target, semantics, and TalkBack action upgrades",
-          "date": "2026-12-17T16:49:29Z"
-        }
-      ],
-      "readme": "# ARSD Campus\n\n[![Android CI](https://github.com/shubham-sharma-06543/ARSD-Campus/actions/workflows/ci.yml/badge.svg)](https://github.com/shubham-sharma-06543/ARSD-Campus/actions/workflows/ci.yml)\n[![Latest Release](https://img.shields.io/github/v/release/shubham-sharma-06543/ARSD-Campus?label=Release)](https://github.com/shubham-sharma-06543/ARSD-Campus/releases/latest)\n[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)\n![Android 6.0+](https://img.shields.io/badge/Android-6.0%2B%20(API%2023--35)-3DDC84)\n\nAn Android app for students of Atma Ram Sanatan Dharma College, University of Delhi. It shows\nattendance, marks, timetable, exam dates, syllabi and papers from the college's own student\nportal, in one place, and keeps the last copy on the phone so it opens without a connection.\n\nKotlin and Jetpack Compose. One APK for every phone: no native libraries, no splits.\n\n> **Download:** the latest signed APK is on [GitHub Releases](https://github.com/shubham-sharma-06543/ARSD-Campus/releases/latest), or update from inside the app.\n\n## Not an official app\n\nARSD Campus is a personal student project by **Shubham Sharma**. It is not affiliated with,\nendorsed by, or maintained by Atma Ram Sanatan Dharma College or the University of Delhi. The\ncollege's name and crest belong to the college; the crest appears on the About screen only to say\nwhich college the app is for.\n\nFor anything that changes your record, the college's own pages are the authority, and the app",
-      "releases": [
-        {
-          "tag_name": "v4.0.0",
-          "html_url": "https://github.com/shubham-sharma-06543/ARSD-Campus/releases/tag/v4.0.0"
-        },
-        {
-          "tag_name": "v2.5.35",
-          "html_url": "https://github.com/shubham-sharma-06543/ARSD-Campus/releases/tag/v2.5.35"
-        }
-      ]
     },
     "whatSnap": {
       "commits": [
@@ -638,6 +638,34 @@
   ],
   "events": [
     {
+      "id": "30513268271",
+      "type": "PushEvent",
+      "created_at": "2026-12-17T05:03:32Z",
+      "repo": {
+        "name": "shubham-sharma-06543/ARSD-Campus"
+      },
+      "payload": {
+        "action": null,
+        "ref_type": null,
+        "ref": "refs/heads/dev/2.6.0-app",
+        "size": null
+      }
+    },
+    {
+      "id": "30511469151",
+      "type": "PushEvent",
+      "created_at": "2026-12-17T12:20:32Z",
+      "repo": {
+        "name": "shubham-sharma-06543/ARSD-Campus"
+      },
+      "payload": {
+        "action": null,
+        "ref_type": null,
+        "ref": "refs/heads/dev/2.6.0-app",
+        "size": null
+      }
+    },
+    {
       "id": "30502577251",
       "type": "PushEvent",
       "created_at": "2026-12-17T03:22:11Z",
@@ -876,20 +904,6 @@
       }
     },
     {
-      "id": "30483089790",
-      "type": "DeleteEvent",
-      "created_at": "2026-12-16T11:17:40Z",
-      "repo": {
-        "name": "shubham-sharma-06543/ARSD-Campus"
-      },
-      "payload": {
-        "action": null,
-        "ref_type": "branch",
-        "ref": "dev/update-notification",
-        "size": null
-      }
-    },
-    {
       "id": "30483088865",
       "type": "DeleteEvent",
       "created_at": "2026-12-16T11:17:39Z",
@@ -900,6 +914,20 @@
         "action": null,
         "ref_type": "branch",
         "ref": "dev/taps",
+        "size": null
+      }
+    },
+    {
+      "id": "30483089790",
+      "type": "DeleteEvent",
+      "created_at": "2026-12-16T11:17:40Z",
+      "repo": {
+        "name": "shubham-sharma-06543/ARSD-Campus"
+      },
+      "payload": {
+        "action": null,
+        "ref_type": "branch",
+        "ref": "dev/update-notification",
         "size": null
       }
     },
@@ -956,34 +984,6 @@
         "action": null,
         "ref_type": "branch",
         "ref": "dev/2.5.32b",
-        "size": null
-      }
-    },
-    {
-      "id": "30483065500",
-      "type": "DeleteEvent",
-      "created_at": "2026-12-16T11:17:28Z",
-      "repo": {
-        "name": "shubham-sharma-06543/ARSD-Campus"
-      },
-      "payload": {
-        "action": null,
-        "ref_type": "branch",
-        "ref": "dev/2.5.14",
-        "size": null
-      }
-    },
-    {
-      "id": "30482968013",
-      "type": "PushEvent",
-      "created_at": "2026-12-17T12:30:13Z",
-      "repo": {
-        "name": "shubham-sharma-06543/ARSD-Campus"
-      },
-      "payload": {
-        "action": null,
-        "ref_type": null,
-        "ref": "refs/heads/dev/2.6.0-app",
         "size": null
       }
     }
