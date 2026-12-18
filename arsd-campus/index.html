@@ -1,599 +1,1656 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ARSD Campus — find your next exam, see your papers in one place</title>
-<meta name="description" content="ARSD Campus brings your personal DU date sheet, attendance, internal marks, timetable and college notices into one Android app. Sign in with your ARSD account and tap Refresh whenever you need an update. Free, ad-free, Android 6.0+.">
-<meta name="theme-color" content="#0B1220" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#FBFAF8" media="(prefers-color-scheme: light)">
-<link rel="canonical" href="https://shubham-sharma-06543.github.io/arsd-campus/">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="ARSD Campus">
-<meta property="og:title" content="ARSD Campus — find your next exam, see your papers in one place">
-<meta property="og:description" content="Your personal DU date sheet, attendance, marks, timetable and college notices in one Android app. Free, ad-free, Android 6.0+.">
-<meta property="og:url" content="https://shubham-sharma-06543.github.io/arsd-campus/">
-<meta property="og:image" content="https://cdn.jsdelivr.net/gh/shubham-sharma-06543/ARSD-Campus@main/docs/og-arsd-campus.png">
-<meta property="og:image:secure_url" content="https://cdn.jsdelivr.net/gh/shubham-sharma-06543/ARSD-Campus@main/docs/og-arsd-campus.png">
-<meta property="og:image:type" content="image/png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="ARSD Campus: find your next exam, see your papers in one place.">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="ARSD Campus — find your next exam, see your papers in one place">
-<meta name="twitter:description" content="Your personal DU date sheet, attendance, marks, timetable and notices in one Android app.">
-<meta name="twitter:image" content="https://cdn.jsdelivr.net/gh/shubham-sharma-06543/ARSD-Campus@main/docs/og-arsd-campus.png">
-<meta name="twitter:image:alt" content="ARSD Campus: find your next exam, see your papers in one place.">
-<link rel="icon" type="image/png" sizes="512x512" href="https://cdn.jsdelivr.net/gh/shubham-sharma-06543/ARSD-Campus@main/docs/app-icon-512.png">
-<link rel="apple-touch-icon" sizes="180x180" href="https://cdn.jsdelivr.net/gh/shubham-sharma-06543/ARSD-Campus@main/docs/app-icon-180.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600;700&display=swap">
-<style>
-*,*::before,*::after{box-sizing:border-box}
-:root{
-  --bg:#0B1220;--bg-2:#0F1A2C;--surface:#131F33;--surface-2:#182741;
-  --line:#24344F;--line-soft:#1B2942;
-  --text:#EEF3FB;--muted:#B7C4D8;--dim:#8FA0B8;
-  --accent:#8FBFFF;--brand:#2F6BE0;--brand-hi:#4A83F0;
-  --ok:#5BD98F;--warn:#F2C879;
-  --shadow:0 18px 40px -18px rgba(0,0,0,.75);
-  --shadow-lg:0 40px 80px -30px rgba(0,0,0,.85);
-  --radius:16px;--radius-lg:24px;--pill:999px;
-  --maxw:1100px;
-  --font-body:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
-  --font-display:"Fraunces",Georgia,"Times New Roman",serif;
-  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
-  --step--1:clamp(.84rem,.82rem + .1vw,.9rem);
-  --step-0:clamp(1rem,.97rem + .15vw,1.06rem);
-  --step-1:clamp(1.1rem,1.03rem + .3vw,1.25rem);
-  --step-2:clamp(1.32rem,1.15rem + .7vw,1.65rem);
-  --step-3:clamp(1.6rem,1.3rem + 1.2vw,2.2rem);
-  --step-4:clamp(2rem,1.5rem + 2.2vw,3.1rem);
-}
-@media (prefers-color-scheme: light){
-  :root{
-    --bg:#FBFAF8;--bg-2:#F3F1EC;--surface:#FFFFFF;--surface-2:#F4F2ED;
-    --line:#DCD8D0;--line-soft:#E8E5DE;
-    --text:#131A26;--muted:#414D60;--dim:#5C6878;
-    --accent:#1B4FB0;--brand:#1E56C4;--brand-hi:#17459E;
-    --ok:#177A46;--warn:#8A5B00;
-    --shadow:0 18px 40px -24px rgba(16,24,40,.35);
-    --shadow-lg:0 40px 80px -40px rgba(16,24,40,.4);
-  }
-}
-html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:84px}
-body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font-body);font-size:var(--step-0);line-height:1.65;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
-img{max-width:100%;height:auto;display:block}
-a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
-a:hover{text-decoration-thickness:2px}
-h1,h2,h3{margin:0 0 .55em;line-height:1.1;font-family:var(--font-display);font-weight:600;letter-spacing:-.015em}
-h1{font-size:var(--step-4);letter-spacing:-.025em;line-height:1.04}
-h2{font-size:var(--step-3);letter-spacing:-.02em}
-h3{font-size:var(--step-2);font-family:var(--font-body);font-weight:700;letter-spacing:-.01em}
-p{margin:0 0 1em}
-strong{font-weight:700}
-:focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:8px}
-.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 22px}
-.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:12px 18px;font-weight:700;z-index:99}
-.skip:focus{left:12px;top:8px;border-radius:8px}
-.site-header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:saturate(140%) blur(12px);border-bottom:1px solid var(--line-soft)}
-@supports not (background:color-mix(in srgb,red,blue)){.site-header{background:var(--bg)}}
-.site-header .wrap{display:flex;align-items:center;gap:14px;min-height:66px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--text);font-weight:700;font-size:.98rem;letter-spacing:-.01em}
-.brand svg{width:32px;height:32px;flex:none}
-.brand small{display:block;font-size:.72rem;font-weight:500;color:var(--dim);letter-spacing:0}
-.nav{margin-left:auto;display:flex;align-items:center;gap:2px}
-.nav a{color:var(--muted);text-decoration:none;font-size:.92rem;font-weight:500;padding:9px 11px;border-radius:9px}
-.nav a:hover{color:var(--text);background:var(--surface-2)}
-.nav a.btn-primary,.nav a.btn-primary:hover{color:#fff}
-@media (max-width:860px){.nav a.opt{display:none}}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:52px;padding:14px 24px;border-radius:var(--pill);font-family:var(--font-body);font-weight:600;font-size:1rem;letter-spacing:-.005em;text-decoration:none;border:1px solid transparent;transition:transform .15s ease,background .15s ease,box-shadow .15s ease}
-.btn svg{width:19px;height:19px;flex:none}
-.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px -10px rgba(47,107,224,.8)}
-.btn-primary:hover{background:var(--brand-hi);transform:translateY(-1px)}
-.btn-primary:active{transform:translateY(0)}
-.btn-ghost{background:transparent;color:var(--text);border-color:var(--line)}
-.btn-ghost:hover{background:var(--surface-2);transform:translateY(-1px)}
-.btn-sm{min-height:40px;padding:8px 16px;font-size:.9rem}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}.btn:hover{transform:none}}
-/* hero */
-.hero{position:relative;overflow:hidden;padding:clamp(28px,4.5vw,64px) 0 clamp(28px,4vw,56px)}
-.hero::before{content:"";position:absolute;inset:-45% -12% auto -25%;height:135%;background:radial-gradient(50% 50% at 22% 12%,rgba(47,107,224,.36),transparent 72%);pointer-events:none}
-@media (prefers-color-scheme: light){.hero::before{background:radial-gradient(50% 50% at 22% 12%,rgba(30,86,196,.13),transparent 72%)}}
-.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.68fr);gap:clamp(26px,4.5vw,60px);align-items:center}
-@media (max-width:900px){.hero .wrap{grid-template-columns:1fr}.hero-shot{order:2;max-width:340px;margin:6px auto 0}}
-.hero h1{margin-bottom:16px;text-wrap:balance}
-.lead{font-size:var(--step-1);line-height:1.6;color:var(--muted);max-width:32em}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 14px}
-.flags{margin:0;color:var(--dim);font-size:.94rem;letter-spacing:.01em}
-.meta{font-size:.9rem;color:var(--dim);margin:12px 0 0}
-.meta strong{color:var(--text);font-weight:600}
-/* phone */
-.phone{width:100%;max-width:352px;margin:0 auto;border-radius:40px;padding:10px;background:linear-gradient(160deg,#31425F,#0E1826 62%);border:1px solid var(--line);box-shadow:var(--shadow-lg)}
-@media (prefers-color-scheme: light){.phone{background:linear-gradient(160deg,#E7E3DA,#CFC9BE 62%)}}
-.phone img{width:100%;border-radius:30px;background:#fff}
-.shot-cap{font-size:.84rem;color:var(--dim);text-align:center;margin:14px auto 0;max-width:34em}
-/* sections */
-section{padding:clamp(34px,4.6vw,64px) 0}
-.alt{background:var(--bg-2);border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft)}
-.head{max-width:44em;margin-bottom:clamp(18px,2.4vw,30px)}
-.head p{color:var(--muted);margin:0}
-.kicker{display:block;font-family:var(--font-body);font-size:.75rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
-/* split */
-.split{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:clamp(24px,4vw,52px);align-items:center;padding:clamp(20px,3vw,34px) 0}
-.split+.split{border-top:1px solid var(--line-soft)}
-.split.rev .txt{order:2}
-@media (max-width:860px){.split{grid-template-columns:1fr}.split .txt,.split.rev .txt{order:0}.split .shot{order:1;max-width:320px;margin:0 auto}}
-.split .shot img{width:100%;max-width:320px;margin:0 auto;border-radius:26px;border:1px solid var(--line);box-shadow:var(--shadow);background:#fff}
-.split h2,.split h3{margin-bottom:10px}
-.split p{color:var(--muted);margin:0}
-/* qa */
-.qa{display:grid;gap:12px;max-width:54em}
-.qa .row{border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);padding:16px 18px;box-shadow:var(--shadow)}
-.qa .q{font-weight:600;margin:0 0 4px;font-size:var(--step-1);line-height:1.35}
-.qa .a{margin:0;color:var(--muted);font-size:.98rem}
-@media (max-width:600px){.qa .q{font-size:1.02rem}}
-/* compare */
-.compare{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,20px)}
-@media (max-width:860px){.compare{grid-template-columns:1fr}}
-.col{border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);padding:18px 20px;box-shadow:var(--shadow)}
-.col.mine{border-color:var(--brand);box-shadow:0 22px 50px -28px rgba(47,107,224,.9)}
-.col h3{margin-bottom:10px;display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:1.05rem}
-.col ul{list-style:none;padding:0;margin:0;color:var(--muted);font-size:.95rem}
-.col li{margin:.42em 0;padding-left:18px;position:relative}
-.col li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--dim)}
-.col.mine li::before{background:var(--ok)}
-.tagline{font-size:.66rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase;background:var(--brand);color:#fff;border-radius:5px;padding:3px 7px}
-/* steps */
-.steps{list-style:none;margin:0;padding:0;counter-reset:s;max-width:46em}
-.steps li{counter-increment:s;position:relative;padding:0 0 18px 48px}
-.steps li::before{content:counter(s);position:absolute;left:0;top:-2px;width:32px;height:32px;border-radius:50%;background:var(--surface);border:1px solid var(--line);color:var(--accent);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.92rem}
-.steps strong{display:block;font-size:1.02rem}
-.steps p{margin:2px 0 0;color:var(--muted);font-size:.95rem}
-/* details */
-.block{border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);margin:12px 0;box-shadow:var(--shadow)}
-.block>summary{cursor:pointer;padding:16px 18px;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:baseline;font-size:1.02rem}
-.block>summary::-webkit-details-marker{display:none}
-.block>summary::after{content:"+";color:var(--accent);font-weight:400;font-size:1.25rem;line-height:1}
-.block[open]>summary::after{content:"–"}
-.block>summary .q{display:block;color:var(--muted);font-weight:400;font-size:.9rem;margin-top:3px}
-.block .body{padding:0 18px 16px;color:var(--muted);font-size:.97rem}
-.block .body p:last-child{margin-bottom:0}
-.block[open]>summary{border-bottom:1px solid var(--line-soft);margin-bottom:14px}
-/* gallery */
-.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:10px}
-@media (max-width:860px){.gal{grid-template-columns:1fr}.gal img{max-width:300px;margin:0 auto}}
-.gal figure{margin:0}
-.gal img{width:100%;border-radius:24px;border:1px solid var(--line);box-shadow:var(--shadow);background:#fff}
-.gal figcaption{font-size:.85rem;color:var(--dim);margin-top:10px;text-align:center}
-/* footer */
-.site-footer{border-top:1px solid var(--line-soft);background:var(--bg-2);padding:clamp(30px,4vw,52px) 0 26px;font-size:.93rem}
-.foot{display:flex;flex-wrap:wrap;gap:18px 40px;justify-content:space-between;padding-bottom:18px;border-bottom:1px solid var(--line-soft)}
-.foot-brand{display:flex;gap:12px;align-items:flex-start;max-width:34em}
-.foot-brand svg{width:40px;height:40px;flex:none}
-.foot-brand p{color:var(--muted);margin:4px 0 0}
-.foot nav ul{list-style:none;padding:0;margin:0}
-.foot nav li{margin:.34em 0}
-.foot nav a{color:var(--muted);text-decoration:none}
-.foot nav a:hover{color:var(--text);text-decoration:underline}
-.legal{padding-top:16px;color:var(--dim);font-size:.85rem}
-.legal p{margin:0 0 .5em}
-@media (max-width:420px){
-  .wrap{padding:0 16px}
-  .site-header .wrap{min-height:58px;gap:8px}
-  .brand{font-size:.94rem}.brand small{display:none}.brand svg{width:28px;height:28px}
-  .nav .btn-sm{min-height:38px;padding:7px 13px;font-size:.86rem}
-  .btn{width:100%}
-  .cta{gap:10px}
-}
-/* planned */
-.plan{padding:clamp(30px,4.2vw,58px) 0}
-.plan-box{border:1px dashed var(--line);border-radius:var(--radius-lg);padding:clamp(20px,3.2vw,36px);background:var(--surface)}
-@media (prefers-color-scheme: light){.plan-box{background:var(--surface-2)}}
-.plan .head{margin-bottom:clamp(16px,2.2vw,24px)}
-.plan .kicker{color:var(--dim)}
-.plan-chip{display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--warn);border:1px solid currentColor;border-radius:var(--pill);padding:2px 9px;margin-right:8px;position:relative;top:-1px}
-.plan-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-@media (max-width:820px){.plan-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:540px){.plan-grid{grid-template-columns:1fr}}
-.plan-grid li{border:1px dashed var(--line);border-radius:14px;padding:14px 16px}
-.plan-grid h3{font-family:var(--font-body);font-size:1rem;font-weight:700;margin:0 0 3px;letter-spacing:-.01em;color:var(--text)}
-.plan-grid p{margin:0;color:var(--muted);font-size:var(--step--1);line-height:1.5}
-/* closing */
-.closing{padding:clamp(44px,6vw,86px) 0;text-align:center;border-top:1px solid var(--line-soft)}
-.closing h2{font-size:var(--step-3);max-width:20em;margin:0 auto 12px;text-wrap:balance}
-.closing p{color:var(--muted);max-width:38em;margin:0 auto}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ARSD Campus 4.0 — Student App for Atma Ram Sanatan Dharma College</title>
+  <meta name="description" content="Check ARSD College attendance, timetable, IA &amp; exam marks, previous question papers, and official notices faster on Android — built offline-first and TalkBack-ready.">
+  <meta name="theme-color" content="#0F172A">
+
+  <link rel="canonical" href="https://shubham-sharma-06543.github.io/arsd-campus/">
+  <link rel="icon" type="image/png" href="./assets/app-icon-512.png">
+  <link rel="apple-touch-icon" href="./assets/app-icon-180.png">
+
+  <!-- Open Graph / WhatsApp / LinkedIn / Telegram Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ARSD Campus">
+  <meta property="og:url" content="https://shubham-sharma-06543.github.io/arsd-campus/">
+  <meta property="og:title" content="ARSD Campus 4.0 — Attendance, Timetable, Marks &amp; Notices">
+  <meta property="og:description" content="A fast, offline-first Android app for ARSD College students. Live 75% safe-miss tracker, IA marks, PYQs, official notices, and full TalkBack accessibility.">
+  <meta property="og:image" content="https://shubham-sharma-06543.github.io/arsd-campus/assets/og-arsd-campus.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ARSD Campus 4.0 Android app showing Home and Attendance screens">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ARSD Campus 4.0 — Student App for ARSD College">
+  <meta name="twitter:description" content="Live 75% attendance calculator, timetable, exam marks, PYQs, and official college notices in one fast Android app.">
+  <meta name="twitter:image" content="https://shubham-sharma-06543.github.io/arsd-campus/assets/og-arsd-campus.png">
+
+  <!-- Typography: Editorial Fraunces + Clean Inter + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #F8FAFC;
+      --surface: #FFFFFF;
+      --surface-alt: #F1F5F9;
+      --ink: #0F172A;
+      --ink-muted: #475569;
+      --ink-soft: #64748B;
+      --border: #E2E8F0;
+      --border-strong: #CBD5E1;
+
+      --navy: #0F172A;
+      --navy-2: #1E293B;
+      --accent: #4338CA;
+      --accent-hover: #3730A3;
+      --accent-soft: #EEF2FF;
+      --accent-ink: #312E81;
+      --teal: #0F766E;
+      --teal-soft: #CCFBF1;
+      --amber: #B45309;
+      --amber-soft: #FEF3C7;
+
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 12px 32px -8px rgba(15, 23, 42, 0.10), 0 2px 6px -1px rgba(15, 23, 42, 0.05);
+      --shadow-phone: 0 28px 60px -16px rgba(15, 23, 42, 0.30), 0 8px 20px -6px rgba(15, 23, 42, 0.15);
+
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --max-w: 1140px;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --font-serif: 'Fraunces', Georgia, serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+    }
+
+    html[data-theme="dark"] {
+      --bg: #090D16;
+      --surface: #111827;
+      --surface-alt: #1A2334;
+      --ink: #F1F5F9;
+      --ink-muted: #CBD5E1;
+      --ink-soft: #94A3B8;
+      --border: #1F2937;
+      --border-strong: #334155;
+
+      --navy: #E2E8F0;
+      --navy-2: #CBD5E1;
+      --accent: #6366F1;
+      --accent-hover: #818CF8;
+      --accent-soft: rgba(99, 102, 241, 0.16);
+      --accent-ink: #C7D2FE;
+      --teal: #2DD4BF;
+      --teal-soft: rgba(45, 212, 191, 0.14);
+      --amber: #FBBF24;
+      --amber-soft: rgba(251, 191, 36, 0.14);
+
+      --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+      --shadow-md: 0 14px 34px -8px rgba(0, 0, 0, 0.45);
+      --shadow-phone: 0 28px 64px -12px rgba(0, 0, 0, 0.72);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 3px;
+      border-radius: 6px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 12px;
+      z-index: 1000;
+      background: var(--accent);
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .skip-link:focus {
+      left: 16px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Navigation Bar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      background: rgba(248, 250, 252, 0.86);
+      border-bottom: 1px solid var(--border);
+    }
+
+    html[data-theme="dark"] .topbar {
+      background: rgba(9, 13, 22, 0.84);
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 68px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      font-size: 1.05rem;
+      min-height: 48px;
+    }
+
+    .brand img {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .brand-tag {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 500;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent-ink);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--ink-muted);
+      padding: 8px 4px;
+      transition: color 0.15s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--ink);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .icon-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      cursor: pointer;
+      transition: border-color 0.15s ease, background-color 0.15s ease, transform 0.12s ease;
+    }
+
+    .icon-btn:hover {
+      border-color: var(--border-strong);
+      background: var(--surface-alt);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      min-height: 48px;
+      padding: 0 22px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: transform 0.12s ease, background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #FFFFFF;
+      box-shadow: 0 8px 20px -6px rgba(67, 56, 202, 0.55);
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+    }
+
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--ink);
+      border-color: var(--border-strong);
+    }
+
+    .btn-secondary:hover {
+      background: var(--surface-alt);
+    }
+
+    .btn-sm {
+      min-height: 42px;
+      padding: 0 16px;
+      font-size: 0.88rem;
+      border-radius: 10px;
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      padding: 56px 0 72px;
+      overflow: hidden;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: -120px -10% auto auto;
+      width: 640px;
+      height: 640px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(99, 102, 241, 0.16) 0%, rgba(15, 118, 110, 0.08) 45%, transparent 72%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .hero-grid {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--accent-ink);
+      background: var(--accent-soft);
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 20px;
+    }
+
+    .eyebrow-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #10B981;
+    }
+
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: clamp(2.35rem, 4.4vw, 3.65rem);
+      line-height: 1.08;
+      letter-spacing: -0.028em;
+      margin: 0 0 20px;
+    }
+
+    .hero-lead {
+      font-size: clamp(1.05rem, 1.5vw, 1.18rem);
+      color: var(--ink-muted);
+      margin: 0 0 28px;
+      max-width: 560px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+
+    .release-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px 18px;
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      color: var(--ink-soft);
+    }
+
+    .release-meta span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .proof-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 26px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: var(--ink-muted);
+    }
+
+    /* Hero Dual Phone Composition */
+    .hero-stage {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 520px;
+    }
+
+    .phone-frame {
+      position: relative;
+      border-radius: 34px;
+      padding: 10px;
+      background: #0F172A;
+      border: 2px solid #334155;
+      box-shadow: var(--shadow-phone);
+    }
+
+    .phone-frame img {
+      border-radius: 25px;
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .phone-primary {
+      width: 264px;
+      z-index: 2;
+      transform: translateX(-28px) rotate(-1.5deg);
+    }
+
+    .phone-secondary {
+      width: 232px;
+      z-index: 1;
+      margin-left: -68px;
+      transform: translateY(36px) rotate(3deg);
+      opacity: 0.96;
+    }
+
+    .floating-badge {
+      position: absolute;
+      left: 6px;
+      bottom: 24px;
+      z-index: 3;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 14px;
+      border-radius: 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-md);
+      max-width: 240px;
+    }
+
+    .floating-badge img {
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      flex-shrink: 0;
+    }
+
+    .floating-badge strong {
+      display: block;
+      font-size: 0.84rem;
+      line-height: 1.2;
+    }
+
+    .floating-badge small {
+      display: block;
+      font-size: 0.74rem;
+      color: var(--ink-soft);
+    }
+
+    /* Sections */
+    .section {
+      padding: 76px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-alt {
+      background: var(--surface-alt);
+    }
+
+    .section-head {
+      max-width: 680px;
+      margin-bottom: 42px;
+    }
+
+    .section-kicker {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    .section-head h2 {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: clamp(1.75rem, 3vw, 2.45rem);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      margin: 0 0 12px;
+    }
+
+    .section-head p {
+      margin: 0;
+      color: var(--ink-muted);
+      font-size: 1.03rem;
+    }
+
+    /* Interactive Screen Showcase */
+    .showcase-layout {
+      display: grid;
+      grid-template-columns: 1fr 310px;
+      gap: 44px;
+      align-items: center;
+    }
+
+    .screen-tabs {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .screen-tab {
+      text-align: left;
+      padding: 14px 16px;
+      min-height: 48px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      cursor: pointer;
+      transition: border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .screen-tab:hover {
+      border-color: var(--border-strong);
+    }
+
+    .screen-tab[aria-selected="true"] {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      box-shadow: 0 0 0 1px var(--accent);
+    }
+
+    .screen-tab-title {
+      display: block;
+      font-weight: 600;
+      font-size: 0.94rem;
+      margin-bottom: 3px;
+    }
+
+    .screen-tab-sub {
+      display: block;
+      font-size: 0.8rem;
+      color: var(--ink-soft);
+      line-height: 1.35;
+    }
+
+    .screen-detail-card {
+      padding: 22px 24px;
+      border-radius: var(--radius-md);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .screen-detail-card h3 {
+      margin: 0 0 8px;
+      font-size: 1.15rem;
+    }
+
+    .screen-detail-card p {
+      margin: 0 0 14px;
+      color: var(--ink-muted);
+      font-size: 0.96rem;
+    }
+
+    .screen-bullets {
+      margin: 0;
+      padding-left: 18px;
+      color: var(--ink-muted);
+      font-size: 0.92rem;
+    }
+
+    .screen-bullets li + li {
+      margin-top: 6px;
+    }
+
+    .showcase-device {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .showcase-device .phone-frame {
+      width: 288px;
+    }
+
+    .device-caption {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: var(--ink-soft);
+      text-align: center;
+    }
+
+    /* Feature Grid */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .card-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      border-radius: 11px;
+      background: var(--accent-soft);
+      color: var(--accent-ink);
+      font-weight: 700;
+      font-family: var(--font-mono);
+      font-size: 0.92rem;
+      margin-bottom: 14px;
+    }
+
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 1.08rem;
+      letter-spacing: -0.01em;
+    }
+
+    .card p {
+      margin: 0;
+      color: var(--ink-muted);
+      font-size: 0.94rem;
+    }
+
+    /* Comparison table / portal vs app */
+    .compare-card {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      background: var(--surface);
+    }
+
+    .compare-col {
+      padding: 28px;
+    }
+
+    .compare-col + .compare-col {
+      border-left: 1px solid var(--border);
+      background: var(--accent-soft);
+    }
+
+    .compare-col h3 {
+      margin: 0 0 14px;
+      font-size: 1.1rem;
+    }
+
+    .compare-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 10px;
+      font-size: 0.95rem;
+      color: var(--ink-muted);
+    }
+
+    .compare-list li {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+    }
+
+    /* Accessibility Spotlight */
+    .a11y-banner {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 32px;
+      align-items: center;
+      padding: 32px;
+      border-radius: var(--radius-lg);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-md);
+    }
+
+    .a11y-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 16px;
+    }
+
+    .a11y-tag {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      padding: 5px 10px;
+      border-radius: 8px;
+      background: var(--teal-soft);
+      color: var(--teal);
+      font-weight: 500;
+    }
+
+    .splash-showcase {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      padding: 20px;
+      border-radius: var(--radius-md);
+      background: linear-gradient(135deg, #0F172A, #1E1B4B);
+      color: #F8FAFC;
+    }
+
+    .splash-showcase img {
+      width: 74px;
+      height: 74px;
+      border-radius: 18px;
+      background: #FFFFFF;
+      padding: 8px;
+      flex-shrink: 0;
+    }
+
+    .splash-showcase h4 {
+      margin: 0 0 4px;
+      font-size: 1rem;
+    }
+
+    .splash-showcase p {
+      margin: 0;
+      font-size: 0.85rem;
+      color: #CBD5E1;
+    }
+
+    /* Install Steps */
+    .step-num {
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .faq-list {
+      display: grid;
+      gap: 12px;
+      margin-top: 28px;
+    }
+
+    details {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 20px;
+    }
+
+    summary {
+      font-weight: 600;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    details p {
+      margin: 12px 0 0;
+      color: var(--ink-muted);
+      font-size: 0.94rem;
+    }
+
+    /* Changelog Box */
+    .changelog-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 26px;
+    }
+
+    .changelog-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .changelog-head h3 {
+      margin: 0;
+      font-size: 1.15rem;
+    }
+
+    .changelog-notes {
+      margin: 0;
+      padding-left: 18px;
+      color: var(--ink-muted);
+      font-size: 0.95rem;
+    }
+
+    .changelog-notes li + li {
+      margin-top: 8px;
+    }
+
+    /* CTA Footer Banner */
+    .cta-box {
+      text-align: center;
+      padding: 46px 24px;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(135deg, #0F172A 0%, #312E81 100%);
+      color: #FFFFFF;
+    }
+
+    .cta-box h2 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.7rem, 3vw, 2.3rem);
+      margin: 0 0 12px;
+    }
+
+    .cta-box p {
+      color: #CBD5E1;
+      max-width: 560px;
+      margin: 0 auto 24px;
+    }
+
+    .cta-box .hero-actions {
+      justify-content: center;
+      margin-bottom: 0;
+    }
+
+    footer {
+      padding: 36px 0 48px;
+      color: var(--ink-soft);
+      font-size: 0.88rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 16px;
+      align-items: center;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    .footer-links a {
+      text-decoration: none;
+      color: var(--ink-muted);
+    }
+
+    .footer-links a:hover {
+      color: var(--ink);
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%) translateY(16px);
+      background: #0F172A;
+      color: #FFFFFF;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 500;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 999;
+      box-shadow: var(--shadow-md);
+    }
+
+    .toast.visible {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    @media (max-width: 960px) {
+      .hero-grid,
+      .showcase-layout,
+      .a11y-banner {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-stage {
+        min-height: auto;
+        padding-top: 12px;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      .grid-3 {
+        grid-template-columns: 1fr;
+      }
+
+      .compare-card {
+        grid-template-columns: 1fr;
+      }
+
+      .compare-col + .compare-col {
+        border-left: none;
+        border-top: 1px solid var(--border);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .screen-tabs,
+      .grid-2 {
+        grid-template-columns: 1fr;
+      }
+
+      .phone-primary {
+        width: 214px;
+        transform: translateX(-14px);
+      }
+
+      .phone-secondary {
+        width: 184px;
+        margin-left: -48px;
+      }
+
+      .floating-badge {
+        position: static;
+        margin-top: 18px;
+        max-width: 100%;
+      }
+
+      .hero-stage {
+        flex-wrap: wrap;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      * {
+        transition: none !important;
+      }
+    }
+  </style>
 </head>
 <body>
-<a class="skip" href="#main">Skip to main content</a>
-<svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
-  <symbol id="i-dl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 20h16"/></symbol>
-  <symbol id="i-gh" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></symbol>
-</svg>
+  <a href="#main" class="skip-link">Skip to main content</a>
 
-<header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="#top">
-      <svg viewBox="0 0 108 108" aria-hidden="true" focusable="false"><rect width="108" height="108" rx="26" fill="#0B1220"/><circle cx="54" cy="54" r="33.75" fill="none" stroke="#F1F5F9" stroke-width="14"/><rect x="42" y="42" width="24" height="24" rx="5.25" fill="#9AC2FF"/></svg>
-      <span>ARSD Campus<small>Android app for ARSD College</small></span>
-    </a>
-    <nav class="nav" aria-label="Page sections">
-      <a class="opt" href="#why">Why</a>
-      <a class="opt" href="#screens">Screens</a>
-      <a class="opt" href="#telegram">Channel</a>
-      <a class="opt" href="#install">Install</a>
-      <a class="btn btn-primary btn-sm" href="https://github.com/shubham-sharma-06543/ARSD-Campus/releases/latest/download/ARSD-Campus-latest.apk" data-download>
-        <svg aria-hidden="true"><use href="#i-dl"/></svg> Download
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand">
+        <img src="./assets/app-icon-512.png" alt="ARSD Campus logo" width="38" height="38">
+        <span>ARSD Campus</span>
+        <span class="brand-tag" id="nav-version">v4.0.0</span>
       </a>
-    </nav>
-  </div>
-</header>
 
-<main id="main">
-<div id="top"></div>
-
-<section class="hero" aria-labelledby="hero-h">
-  <div class="wrap">
-    <div>
-      <h1 id="hero-h">Find your next exam. See your papers in one place.</h1>
-      <p class="lead">ARSD Campus brings your personal DU date sheet, attendance, internal marks, timetable and college notices into one Android app. Sign in with your ARSD account and tap Refresh whenever you need an update.</p>
-      <div class="cta">
-        <a class="btn btn-primary" href="https://github.com/shubham-sharma-06543/ARSD-Campus/releases/latest/download/ARSD-Campus-latest.apk" data-download>
-          <svg aria-hidden="true"><use href="#i-dl"/></svg> Download for Android
-        </a>
-        <a class="btn btn-ghost" href="#screens">See the app in action</a>
-      </div>
-      <p class="flags">Free &middot; Ad-free &middot; Android 6.0+</p>
-      <p class="meta" id="release-meta" aria-live="polite">Version <strong data-version>2.5.11</strong> &middot; <span data-size>9 MB</span> &middot; <span data-date>15 December 2026</span></p>
-    </div>
-    <div class="hero-shot">
-      <div class="phone"><img src="https://cdn.jsdelivr.net/gh/shubham-sharma-06543/ARSD-Campus@main/docs/screens/exams.png" width="560" height="1243" alt="ARSD Campus Exams screen: a list of upcoming papers with dates, times and a countdown, and an Add all to calendar button." fetchpriority="high"></div>
-      <p class="shot-cap">Academics &rsaquo; Exams. Your papers with the date, the published session and the countdown. Rendered from the app's own Compose tree with sample data.</p>
-    </div>
-  </div>
-</section>
-
-<section class="alt" aria-labelledby="code-h">
-  <div class="wrap split">
-    <div class="txt">
-      <h2 id="code-h">Same paper code. Different semester. Different exam.</h2>
-      <p>DU schedules can list the same paper code for multiple semesters. ARSD Campus uses your registered papers and semester to find the sitting that belongs to you.</p>
-      <p style="margin-top:12px">It also keeps a paper whose title DU prints in Hindi or another script, because it matches on the code and the semester, not on the English spelling.</p>
-    </div>
-    <div class="shot"><img src="https://cdn.jsdelivr.net/gh/shubham-sharma-06543/ARSD-Campus@main/docs/screens/exams-closeup.png" width="560" height="622" alt="Close-up of the Exams screen: four papers with their dates, times and days remaining." loading="lazy"></div>
-  </div>
-</section>
-
-<section id="why" aria-labelledby="why-h">
-  <div class="wrap">
-    <div class="head">
-      <span class="kicker">Why I built this</span>
-      <h2 id="why-h">A student, a portal, and one too many logins</h2>
-    </div>
-    <div style="max-width:44em">
-      <p>I am Shubham Sharma, a BA (Hons) Political Science student at ARSD. I build websites and apps, and I made this one for our college.</p>
-      <p>Every week was the same routine. The portal for attendance and internal marks. The college website for notices. DU's exam site for a PDF that lists every course's date sheet. Telegram for whatever the college posted that day. Then I would scroll that PDF looking for my own paper code, in whatever script the row happened to be printed in. Nothing was saved, and every visit started with a login.</p>
-      <p>ArsdSaathi, the app many of us used, had its own problems: to sync, you had to sign out and sign in again every time.</p>
-      <p>So I wrote one app that keeps you signed in, pulls everything with one Refresh, and matches the date sheet to the papers your own portal page already knows. It started as a fix for my own week. It is for every ARSD student now, any batch and any course.</p>
-    </div>
-  </div>
-</section>
-
-<section class="alt" id="screens" aria-labelledby="screens-h">
-  <div class="wrap">
-    <div class="head">
-      <span class="kicker">In the app</span>
-      <h2 id="screens-h">Three screens you will use every week</h2>
-    </div>
-    <div class="split">
-      <div class="txt">
-        <h3>Your papers, in exam order</h3>
-        <p>See the dates and published exam sessions matched to the papers on your portal. Each row carries its day, its time and how many days are left.</p>
-      </div>
-      <div class="shot"><img src="https://cdn.jsdelivr.net/gh/shubham-sharma-06543/ARSD-Campus@main/docs/screens/exams.png" width="560" height="1243" alt="Exams screen listing Political Theory, Indian Government and Politics, Comparative Government and Politics and Introduction to Political Economy with dates and times." loading="lazy"></div>
-    </div>
-    <div class="split rev">
-      <div class="txt">
-        <h3>Can I miss Friday's class?</h3>
-        <p>Try adding an absence and see what it would do to your attendance before you decide. The calculator works against your target, and the overall ring shows the internal marks your percentage earns.</p>
-      </div>
-      <div class="shot"><img src="https://cdn.jsdelivr.net/gh/shubham-sharma-06543/ARSD-Campus@main/docs/screens/attendance.png" width="560" height="1243" alt="Attendance screen with an overall percentage ring, a subject list and the what-if stepper for adding or skipping classes." loading="lazy"></div>
-    </div>
-    <div class="split">
-      <div class="txt">
-        <h3>Still signed in. Ready to refresh.</h3>
-        <p>Open the app, tap Refresh, and see when your portal records were last synced. Today's class, your attendance and the newest college posts sit on the same screen. Since 2.5.13 it also brings your record up to date when you open the app, and says so once, in one line, when something actually changed.</p>
-      </div>
-      <div class="shot"><img src="https://cdn.jsdelivr.net/gh/shubham-sharma-06543/ARSD-Campus@main/docs/screens/home.png" width="560" height="1243" alt="Home screen with a greeting, the class happening now, overall attendance, and the newest posts from the college channel." loading="lazy"></div>
-    </div>
-  </div>
-</section>
-
-<section id="telegram" aria-labelledby="tg-h" data-requires="2.5.11">
-  <div class="wrap">
-    <div class="head">
-      <span class="kicker">Notices</span>
-      <h2 id="tg-h">The college's Telegram channel, without opening Telegram</h2>
-      <p>The channel for the first-year 2026&ndash;2030 batch is run by me. Exam notices, seating plans and last-minute changes go out there first, so the app reads it for you and gives it its own tab in the app, beside the notices from the college website. You do not need Telegram or an account to see any of it.</p>
-    </div>
-    <div class="gal">
-      <figure><img src="https://cdn.jsdelivr.net/gh/shubham-sharma-06543/ARSD-Campus@main/docs/screens/channel.png" width="560" height="1243" alt="The channel tab showing the college channel's posts, newest first, each with its date and time." loading="lazy"><figcaption>The channel tab: posts newest first, each with its exact date and time.</figcaption></figure>
-      <figure><img src="https://cdn.jsdelivr.net/gh/shubham-sharma-06543/ARSD-Campus@main/docs/screens/channel-post.png" width="560" height="1243" alt="A single channel post opened inside the app, with its caption, its time and tappable links." loading="lazy"><figcaption>A post opened inside the app, links tappable.</figcaption></figure>
-      <figure><img src="https://cdn.jsdelivr.net/gh/shubham-sharma-06543/ARSD-Campus@main/docs/screens/channel-large-file.png" width="560" height="1243" alt="A channel post with a file larger than 30 MB, showing the file name, its size and a line saying it is too large to open here." loading="lazy"><figcaption>A file over 30 MB says its name and size instead of failing silently.</figcaption></figure>
-    </div>
-    <p style="color:var(--muted);margin-top:16px">Photos, PDFs and documents open inside the app, a copy stays on the phone so a second visit is instant, and the whole history is there to scroll back through. It is part of the current release, 2.5.11. Every ARSD student can use the app, any batch and any course; if your batch has its own channel and you want it added, <a href="mailto:shubham.ss06543@gmail.com">write to me</a>.</p>
-  </div>
-</section>
-
-<section id="next" class="plan" aria-labelledby="next-h">
-  <div class="wrap">
-    <div class="plan-box">
-      <div class="head">
-        <span class="kicker">Planned, not shipped</span>
-        <h2 id="next-h">Coming next</h2>
-        <p><span class="plan-chip">Planned</span> All of these are planned. None of them is in the app yet.</p>
-      </div>
-      <ul class="plan-grid">
-        <li><h3>New post notifications</h3><p>A new post reaches you straight away, with the photo and two buttons.</p></li>
-        <li><h3>Announcements get their own place</h3><p>The college's channel gets its own tab inside the new Updates screen, with the website's notices and events beside it.</p></li>
-        <li><h3>A rebuilt Home</h3><p>Next exam first, then updates, attendance, notices and today's timetable.</p></li>
-        <li><h3>A next exam widget</h3><p>The next exam on your home screen, not just attendance.</p></li>
-        <li><h3>A marks planner</h3><p>What you need in the next test to reach a target.</p></li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section class="alt" id="answers" aria-labelledby="ans-h">
-  <div class="wrap">
-    <div class="head"><span class="kicker">Straight answers</span><h2 id="ans-h">Four questions students actually ask</h2></div>
-    <div class="qa">
-      <div class="row"><p class="q">Mera next paper kab hai?</p><p class="a">The app matches your registered paper codes to the DU date sheets and shows the exam date, the session and a countdown.</p></div>
-      <div class="row"><p class="q">Attendance dekhne ke liye phir login karna padega?</p><p class="a">Sign in once and your login stays saved on the phone. Press Refresh whenever you want the latest records.</p></div>
-      <div class="row"><p class="q">Ek class miss karun toh kya hoga?</p><p class="a">Add or skip a class in the attendance calculator and see the effect on your percentage before you decide.</p></div>
-      <div class="row"><p class="q">College ne kya update dala?</p><p class="a">ARSD and DU notices arrive in one feed, and the channel's posts sit in their own tab beside them.</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="compare" aria-labelledby="cmp-h">
-  <div class="wrap">
-    <div class="head"><span class="kicker">Why another app</span><h2 id="cmp-h">Three ways to see the same portal</h2><p>I used both of these before writing a line of code.</p></div>
-    <div class="compare">
-      <div class="col">
-        <h3>The ARSD portal website</h3>
-        <ul>
-          <li>Attendance, marks and papers, each on its own page.</li>
-          <li>Nothing saved: a slow connection means nothing to look at.</li>
-          <li>The date sheet is a PDF of every course, so you find your paper yourself.</li>
-        </ul>
-      </div>
-      <div class="col">
-        <h3>ArsdSaathi</h3>
-        <ul>
-          <li>The earlier app by another ARSD student, for attendance and faculty details.</li>
-          <li>To sync, you had to sign out and sign in again every time.</li>
-        </ul>
-      </div>
-      <div class="col mine">
-        <h3>ARSD Campus <span class="tagline">This one</span></h3>
-        <ul>
-          <li>Sign in once. It stays signed in.</li>
-          <li>One Refresh syncs attendance, marks, timetable, date sheet and notices.</li>
-          <li>The date sheet shows only your papers.</li>
-          <li>Everything stays readable offline, with the time it was fetched.</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="alt" id="install" aria-labelledby="install-h">
-  <div class="wrap">
-    <div class="head"><span class="kicker">Install</span><h2 id="install-h">Three taps and a sign-in</h2></div>
-    <ol class="steps">
-      <li><strong>Download the APK</strong><p>About <span data-size>9 MB</span>, straight from GitHub.</p></li>
-      <li><strong>Open it and allow the install</strong><p>Android asks once: tap Settings, then allow installs from this source.</p></li>
-      <li><strong>Sign in with your college login</strong><p>Then press Refresh and everything arrives.</p></li>
-    </ol>
-    <details class="block" style="margin-top:16px">
-      <summary>If the install is blocked, or Play Protect warns<span class="q">The rest of the install help</span></summary>
-      <div class="body">
-        <p>Play Protect warns about any app that does not come from the Play Store: tap <strong>More details</strong>, then <strong>Install anyway</strong>.</p>
-        <p>If a file manager refuses, download again in Chrome and open it from Chrome's own Downloads screen, or allow Chrome in Settings &rsaquo; Apps &rsaquo; Special access &rsaquo; Install unknown apps.</p>
-        <p>Updates install over the old version with the same signing key, so your data stays. You need Android 6.0 or newer and about 10 MB of space.</p>
-      </div>
-    </details>
-  </div>
-</section>
-
-<section id="more" aria-labelledby="more-h">
-  <div class="wrap">
-    <div class="head"><span class="kicker">More, if you want it</span><h2 id="more-h">The details</h2><p>Open what you need. Everything here is optional reading.</p></div>
-
-    <details class="block">
-      <summary>Where your data goes<span class="q">Your login, your marks, and what leaves the phone</span></summary>
-      <div class="body">
-        <p>The app has no server of its own. It signs in to the college portal the way a browser does and keeps the result on your phone, encrypted with Android's keystore. There is no analytics, no ads and no third-party crash reporting.</p>
-        <p>HTTPS only for anything that carries your login. Signing out wipes the session and the saved data. The code is public, so you can check all of this yourself.</p>
-      </div>
-    </details>
-
-    <details class="block">
-      <summary>Questions students ask<span class="q">Is it official, my course, free, Play Store, updates</span></summary>
-      <div class="body">
-        <p><strong>Is it official?</strong> No. It is made by a student, not by the college or the university. It reads the same pages you can open yourself.</p>
-        <p><strong>Will it work for my course?</strong> Yes, for any ARSD student: BA Programme, BSc Honours, Masters. The date sheet is matched against the paper codes your own portal page gives the app.</p>
-        <p><strong>Does it cost anything?</strong> No. No ads, nothing locked behind a payment.</p>
-        <p><strong>Is my password safe?</strong> It goes only to the college portal over HTTPS and is stored encrypted on your phone. Sign out to clear it.</p>
-        <p><strong>Why is it not on the Play Store?</strong> It is a student project, published as a signed APK on GitHub. That is also why Android asks you to allow the install once.</p>
-        <p><strong>Will an update lose my timetable?</strong> No. Every update is signed with the same key and installs over the old version.</p>
-      </div>
-    </details>
-
-    <details class="block">
-      <summary>How it is built<span class="q">Kotlin, Jetpack Compose, and no server of mine</span></summary>
-      <div class="body">
-        <p>Native Android in Kotlin with Jetpack Compose (Material 3). The portal and the university pages are read on the phone, the Excel timetables are parsed on the phone, and nothing goes through a server I run. Releases are built and signed by GitHub Actions, with the SHA-256 published beside each APK.</p>
-        <p><a href="https://github.com/shubham-sharma-06543/ARSD-Campus" rel="noopener">The source is on GitHub</a>, under the MIT licence.</p>
-      </div>
-    </details>
-
-    <details class="block">
-      <summary>Release notes<span class="q">What changed in the newest version</span></summary>
-      <div class="body">
-        <p><span class="wn-ver" data-version style="font-family:var(--mono);font-size:.92rem;background:var(--surface-2);border:1px solid var(--line);padding:2px 8px;border-radius:6px">v2.5.11</span> <span data-date style="color:var(--dim)"></span></p>
-        <div id="wn-body" aria-live="polite"><p>Loading the newest release notes…</p></div>
-        <p><a href="https://github.com/shubham-sharma-06543/ARSD-Campus/releases" rel="noopener">All releases and their notes</a></p>
-      </div>
-    </details>
-  </div>
-</section>
-
-<section class="alt" id="contact" aria-labelledby="contact-h">
-  <div class="wrap">
-    <div class="head">
-      <span class="kicker">Contact</span>
-      <h2 id="contact-h">Tell me what is broken</h2>
-      <p>Say which paper or which screen went wrong and it gets fixed. The app is a beta and it improves with every report.</p>
-    </div>
-    <p style="margin:0 0 8px"><a href="mailto:shubham.ss06543@gmail.com">shubham.ss06543@gmail.com</a></p>
-    <p class="meta" style="margin:0">
-      <a href="https://github.com/shubham-sharma-06543/ARSD-Campus/issues" rel="noopener">GitHub issues</a> &middot;
-      <a href="https://shubham-sharma-06543.github.io/" rel="noopener">Portfolio</a> &middot;
-      <a href="https://github.com/shubham-sharma-06543" rel="noopener">GitHub</a> &middot;
-      <a href="https://www.linkedin.com/in/shubham-sharma-fullstack/" rel="noopener">LinkedIn</a> &middot;
-      <a href="https://www.instagram.com/btw.shubh.544/" rel="noopener">Instagram</a>
-    </p>
-  </div>
-</section>
-<section class="closing" aria-labelledby="close-h">
-  <div class="wrap">
-    <h2 id="close-h">One app instead of four websites.</h2>
-    <p>Attendance and marks from the portal. Notices from the college site. Your papers from DU's date sheet. Posts from the channel. They all sit in one place now. The college and the university still run all of it, and their own pages are still the ones that count.</p>
-  </div>
-</section>
-
-</main>
-
-<footer class="site-footer">
-  <div class="wrap">
-    <div class="foot">
-      <div class="foot-brand">
-        <svg viewBox="0 0 108 108" aria-hidden="true" focusable="false"><rect width="108" height="108" rx="26" fill="#0B1220"/><circle cx="54" cy="54" r="33.75" fill="none" stroke="#F1F5F9" stroke-width="14"/><rect x="42" y="42" width="24" height="24" rx="5.25" fill="#9AC2FF"/></svg>
-        <div>
-          <strong>ARSD Campus</strong>
-          <p>A free Android app for students of Atma Ram Sanatan Dharma College, University of Delhi. Made by Shubham Sharma, a student of the college.</p>
-        </div>
-      </div>
-      <nav aria-label="App links">
-        <ul>
-          <li><a href="https://github.com/shubham-sharma-06543/ARSD-Campus/releases/latest/download/ARSD-Campus-latest.apk" data-download>Download the latest APK</a></li>
-          <li><a href="https://github.com/shubham-sharma-06543/ARSD-Campus/releases" rel="noopener">All versions</a></li>
-          <li><a href="https://github.com/shubham-sharma-06543/ARSD-Campus" rel="noopener">Source code</a></li>
-          <li><a href="mailto:shubham.ss06543@gmail.com">Email me</a></li>
+      <nav aria-label="Page sections">
+        <ul class="nav-links">
+          <li><a href="#screens">Screens</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#accessibility">Accessibility</a></li>
+          <li><a href="#install">How to Install</a></li>
+          <li><a href="#changelog">What’s New</a></li>
         </ul>
       </nav>
-    </div>
-    <div class="legal">
-      <p>Independent student project. Not affiliated with, endorsed by or maintained by ARSD College or the University of Delhi. Always check official college and university pages for anything that matters.</p>
-      <p>MIT licence. &copy; <span id="year">2026</span> Shubham Sharma.</p>
-    </div>
-  </div>
-</footer>
 
-<script>
-(function () {
-  "use strict";
-  var REPO = "shubham-sharma-06543/ARSD-Campus";
-  var API = "https://api.github.com/repos/" + REPO + "/releases/latest";
-  var RAW = "https://raw.githubusercontent.com/" + REPO + "/main/docs/CHANGELOG.md";
-  function $(s, r) { return (r || document).querySelector(s); }
-  function $all(s) { return Array.prototype.slice.call(document.querySelectorAll(s)); }
-  function el(t, c, x) { var n = document.createElement(t); if (c) n.className = c; if (x != null) n.textContent = x; return n; }
-  function fmtSize(b) { if (!b) return ""; var mb = b / 1048576; return (mb >= 10 ? Math.round(mb) : Math.round(mb * 10) / 10) + " MB"; }
-  function fmtDate(iso) { if (!iso) return ""; var d = new Date(iso); if (isNaN(d)) return ""; try { return d.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" }); } catch (e) { return d.toDateString(); } }
-  function inline(t, text) {
-    var re = /(\*\*[^*]+\*\*|`[^`]+`|\[[^\]]+\]\([^)\s]+\))/g, last = 0, m;
-    while ((m = re.exec(text)) !== null) {
-      if (m.index > last) t.appendChild(document.createTextNode(text.slice(last, m.index)));
-      var tok = m[0];
-      if (tok.indexOf("**") === 0) t.appendChild(el("strong", null, tok.slice(2, -2)));
-      else if (tok.charAt(0) === "`") t.appendChild(el("code", null, tok.slice(1, -1)));
-      else {
-        var label = tok.slice(1, tok.indexOf("]")), href = tok.slice(tok.indexOf("](") + 2, -1);
-        if (/^https?:\/\//i.test(href)) { var a = el("a", null, label); a.href = href; a.rel = "noopener"; t.appendChild(a); }
-        else t.appendChild(document.createTextNode(label));
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch color theme" title="Switch light or dark theme">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+        </button>
+        <button type="button" class="icon-btn" id="share-top" aria-label="Share this app page" title="Share link with classmates">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="18" cy="5" r="3"></circle>
+            <circle cx="6" cy="12" r="3"></circle>
+            <circle cx="18" cy="19" r="3"></circle>
+            <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+            <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+          </svg>
+        </button>
+        <a class="btn btn-primary btn-sm" id="nav-download" href="https://github.com/shubham-sharma-06543/ARSD-Campus/releases/download/v4.0.0/ARSD-Campus-v4.0.0-release.apk">Get APK</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>Version <strong id="hero-version">4.0.0</strong> Major Release · For ARSD Students</span>
+          </div>
+
+          <h1>Your entire ARSD College day in one fast app.</h1>
+
+          <p class="hero-lead">
+            Stop fighting slow mobile browsers and zoomed-out tables. Check your live attendance, safe-miss buffer, daily timetable, IA marks, PYQs, and official college notices in seconds — even offline.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" id="hero-download" href="https://github.com/shubham-sharma-06543/ARSD-Campus/releases/download/v4.0.0/ARSD-Campus-v4.0.0-release.apk">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download Android APK</span>
+            </a>
+            <a class="btn btn-secondary" href="#screens">Explore 4.0 Screens</a>
+            <button type="button" class="btn btn-secondary" id="share-hero">Share with Friends</button>
+          </div>
+
+          <div class="release-meta">
+            <span id="release-size">APK Size: ~12 MB</span>
+            <span>·</span>
+            <span>Android 7.0+ (SDK 24+)</span>
+            <span>·</span>
+            <span id="release-date">Direct GitHub Release</span>
+            <span>·</span>
+            <a href="https://github.com/shubham-sharma-06543/ARSD-Campus" target="_blank" rel="noopener">Open Source on GitHub ↗</a>
+          </div>
+
+          <div class="proof-pills">
+            <span class="pill">75% Safe-Miss Calculator</span>
+            <span class="pill">Works Offline</span>
+            <span class="pill">TalkBack &amp; Screen-Reader Ready</span>
+            <span class="pill">Zero Ads · Zero Tracking</span>
+          </div>
+        </div>
+
+        <div class="hero-stage" aria-label="ARSD Campus 4.0 live screenshots">
+          <div class="phone-frame phone-primary">
+            <img src="./assets/screens/home.png" alt="ARSD Campus 4.0 Home dashboard showing overall attendance, today's classes, and quick academic cards" width="264" height="572">
+          </div>
+          <div class="phone-frame phone-secondary">
+            <img src="./assets/screens/attendance.png" alt="ARSD Campus 4.0 Attendance tracker showing subject-by-subject percentage and safe leave count" width="232" height="502">
+          </div>
+          <div class="floating-badge">
+            <img src="./assets/splash-logo-512.png" alt="Crisp vector ARSD Campus emblem" width="34" height="34">
+            <div>
+              <strong>Redesigned 4.0 UI</strong>
+              <small>Jetpack Compose + Offline Cache</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Screen Showcase -->
+    <section class="section section-alt" id="screens">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Inside Version 4.0</span>
+          <h2>See every rebuilt screen before you install</h2>
+          <p>Every tab was redesigned from the ground up — clean visual hierarchy for sighted students and full semantic labels + custom actions for TalkBack users.</p>
+        </div>
+
+        <div class="showcase-layout">
+          <div>
+            <div class="screen-tabs" role="tablist" aria-label="App screen previews">
+              <button type="button" class="screen-tab" role="tab" aria-selected="true" data-screen="home">
+                <span class="screen-tab-title">Home Dashboard</span>
+                <span class="screen-tab-sub">Summary, today’s schedule &amp; shortcuts</span>
+              </button>
+              <button type="button" class="screen-tab" role="tab" aria-selected="false" data-screen="attendance">
+                <span class="screen-tab-title">Attendance &amp; 75% Planner</span>
+                <span class="screen-tab-sub">Safe leaves &amp; classes needed per subject</span>
+              </button>
+              <button type="button" class="screen-tab" role="tab" aria-selected="false" data-screen="subject">
+                <span class="screen-tab-title">Subject Detail &amp; Marks</span>
+                <span class="screen-tab-sub">Monthly trend, logs &amp; faculty details</span>
+              </button>
+              <button type="button" class="screen-tab" role="tab" aria-selected="false" data-screen="academics">
+                <span class="screen-tab-title">Exams &amp; Timetable</span>
+                <span class="screen-tab-sub">Room numbers, timings &amp; exam dates</span>
+              </button>
+              <button type="button" class="screen-tab" role="tab" aria-selected="false" data-screen="papers">
+                <span class="screen-tab-title">IA Marks &amp; Question Papers</span>
+                <span class="screen-tab-sub">Previous papers &amp; internal scores</span>
+              </button>
+              <button type="button" class="screen-tab" role="tab" aria-selected="false" data-screen="notices">
+                <span class="screen-tab-title">Official Notices</span>
+                <span class="screen-tab-sub">Category filters, search &amp; PDFs</span>
+              </button>
+              <button type="button" class="screen-tab" role="tab" aria-selected="false" data-screen="login">
+                <span class="screen-tab-title">Fast Sign In &amp; Welcome</span>
+                <span class="screen-tab-sub">Plain-English login &amp; Demo Preview</span>
+              </button>
+              <button type="button" class="screen-tab" role="tab" aria-selected="false" data-screen="you">
+                <span class="screen-tab-title">You &amp; App Updater</span>
+                <span class="screen-tab-sub">Offline control, profile &amp; updates</span>
+              </button>
+            </div>
+
+            <div class="screen-detail-card" id="screen-detail" aria-live="polite">
+              <h3 id="detail-title">Home Dashboard</h3>
+              <p id="detail-desc">Your entire college day at a glance — overall attendance health, next lecture room and timing, recent IA marks, and latest notices without hunting through menus.</p>
+              <ul class="screen-bullets" id="detail-bullets">
+                <li>Shows real freshness time and cached data instantaneously on startup.</li>
+                <li>Plain-English status cards replace cryptic portal codes.</li>
+                <li>Works smoothly even with weak or zero campus Wi-Fi.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="showcase-device">
+            <div class="phone-frame">
+              <img id="showcase-img" src="./assets/screens/home.png" alt="ARSD Campus Home Dashboard screenshot" width="288" height="624">
+            </div>
+            <div class="device-caption" id="showcase-caption">ARSD Campus v4.0.0 · Home Tab</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why ARSD Campus vs Browser -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Built for Daily College Use</span>
+          <h2>Why students switch from the web portal</h2>
+          <p>The app connects directly to the official ARSD student portal and website using your own credentials — your password never touches any third-party server.</p>
+        </div>
+
+        <div class="compare-card" style="margin-bottom: 32px;">
+          <div class="compare-col">
+            <h3>ARSD Portal in Mobile Browser</h3>
+            <ul class="compare-list">
+              <li><span>×</span><span>Pinch-zooming wide desktop tables on a small phone screen.</span></li>
+              <li><span>×</span><span>Logs you out frequently and forgets everything when offline.</span></li>
+              <li><span>×</span><span>Gives raw attended/total numbers — no 75% safe-miss guidance.</span></li>
+              <li><span>×</span><span>Unlabeled icon buttons and cramped table links in TalkBack.</span></li>
+            </ul>
+          </div>
+          <div class="compare-col">
+            <h3>ARSD Campus 4.0 Android App</h3>
+            <ul class="compare-list">
+              <li><span>✓</span><span>Native phone cards, clear typography, and high-contrast Light/Dark themes.</span></li>
+              <li><span>✓</span><span>Stays signed in securely via EncryptedSharedPreferences + works offline.</span></li>
+              <li><span>✓</span><span>Calculates exact safe misses or classes needed to hit 75% in every paper.</span></li>
+              <li><span>✓</span><span>Purpose-built TalkBack order, custom swipe actions, and 48dp+ touch targets.</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-badge">01</div>
+            <h3>Attendance Safe-Miss Planner</h3>
+            <p>See exact safe bunks or recovery classes needed per subject, inspect monthly charts, and tap any subject for full lecture-by-lecture logs.</p>
+          </article>
+          <article class="card">
+            <div class="card-badge">02</div>
+            <h3>Academics, IA Marks &amp; PYQs</h3>
+            <p>Check your daily timetable, exam datesheet, Internal Assessment &amp; University marks, and search college Question Papers &amp; Syllabus PDFs.</p>
+          </article>
+          <article class="card">
+            <div class="card-badge">03</div>
+            <h3>Official College Notices</h3>
+            <p>Browse live ARSD website notices with instant category filters (Exams, Scholarships, Timetable, Admissions) and one-tap PDF sharing.</p>
+          </article>
+          <article class="card">
+            <div class="card-badge">04</div>
+            <h3>Offline Cache &amp; Fast Sync</h3>
+            <p>Room local caching loads your schedule, marks, and attendance in milliseconds when standing in a dead-signal basement classroom.</p>
+          </article>
+          <article class="card">
+            <div class="card-badge">05</div>
+            <h3>Smart Built-In Updater</h3>
+            <p>Checks for new releases cleanly, downloads verified APKs in the background with live progress, and recovers gracefully from network drops.</p>
+          </article>
+          <article class="card">
+            <div class="card-badge">06</div>
+            <h3>Try Before You Log In</h3>
+            <p>First-time visitor or prospective student? Open Demo Preview right from the login screen to explore sample timetables and screens safely.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Accessibility & Design Craft -->
+    <section class="section section-alt" id="accessibility">
+      <div class="container">
+        <div class="a11y-banner">
+          <div>
+            <span class="section-kicker">Accessibility &amp; Engineering Craft</span>
+            <h2 style="font-family: var(--font-serif); font-size: clamp(1.6rem, 2.8vw, 2.15rem); margin: 0 0 12px; line-height: 1.18;">
+              Beautiful for sighted users. First-class for TalkBack.
+            </h2>
+            <p style="margin: 0; color: var(--ink-muted);">
+              Accessibility wasn’t bolted on as an afterthought. Every screen groups dense data into concise announcements, exposes TalkBack Custom Actions (so blind students can open PDFs, jump to marks, or bookmark notices without extra swipes), and enforces comfortable 48dp+ touch targets across the entire app.
+            </p>
+            <div class="a11y-tags">
+              <span class="a11y-tag">TalkBack Custom Actions</span>
+              <span class="a11y-tag">48dp+ Minimum Touch Targets</span>
+              <span class="a11y-tag">Semantic Headings &amp; Roles</span>
+              <span class="a11y-tag">AES-256 Encrypted Storage</span>
+            </div>
+          </div>
+
+          <div class="splash-showcase">
+            <img src="./assets/splash-logo-512.png" alt="New vector splash logo in ARSD Campus 4.0" width="74" height="74">
+            <div>
+              <h4>Crisp Vector Splash Logo in 4.0</h4>
+              <p>Fixed the blurry launch graphic reported by classmate <strong>Ankit Pal</strong> with an exact vector emblem on Android 12+ and earlier devices.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How to Install & FAQ -->
+    <section class="section" id="install">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Simple Setup</span>
+          <h2>Install ARSD Campus in under a minute</h2>
+          <p>Already have an older version (like v2.x or v3.x) installed? Just open the <strong>You</strong> tab inside the app and tap <strong>Check for Updates</strong> — or install v4.0.0 directly below.</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="card">
+            <span class="step-num">STEP 01</span>
+            <h3>Download the APK</h3>
+            <p>Tap <strong>Download Android APK</strong> above to save <code style="font-family: var(--font-mono); font-size: 0.85em;">ARSD-Campus-v4.0.0-release.apk</code> straight from official GitHub Releases.</p>
+          </div>
+          <div class="card">
+            <span class="step-num">STEP 02</span>
+            <h3>Allow This Source</h3>
+            <p>When Android asks about installing apps from Chrome or your Files app, tap <strong>Settings</strong> and toggle <strong>Allow from this source</strong> on.</p>
+          </div>
+          <div class="card">
+            <span class="step-num">STEP 03</span>
+            <h3>Install &amp; Sign In</h3>
+            <p>Tap <strong>Install</strong>, open ARSD Campus, and log in with your ARSD Student Portal Roll Number &amp; Password (or try Demo Mode first).</p>
+          </div>
+        </div>
+
+        <div class="faq-list">
+          <details>
+            <summary>Why does Google Play Protect say “Unknown app” or ask for permission?</summary>
+            <p>Play Protect shows a standard notice for any app downloaded outside the Google Play Store. Tap <strong>More details → Install anyway</strong>. The entire Android project source code and GitHub Actions release build logs are 100% public so anyone can verify what is inside the APK.</p>
+          </details>
+          <details>
+            <summary>Does anyone else see my ARSD portal password or marks?</summary>
+            <p>No. Your roll number and password are stored locally on your own phone using Android Jetpack Security (AES-256 encrypted) and sent only to the official ARSD College Student Portal over HTTPS when syncing your profile.</p>
+          </details>
+          <details>
+            <summary>Will installing v4.0.0 overwrite my existing ARSD Campus app cleanly?</summary>
+            <p>Yes — if you installed a previous official release signed by the same key, Android updates it smoothly in place without wiping your saved settings or cached data.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live Changelog -->
+    <section class="section section-alt" id="changelog">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Release Notes</span>
+          <h2>What’s new in ARSD Campus <span id="changelog-ver">v4.0.0</span></h2>
+          <p>Live release notes fetched directly from GitHub Releases so this page stays synced with the latest app build.</p>
+        </div>
+
+        <div class="changelog-box">
+          <div class="changelog-head">
+            <h3 id="changelog-title">ARSD Campus 4.0.0 — Complete Redesign, Accessibility &amp; Reliability Update</h3>
+            <a class="btn btn-secondary btn-sm" id="changelog-link" href="https://github.com/shubham-sharma-06543/ARSD-Campus/releases" target="_blank" rel="noopener">View on GitHub Releases ↗</a>
+          </div>
+          <ul class="changelog-notes" id="changelog-list">
+            <li><strong>Complete UI Redesign:</strong> Refreshed Home dashboard, Attendance subject breakdowns, Academics hub, Notices viewer, You profile, and fast plain-English Login + Onboarding.</li>
+            <li><strong>Sharp Vector Splash Logo:</strong> Replaced the blurry opening splash icon with a crisp vector emblem (credit: <strong>Ankit Pal</strong>).</li>
+            <li><strong>First-Class TalkBack Support:</strong> Improved heading order, rich announcements, custom accessibility actions, and 48dp+ minimum touch targets throughout.</li>
+            <li><strong>Resilient In-App Updater &amp; Sync:</strong> Smarter GitHub API rate-limit handling, reliable background APK downloads, and stronger offline Room caching.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final Share & Download CTA -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-box">
+          <h2>Ready for faster mornings at ARSD?</h2>
+          <p>Download ARSD Campus 4.0.0 for Android or share this page in your class WhatsApp group so everyone stays updated on attendance and notices.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" id="footer-download" href="https://github.com/shubham-sharma-06543/ARSD-Campus/releases/download/v4.0.0/ARSD-Campus-v4.0.0-release.apk">Download v4.0.0 APK</a>
+            <button type="button" class="btn btn-secondary" id="share-footer">Copy / Share App Link</button>
+            <a class="btn btn-secondary" href="https://shubham-sharma-06543.github.io/" target="_blank" rel="noopener">Developer Portfolio</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong>ARSD Campus</strong> · Unofficial student-built app for Atma Ram Sanatan Dharma College (University of Delhi). Built by <a href="https://shubham-sharma-06543.github.io/">Shubham Sharma</a>.
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/shubham-sharma-06543/ARSD-Campus" target="_blank" rel="noopener">Source Code</a>
+        <a href="https://github.com/shubham-sharma-06543/ARSD-Campus/releases" target="_blank" rel="noopener">Releases</a>
+        <a href="https://github.com/shubham-sharma-06543/ARSD-Campus/issues" target="_blank" rel="noopener">Report a Bug</a>
+        <a href="../work.html">More Projects</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      const DEFAULT_VER = "4.0.0";
+      const DEFAULT_APK = "https://github.com/shubham-sharma-06543/ARSD-Campus/releases/download/v4.0.0/ARSD-Campus-v4.0.0-release.apk";
+      const FALLBACK_RELEASES = "https://github.com/shubham-sharma-06543/ARSD-Campus/releases/latest";
+      const API_LATEST = "https://api.github.com/repos/shubham-sharma-06543/ARSD-Campus/releases/latest";
+
+      const SCREENS = {
+        home: {
+          img: "./assets/screens/home.png",
+          alt: "ARSD Campus 4.0 Home dashboard with attendance card, today's classes, and academic quick links",
+          caption: "ARSD Campus v4.0.0 · Home Tab",
+          title: "Home Dashboard",
+          desc: "Your entire college day at a glance — overall attendance health, next lecture room and timing, recent IA marks, and latest notices without hunting through menus.",
+          bullets: [
+            "Loads instant cached snapshot on launch and shows exact sync age.",
+            "Plain-English status cards replace cryptic portal codes.",
+            "One tap jumps straight into today’s classes, exams, or urgent notices."
+          ]
+        },
+        attendance: {
+          img: "./assets/screens/attendance.png",
+          alt: "ARSD Campus 4.0 Attendance screen with subject bars and safe miss indicator",
+          caption: "ARSD Campus v4.0.0 · Attendance Tab",
+          title: "Attendance & 75% Planner",
+          desc: "Know where you stand in every theory, practical, and tutorial class — including exact safe misses left or classes needed to reach 75%.",
+          bullets: [
+            "Real-time 75% safe-miss and recovery math per subject.",
+            "Filter and search across all enrolled papers immediately.",
+            "Zero fabricated data — calculated strictly from synced portal classes."
+          ]
+        },
+        subject: {
+          img: "./assets/screens/subject-detail.png",
+          alt: "ARSD Campus 4.0 Subject Detail view with monthly breakdown and attendance log",
+          caption: "ARSD Campus v4.0.0 · Subject Attendance Detail",
+          title: "Subject Detail & Monthly Trend",
+          desc: "Tap any subject card to inspect faculty information, monthly attendance bars, and individual lecture dates marked Present or Absent.",
+          bullets: [
+            "Visualizes month-by-month trends clearly for sighted students.",
+            "TalkBack announces complete monthly summaries cleanly in one focus.",
+            "Supports instant review when spotting a wrongly marked lecture."
+          ]
+        },
+        academics: {
+          img: "./assets/screens/timetable.png",
+          alt: "ARSD Campus 4.0 Timetable screen showing day-by-day lecture schedule and room numbers",
+          caption: "ARSD Campus v4.0.0 · Timetable & Exams",
+          title: "Daily Timetable & Exam Schedule",
+          desc: "Jump between your weekly lecture schedule and upcoming exam datesheets cleanly without pinching oversized portal grids.",
+          bullets: [
+            "Highlights what class is running now and where to go next.",
+            "Dedicated Exams tab keeps paper codes, dates, and timings organized.",
+            "Cached offline so you never get stuck looking for a room number."
+          ]
+        },
+        papers: {
+          img: "./assets/screens/papers.png",
+          alt: "ARSD Campus 4.0 Previous Year Question Papers browser",
+          caption: "ARSD Campus v4.0.0 · Marks & Previous Papers",
+          title: "IA Marks & Question Papers",
+          desc: "Check your Internal Assessment and university marks alongside ARSD Question Papers and Syllabus PDFs — filterable by department and semester.",
+          bullets: [
+            "Direct access to PYQ archives and syllabus downloads.",
+            "Clear internal marks breakdown with zero horizontal scrolling.",
+            "One-tap share or open PDF in your preferred reader."
+          ]
+        },
+        notices: {
+          img: "./assets/screens/notices.png",
+          alt: "ARSD Campus 4.0 Notices tab with category filters and PDF notice cards",
+          caption: "ARSD Campus v4.0.0 · Notices Tab",
+          title: "Official College Notices",
+          desc: "Stay ahead of exam forms, scholarships, timetable updates, and department circulars sourced straight from ARSD’s official website.",
+          bullets: [
+            "Smart category chips help you skip irrelevant circulars.",
+            "Bookmark important PDFs for quick revision later.",
+            "TalkBack custom actions open or share attachments cleanly."
+          ]
+        },
+        login: {
+          img: "./assets/screens/login.png",
+          alt: "ARSD Campus 4.0 plain-English Login screen with Demo Mode option",
+          caption: "ARSD Campus v4.0.0 · Sign In & Demo Preview",
+          title: "Fast Sign In & Demo Preview",
+          desc: "Redesigned login with clear, jargon-free English, instant portal validation, encrypted credential storage, and a zero-login Demo Preview.",
+          bullets: [
+            "Test the entire app in Demo Mode before signing in.",
+            "Friendly help if the college portal is temporarily slow or down.",
+            "AES-256 encrypted storage keeps credentials private on-device."
+          ]
+        },
+        you: {
+          img: "./assets/screens/you.png",
+          alt: "ARSD Campus 4.0 You tab showing student profile, sync tools, and app updater",
+          caption: "ARSD Campus v4.0.0 · You Tab & Updater",
+          title: "You Profile & App Updater",
+          desc: "View your verified student ID card info, control dark/light appearance, export or clear cached data, and update to new app builds directly.",
+          bullets: [
+            "One-tap GitHub release check with live download progress.",
+            "Works cleanly across Android 7 through Android 16+.",
+            "Zero bloat — only useful student controls."
+          ]
+        }
+      };
+
+      // Theme persistence
+      const htmlEl = document.documentElement;
+      const savedTheme = localStorage.getItem("arsd-web-theme");
+      if (savedTheme === "dark" || (!savedTheme && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+        htmlEl.setAttribute("data-theme", "dark");
       }
-      last = re.lastIndex;
-    }
-    if (last < text.length) t.appendChild(document.createTextNode(text.slice(last)));
-  }
-  function renderMd(box, md) {
-    box.textContent = "";
-    var list = null;
-    String(md).replace(/\r/g, "").split("\n").forEach(function (raw) {
-      var line = raw.trim();
-      if (!line) { list = null; return; }
-      var h = /^(#{1,6})\s+(.*)$/.exec(line);
-      if (h) { list = null; var hd = el(h[1].length >= 3 ? "h4" : "h3"); hd.style.margin = "12px 0 4px"; hd.style.fontSize = ".95rem"; hd.style.color = "var(--text)"; inline(hd, h[2]); box.appendChild(hd); return; }
-      var li = /^[-*]\s+(.*)$/.exec(line);
-      if (li) { if (!list) { list = el("ul"); list.style.margin = "0 0 6px"; box.appendChild(list); } var it = el("li"); inline(it, li[1]); list.appendChild(it); return; }
-      list = null; var p = el("p"); inline(p, line); box.appendChild(p);
-    });
-  }
-  function atLeast(tag, min) {
-    var a = String(tag || "").replace(/^v/i, "").split(".").map(function (n) { return parseInt(n, 10) || 0; });
-    for (var i = 0; i < min.length; i++) { var x = a[i] || 0; if (x > min[i]) return true; if (x < min[i]) return false; }
-    return true;
-  }
-  function setText(sel, v) { $all("[data-" + sel + "]").forEach(function (n) { n.textContent = v; }); }
-  function changelogSection(md, v) {
-    var parts = String(md).replace(/\r/g, "").split(/\n(?=##\s)/), want = String(v || "").replace(/^v/i, ""), hit = null;
-    parts.forEach(function (b) { if (hit) return; var f = b.split("\n")[0] || ""; if (f.indexOf("##") === 0 && want && f.indexOf(want) !== -1) hit = b; });
-    if (!hit) parts.forEach(function (b) { if (hit) return; if ((b.split("\n")[0] || "").indexOf("## [") === 0) hit = b; });
-    return hit ? hit.replace(/^##[^\n]*\n/, "").trim() : "";
-  }
-  function notes(md, note) {
-    var box = $("#wn-body"); if (!box) return;
-    renderMd(box, md);
-    if (note) { var p = el("p", null, note); p.style.fontSize = ".86rem"; p.style.color = "var(--dim)"; box.appendChild(p); }
-  }
-  function fromChangelog(v, note) {
-    fetch(RAW, { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error("cl"); return r.text(); })
-      .then(function (md) { var b = changelogSection(md, v); if (!b) throw new Error("none"); notes(b, note); })
-      .catch(function () { var box = $("#wn-body"); if (box) { box.textContent = ""; box.appendChild(el("p", null, "The notes could not be loaded here. The download button still works and opens the newest release on GitHub.")); } });
-  }
-  var DL = "https://github.com/shubham-sharma-06543/ARSD-Campus/releases/latest/download/ARSD-Campus-latest.apk";
-  $all("[data-download]").forEach(function (a) { a.href = DL; });
-  var st = $("#release-meta"); if (st) st.setAttribute("aria-busy", "true");
-  fetch(API, { cache: "no-store", headers: { Accept: "application/vnd.github+json" } })
-    .then(function (r) { if (!r.ok) throw new Error("api " + r.status); return r.json(); })
-    .then(function (rel) {
-      var v = rel.tag_name || rel.name;
-      setText("version", String(v).replace(/^v/i, ""));
-      var apk = (rel.assets || []).filter(function (a) { return /\.apk$/i.test(a.name || ""); })[0];
-      if (apk) {
-        $all("[data-download]").forEach(function (a) { a.href = "https://github.com/shubham-sharma-06543/ARSD-Campus/releases/latest/download/ARSD-Campus-latest.apk"; });
-        if (apk.size) setText("size", fmtSize(apk.size));
-      }
-      var d = fmtDate(rel.published_at); if (d) setText("date", d);
-      $all("[data-requires]").forEach(function (n) {
-        var min = n.getAttribute("data-requires").split(".").map(function (x) { return parseInt(x, 10) || 0; });
-        if (atLeast(v, min)) n.removeAttribute("hidden");
+
+      document.getElementById("theme-toggle").addEventListener("click", function () {
+        const next = htmlEl.getAttribute("data-theme") === "dark" ? "light" : "dark";
+        htmlEl.setAttribute("data-theme", next);
+        localStorage.setItem("arsd-web-theme", next);
       });
-      var body = (rel.body || "").trim();
-      var plain = body.replace(/[*_`]/g, "").replace(/\s+/g, " ").trim();
-      if (!plain || /^Full Changelog: https?:\/\/\S+$/i.test(plain)) {
-        fromChangelog(v, "The release page on GitHub only links to the full changelog, so these notes are read from the project's changelog file for this version.");
-      } else { notes(body, ""); }
-    })
-    .catch(function () { fromChangelog("", "GitHub could not be reached from this browser, so these notes may be a version behind. The download button still opens the latest release."); })
-    .then(function () { if (st) st.removeAttribute("aria-busy"); });
-  var y = $("#year"); if (y) y.textContent = String(new Date().getFullYear());
-})();
-</script>
+
+      // Toast helper
+      const toastEl = document.getElementById("toast");
+      let toastTimer = null;
+      function showToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.add("visible");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toastEl.classList.remove("visible");
+        }, 2600);
+      }
+
+      // Share buttons
+      async function shareApp() {
+        const shareData = {
+          title: "ARSD Campus 4.0 — Student App",
+          text: "Check ARSD College attendance, timetable, IA marks, PYQs & notices in one fast Android app:",
+          url: window.location.href
+        };
+        if (navigator.share) {
+          try {
+            await navigator.share(shareData);
+            return;
+          } catch (err) {
+            if (err && err.name === "AbortError") return;
+          }
+        }
+        try {
+          await navigator.clipboard.writeText(window.location.href);
+          showToast("App link copied! Paste in WhatsApp or Telegram.");
+        } catch (err) {
+          showToast("Copy link from address bar: shubham-sharma-06543.github.io/arsd-campus/");
+        }
+      }
+
+      ["share-top", "share-hero", "share-footer"].forEach(function (id) {
+        const btn = document.getElementById(id);
+        if (btn) btn.addEventListener("click", shareApp);
+      });
+
+      // Interactive screenshot tabs
+      const tabs = document.querySelectorAll(".screen-tab");
+      const showcaseImg = document.getElementById("showcase-img");
+      const showcaseCaption = document.getElementById("showcase-caption");
+      const detailTitle = document.getElementById("detail-title");
+      const detailDesc = document.getElementById("detail-desc");
+      const detailBullets = document.getElementById("detail-bullets");
+
+      function selectScreen(key) {
+        const item = SCREENS[key];
+        if (!item) return;
+
+        tabs.forEach(function (tab) {
+          tab.setAttribute("aria-selected", tab.dataset.screen === key ? "true" : "false");
+        });
+
+        showcaseImg.src = item.img;
+        showcaseImg.alt = item.alt;
+        showcaseCaption.textContent = item.caption;
+        detailTitle.textContent = item.title;
+        detailDesc.textContent = item.desc;
+        detailBullets.innerHTML = "";
+        item.bullets.forEach(function (text) {
+          const li = document.createElement("li");
+          li.textContent = text;
+          detailBullets.appendChild(li);
+        });
+      }
+
+      tabs.forEach(function (tab, idx) {
+        tab.addEventListener("click", function () {
+          selectScreen(tab.dataset.screen);
+        });
+        tab.addEventListener("keydown", function (e) {
+          if (e.key === "ArrowRight" || e.key === "ArrowDown") {
+            e.preventDefault();
+            const nextTab = tabs[(idx + 1) % tabs.length];
+            nextTab.focus();
+            selectScreen(nextTab.dataset.screen);
+          } else if (e.key === "ArrowLeft" || e.key === "ArrowUp") {
+            e.preventDefault();
+            const prevTab = tabs[(idx - 1 + tabs.length) % tabs.length];
+            prevTab.focus();
+            selectScreen(prevTab.dataset.screen);
+          }
+        });
+      });
+
+      // Preload remaining screen PNGs gently after load
+      window.addEventListener("load", function () {
+        Object.keys(SCREENS).forEach(function (key) {
+          if (key !== "home") {
+            const img = new Image();
+            img.src = SCREENS[key].img;
+          }
+        });
+      });
+
+      // Sync latest release safely from GitHub API without breaking fallback APK links
+      function setDownloadLinks(url) {
+        ["nav-download", "hero-download", "footer-download"].forEach(function (id) {
+          const el = document.getElementById(id);
+          if (el) el.href = url;
+        });
+      }
+
+      fetch(API_LATEST, { headers: { Accept: "application/vnd.github+json" } })
+        .then(function (res) {
+          if (!res.ok) throw new Error("GitHub API status " + res.status);
+          return res.json();
+        })
+        .then(function (rel) {
+          const tag = rel.tag_name || ("v" + DEFAULT_VER);
+          const cleanVer = tag.replace(/^v/i, "");
+          const assets = Array.isArray(rel.assets) ? rel.assets : [];
+          const apk = assets.find(function (a) {
+            return typeof a.name === "string" && a.name.toLowerCase().endsWith(".apk");
+          });
+
+          if (apk && apk.browser_download_url) {
+            setDownloadLinks(apk.browser_download_url);
+            if (typeof apk.size === "number" && apk.size > 0) {
+              const mb = (apk.size / (1024 * 1024)).toFixed(1);
+              document.getElementById("release-size").textContent = "APK Size: " + mb + " MB";
+            }
+          } else if (rel.html_url) {
+            setDownloadLinks(rel.html_url);
+          }
+
+          document.getElementById("nav-version").textContent = tag;
+          document.getElementById("hero-version").textContent = cleanVer;
+          document.getElementById("changelog-ver").textContent = tag;
+          if (rel.name) {
+            document.getElementById("changelog-title").textContent = rel.name;
+          }
+          if (rel.html_url) {
+            document.getElementById("changelog-link").href = rel.html_url;
+          }
+
+          if (rel.published_at) {
+            const d = new Date(rel.published_at);
+            if (!isNaN(d.getTime())) {
+              document.getElementById("release-date").textContent =
+                "Released " + d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
+            }
+          }
+
+          if (rel.body && typeof rel.body === "string") {
+            const lines = rel.body
+              .split(/\r?\n/)
+              .map(function (l) { return l.trim(); })
+              .filter(function (l) { return /^[-*•]/.test(l); })
+              .map(function (l) { return l.replace(/^[-*•]\s*/, "").replace(/\*\*/g, ""); })
+              .slice(0, 8);
+
+            if (lines.length >= 2) {
+              const list = document.getElementById("changelog-list");
+              list.innerHTML = "";
+              lines.forEach(function (line) {
+                const li = document.createElement("li");
+                li.textContent = line;
+                list.appendChild(li);
+              });
+            }
+          }
+        })
+        .catch(function () {
+          // Keep verified DEFAULT_APK URL; if fallback link fails user can visit releases page
+          const metaLink = document.getElementById("changelog-link");
+          if (metaLink && !metaLink.href) metaLink.href = FALLBACK_RELEASES;
+          void DEFAULT_APK;
+        });
+    })();
+  </script>
 </body>
 </html>
