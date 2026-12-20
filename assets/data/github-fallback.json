@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T12:25:38.291Z",
+  "generatedAt": "2026-12-20T21:39:46.003Z",
   "profile": {
     "login": "shubham-sharma-06543",
     "name": "Shubham Sharma",
@@ -12,7 +12,7 @@
     "html_url": "https://github.com/shubham-sharma-06543"
   },
   "insights": {
-    "currentStreak": 8,
+    "currentStreak": 9,
     "longestStreak": 13,
     "mostActiveWeekday": "Tuesday",
     "mergedPrs": 20,
@@ -45,7 +45,7 @@
       ],
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-20T05:08:01Z",
+      "pushed_at": "2026-12-20T12:25:39Z",
       "html_url": "https://github.com/shubham-sharma-06543/shubham-sharma-06543.github.io",
       "homepage": "https://shubham-sharma-06543.github.io/",
       "fork": false
@@ -155,6 +155,11 @@
     "shubham-sharma-06543.github.io": {
       "commits": [
         {
+          "sha": "3f21512",
+          "message": "chore: sync live GitHub stats, repo details, and sitemap",
+          "date": "2026-12-20T12:25:38Z"
+        },
+        {
           "sha": "c479762",
           "message": "chore: sync live GitHub stats, repo details, and sitemap",
           "date": "2026-12-20T05:08:00Z"
@@ -173,11 +178,6 @@
           "sha": "9ddbb26",
           "message": "chore: sync live GitHub stats, repo details, and sitemap",
           "date": "2026-12-19T05:18:46Z"
-        },
-        {
-          "sha": "246284d",
-          "message": "chore: sync live GitHub stats, repo details, and sitemap",
-          "date": "2026-12-18T22:03:34Z"
         }
       ],
       "readme": "# shubham-sharma-06543.github.io\n\nMy personal portfolio and project hub — built as a fast static site with semantic HTML, custom CSS, and modular Vanilla JavaScript.\n\nLive site: **[https://shubham-sharma-06543.github.io/](https://shubham-sharma-06543.github.io/)**\n\n## Why I built it this way\n\nI wanted a portfolio that stays up to date on its own without rebuilding or editing HTML every time I push new code. Instead of heavy frameworks or static boilerplate, the site pulls live data directly from GitHub on page load, caches it locally in the browser, and falls back cleanly to a daily-updated snapshot when offline or rate-limited.\n\n## What’s inside\n\n- **5 pages + custom 404** — Home (`index.html`), Work (`work.html`), About (`about.html`), Certificates (`certificates.html`), Contact (`contact.html`), and `404.html`\n- **Live GitHub integration** — Profile stats, repositories with conditional demo/topic metadata, authored pull requests (`is:merged`, `open`, external repos), and recent 30-day public events\n- **Custom SVG charts** — 16-week contribution velocity area graph, codebase language breakdown donut & bar, and a 52-week contribution heatmap with a modal breakdown by month\n- **Device-specific navigation** — Fixed bottom navigation dock on phones, compact top bar on tablets, and full desktop header with a `Ctrl+K` Command Palette that also searches live GitHub repos\n- **Light & Dark themes** — Persisted in `localStorage` with pre-paint initialization so switching pages never ",
@@ -638,79 +638,51 @@
   ],
   "events": [
     {
-      "id": "30748484121",
+      "id": "30776440766",
       "type": "PushEvent",
-      "created_at": "2026-12-19T08:21:43Z",
+      "created_at": "2026-12-18T16:25:26Z",
       "repo": {
         "name": "shubham-sharma-06543/ARSD-Campus"
       },
       "payload": {
         "action": null,
         "ref_type": null,
-        "ref": "refs/heads/main",
+        "ref": "refs/heads/feat/theme-system",
         "size": null
       }
     },
     {
-      "id": "30747937417",
+      "id": "30772852422",
       "type": "PushEvent",
-      "created_at": "2026-12-19T08:14:32Z",
+      "created_at": "2026-12-18T16:01:07Z",
       "repo": {
         "name": "shubham-sharma-06543/ARSD-Campus"
       },
       "payload": {
         "action": null,
         "ref_type": null,
-        "ref": "refs/heads/main",
+        "ref": "refs/heads/feat/theme-system",
         "size": null
       }
     },
     {
-      "id": "30746427210",
+      "id": "30770307240",
       "type": "PushEvent",
-      "created_at": "2026-12-19T07:11:15Z",
+      "created_at": "2026-12-18T14:43:18Z",
       "repo": {
         "name": "shubham-sharma-06543/ARSD-Campus"
       },
       "payload": {
         "action": null,
         "ref_type": null,
-        "ref": "refs/heads/main",
+        "ref": "refs/heads/feat/theme-system",
         "size": null
       }
     },
     {
-      "id": "30746333027",
-      "type": "CreateEvent",
-      "created_at": "2026-12-19T09:30:38Z",
-      "repo": {
-        "name": "shubham-sharma-06543/ARSD-Campus"
-      },
-      "payload": {
-        "action": null,
-        "ref_type": "branch",
-        "ref": "feat/updater-rebuild",
-        "size": null
-      }
-    },
-    {
-      "id": "30744352249",
-      "type": "CreateEvent",
-      "created_at": "2026-12-19T11:03:58Z",
-      "repo": {
-        "name": "shubham-sharma-06543/ARSD-Campus"
-      },
-      "payload": {
-        "action": null,
-        "ref_type": "branch",
-        "ref": "privacy/personal-data-cleanup",
-        "size": null
-      }
-    },
-    {
-      "id": "30741994837",
+      "id": "30770037535",
       "type": "PushEvent",
-      "created_at": "2026-12-19T10:33:15Z",
+      "created_at": "2026-12-19T11:18:05Z",
       "repo": {
         "name": "shubham-sharma-06543/ARSD-Campus"
       },
@@ -722,23 +694,9 @@
       }
     },
     {
-      "id": "30739325810",
+      "id": "30767123184",
       "type": "PushEvent",
-      "created_at": "2026-12-19T09:55:57Z",
-      "repo": {
-        "name": "shubham-sharma-06543/ARSD-Campus"
-      },
-      "payload": {
-        "action": null,
-        "ref_type": null,
-        "ref": "refs/heads/feat/updater-rebuild",
-        "size": null
-      }
-    },
-    {
-      "id": "30719725401",
-      "type": "PushEvent",
-      "created_at": "2026-12-19T00:35:25Z",
+      "created_at": "2026-12-18T23:46:15Z",
       "repo": {
         "name": "shubham-sharma-06543/ARSD-Campus"
       },
@@ -750,9 +708,23 @@
       }
     },
     {
-      "id": "30712612711",
+      "id": "30765081302",
       "type": "PushEvent",
-      "created_at": "2026-12-18T16:36:16Z",
+      "created_at": "2026-12-19T11:18:03Z",
+      "repo": {
+        "name": "shubham-sharma-06543/ARSD-Campus"
+      },
+      "payload": {
+        "action": null,
+        "ref_type": null,
+        "ref": "refs/heads/feat/icons",
+        "size": null
+      }
+    },
+    {
+      "id": "30764028708",
+      "type": "PushEvent",
+      "created_at": "2026-12-18T13:57:25Z",
       "repo": {
         "name": "shubham-sharma-06543/ARSD-Campus"
       },
@@ -764,35 +736,21 @@
       }
     },
     {
-      "id": "30708127331",
-      "type": "PushEvent",
-      "created_at": "2026-12-18T15:25:17Z",
+      "id": "24158905730",
+      "type": "IssuesEvent",
+      "created_at": "2026-12-20T15:34:20Z",
       "repo": {
-        "name": "shubham-sharma-06543/ARSD-Campus"
+        "name": "aryanchoudharypro/whatSnap"
       },
       "payload": {
-        "action": null,
+        "action": "opened",
         "ref_type": null,
-        "ref": "refs/heads/feat/theme-system",
+        "ref": null,
         "size": null
       }
     },
     {
-      "id": "30697808843",
-      "type": "PushEvent",
-      "created_at": "2026-12-18T06:04:16Z",
-      "repo": {
-        "name": "shubham-sharma-06543/ARSD-Campus"
-      },
-      "payload": {
-        "action": null,
-        "ref_type": null,
-        "ref": "refs/heads/main",
-        "size": null
-      }
-    },
-    {
-      "id": "30695115524",
+      "id": "30762721497",
       "type": "PushEvent",
       "created_at": "2026-12-19T11:18:04Z",
       "repo": {
@@ -801,56 +759,224 @@
       "payload": {
         "action": null,
         "ref_type": null,
-        "ref": "refs/heads/main",
+        "ref": "refs/heads/privacy/personal-data-cleanup",
         "size": null
       }
     },
     {
-      "id": "30694463567",
+      "id": "24158305629",
+      "type": "IssuesEvent",
+      "created_at": "2026-12-20T15:24:37Z",
+      "repo": {
+        "name": "aryanchoudharypro/whatSnap"
+      },
+      "payload": {
+        "action": "opened",
+        "ref_type": null,
+        "ref": null,
+        "size": null
+      }
+    },
+    {
+      "id": "24158304479",
+      "type": "IssuesEvent",
+      "created_at": "2026-12-20T15:24:36Z",
+      "repo": {
+        "name": "aryanchoudharypro/whatSnap"
+      },
+      "payload": {
+        "action": "opened",
+        "ref_type": null,
+        "ref": null,
+        "size": null
+      }
+    },
+    {
+      "id": "24158303947",
+      "type": "IssuesEvent",
+      "created_at": "2026-12-20T15:24:36Z",
+      "repo": {
+        "name": "aryanchoudharypro/whatSnap"
+      },
+      "payload": {
+        "action": "opened",
+        "ref_type": null,
+        "ref": null,
+        "size": null
+      }
+    },
+    {
+      "id": "24158303576",
+      "type": "IssuesEvent",
+      "created_at": "2026-12-20T15:24:36Z",
+      "repo": {
+        "name": "aryanchoudharypro/whatSnap"
+      },
+      "payload": {
+        "action": "opened",
+        "ref_type": null,
+        "ref": null,
+        "size": null
+      }
+    },
+    {
+      "id": "24158303486",
+      "type": "IssuesEvent",
+      "created_at": "2026-12-20T15:24:36Z",
+      "repo": {
+        "name": "aryanchoudharypro/whatSnap"
+      },
+      "payload": {
+        "action": "opened",
+        "ref_type": null,
+        "ref": null,
+        "size": null
+      }
+    },
+    {
+      "id": "24158303426",
+      "type": "IssuesEvent",
+      "created_at": "2026-12-20T15:24:36Z",
+      "repo": {
+        "name": "aryanchoudharypro/whatSnap"
+      },
+      "payload": {
+        "action": "opened",
+        "ref_type": null,
+        "ref": null,
+        "size": null
+      }
+    },
+    {
+      "id": "24158302171",
+      "type": "IssuesEvent",
+      "created_at": "2026-12-20T15:24:35Z",
+      "repo": {
+        "name": "aryanchoudharypro/whatSnap"
+      },
+      "payload": {
+        "action": "opened",
+        "ref_type": null,
+        "ref": null,
+        "size": null
+      }
+    },
+    {
+      "id": "24158302122",
+      "type": "IssuesEvent",
+      "created_at": "2026-12-20T15:24:35Z",
+      "repo": {
+        "name": "aryanchoudharypro/whatSnap"
+      },
+      "payload": {
+        "action": "opened",
+        "ref_type": null,
+        "ref": null,
+        "size": null
+      }
+    },
+    {
+      "id": "24158301054",
+      "type": "IssuesEvent",
+      "created_at": "2026-12-20T15:24:34Z",
+      "repo": {
+        "name": "aryanchoudharypro/whatSnap"
+      },
+      "payload": {
+        "action": "opened",
+        "ref_type": null,
+        "ref": null,
+        "size": null
+      }
+    },
+    {
+      "id": "24158300488",
+      "type": "IssuesEvent",
+      "created_at": "2026-12-20T15:24:34Z",
+      "repo": {
+        "name": "aryanchoudharypro/whatSnap"
+      },
+      "payload": {
+        "action": "opened",
+        "ref_type": null,
+        "ref": null,
+        "size": null
+      }
+    },
+    {
+      "id": "24158300473",
+      "type": "IssuesEvent",
+      "created_at": "2026-12-20T15:24:34Z",
+      "repo": {
+        "name": "aryanchoudharypro/whatSnap"
+      },
+      "payload": {
+        "action": "opened",
+        "ref_type": null,
+        "ref": null,
+        "size": null
+      }
+    },
+    {
+      "id": "24158298052",
+      "type": "IssuesEvent",
+      "created_at": "2026-12-20T15:24:33Z",
+      "repo": {
+        "name": "aryanchoudharypro/whatSnap"
+      },
+      "payload": {
+        "action": "opened",
+        "ref_type": null,
+        "ref": null,
+        "size": null
+      }
+    },
+    {
+      "id": "24157802466",
+      "type": "IssuesEvent",
+      "created_at": "2026-12-20T15:16:32Z",
+      "repo": {
+        "name": "aryanchoudharypro/whatSnap"
+      },
+      "payload": {
+        "action": "opened",
+        "ref_type": null,
+        "ref": null,
+        "size": null
+      }
+    },
+    {
+      "id": "30761709616",
       "type": "PushEvent",
-      "created_at": "2026-12-18T20:19:31Z",
+      "created_at": "2026-12-19T11:05:19Z",
       "repo": {
         "name": "shubham-sharma-06543/ARSD-Campus"
       },
       "payload": {
         "action": null,
         "ref_type": null,
-        "ref": "refs/heads/feat/icons",
+        "ref": "refs/heads/feat/theme-system",
         "size": null
       }
     },
     {
-      "id": "30694006783",
+      "id": "30755978644",
       "type": "PushEvent",
-      "created_at": "2026-12-19T11:05:04Z",
+      "created_at": "2026-12-19T11:18:04Z",
       "repo": {
         "name": "shubham-sharma-06543/ARSD-Campus"
       },
       "payload": {
         "action": null,
         "ref_type": null,
-        "ref": "refs/heads/feat/icons",
+        "ref": "refs/heads/feat/theme-system",
         "size": null
       }
     },
     {
-      "id": "30692937773",
+      "id": "30751435074",
       "type": "PushEvent",
-      "created_at": "2026-12-18T20:04:47Z",
-      "repo": {
-        "name": "shubham-sharma-06543/ARSD-Campus"
-      },
-      "payload": {
-        "action": null,
-        "ref_type": null,
-        "ref": "refs/heads/feat/icons",
-        "size": null
-      }
-    },
-    {
-      "id": "30691977411",
-      "type": "PushEvent",
-      "created_at": "2026-12-19T10:41:54Z",
+      "created_at": "2026-12-19T10:24:35Z",
       "repo": {
         "name": "shubham-sharma-06543/ARSD-Campus"
       },
@@ -858,132 +984,6 @@
         "action": null,
         "ref_type": null,
         "ref": "refs/heads/feat/updater-rebuild",
-        "size": null
-      }
-    },
-    {
-      "id": "30690093609",
-      "type": "PushEvent",
-      "created_at": "2026-12-18T16:33:42Z",
-      "repo": {
-        "name": "shubham-sharma-06543/ARSD-Campus"
-      },
-      "payload": {
-        "action": null,
-        "ref_type": null,
-        "ref": "refs/heads/feat/theme-system",
-        "size": null
-      }
-    },
-    {
-      "id": "30687393780",
-      "type": "PushEvent",
-      "created_at": "2026-12-18T19:54:20Z",
-      "repo": {
-        "name": "shubham-sharma-06543/ARSD-Campus"
-      },
-      "payload": {
-        "action": null,
-        "ref_type": null,
-        "ref": "refs/heads/feat/icons",
-        "size": null
-      }
-    },
-    {
-      "id": "30681653997",
-      "type": "CreateEvent",
-      "created_at": "2026-12-18T19:03:58Z",
-      "repo": {
-        "name": "shubham-sharma-06543/ARSD-Campus"
-      },
-      "payload": {
-        "action": null,
-        "ref_type": "branch",
-        "ref": "feat/icons",
-        "size": null
-      }
-    },
-    {
-      "id": "30679164867",
-      "type": "CreateEvent",
-      "created_at": "2026-12-18T12:18:40Z",
-      "repo": {
-        "name": "shubham-sharma-06543/ARSD-Campus"
-      },
-      "payload": {
-        "action": null,
-        "ref_type": "branch",
-        "ref": "feat/theme-system",
-        "size": null
-      }
-    },
-    {
-      "id": "30670531532",
-      "type": "PushEvent",
-      "created_at": "2026-12-18T11:06:48Z",
-      "repo": {
-        "name": "shubham-sharma-06543/ARSD-Campus"
-      },
-      "payload": {
-        "action": null,
-        "ref_type": null,
-        "ref": "refs/heads/main",
-        "size": null
-      }
-    },
-    {
-      "id": "30668254368",
-      "type": "PushEvent",
-      "created_at": "2026-12-18T19:08:22Z",
-      "repo": {
-        "name": "shubham-sharma-06543/ARSD-Campus"
-      },
-      "payload": {
-        "action": null,
-        "ref_type": null,
-        "ref": "refs/heads/feat/icons",
-        "size": null
-      }
-    },
-    {
-      "id": "30667663647",
-      "type": "PushEvent",
-      "created_at": "2026-12-18T16:29:35Z",
-      "repo": {
-        "name": "shubham-sharma-06543/ARSD-Campus"
-      },
-      "payload": {
-        "action": null,
-        "ref_type": null,
-        "ref": "refs/heads/feat/theme-system",
-        "size": null
-      }
-    },
-    {
-      "id": "30659758807",
-      "type": "PushEvent",
-      "created_at": "2026-12-18T09:29:30Z",
-      "repo": {
-        "name": "shubham-sharma-06543/ARSD-Campus"
-      },
-      "payload": {
-        "action": null,
-        "ref_type": null,
-        "ref": "refs/heads/main",
-        "size": null
-      }
-    },
-    {
-      "id": "30645997460",
-      "type": "PushEvent",
-      "created_at": "2026-12-18T16:47:02Z",
-      "repo": {
-        "name": "shubham-sharma-06543/ARSD-Campus"
-      },
-      "payload": {
-        "action": null,
-        "ref_type": null,
-        "ref": "refs/heads/feat/theme-system",
         "size": null
       }
     }
