@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T21:39:46.003Z",
+  "generatedAt": "2026-12-21T05:45:58.632Z",
   "profile": {
     "login": "shubham-sharma-06543",
     "name": "Shubham Sharma",
@@ -12,10 +12,10 @@
     "html_url": "https://github.com/shubham-sharma-06543"
   },
   "insights": {
-    "currentStreak": 9,
+    "currentStreak": 10,
     "longestStreak": 13,
     "mostActiveWeekday": "Tuesday",
-    "mergedPrs": 20,
+    "mergedPrs": 19,
     "externalReposCount": 1
   },
   "languages": {
@@ -26,6 +26,19 @@
     "Python": 60041
   },
   "repos": [
+    {
+      "name": "whatSnap",
+      "description": "Fork of whatSnap, an accessible WhatsApp client for Windows. The project is Aryan's; my fixes go upstream.",
+      "language": "Rust",
+      "languages_url": "https://api.github.com/repos/shubham-sharma-06543/whatSnap/languages",
+      "topics": [],
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-21T03:39:24Z",
+      "html_url": "https://github.com/shubham-sharma-06543/whatSnap",
+      "homepage": "",
+      "fork": true
+    },
     {
       "name": "shubham-sharma-06543.github.io",
       "description": "Personal portfolio website built with HTML, CSS, and Vanilla JS, featuring live GitHub stats, activity graphs, and multi-device UI.",
@@ -45,7 +58,7 @@
       ],
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-20T12:25:39Z",
+      "pushed_at": "2026-12-20T21:39:47Z",
       "html_url": "https://github.com/shubham-sharma-06543/shubham-sharma-06543.github.io",
       "homepage": "https://shubham-sharma-06543.github.io/",
       "fork": false
@@ -71,19 +84,6 @@
       "html_url": "https://github.com/shubham-sharma-06543/ARSD-Campus",
       "homepage": "https://github.com/shubham-sharma-06543/ARSD-Campus/releases",
       "fork": false
-    },
-    {
-      "name": "whatSnap",
-      "description": "Fork of whatSnap, an accessible WhatsApp client for Windows. The project is Aryan's; my fixes go upstream.",
-      "language": null,
-      "languages_url": "https://api.github.com/repos/shubham-sharma-06543/whatSnap/languages",
-      "topics": [],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "pushed_at": "2026-12-15T06:44:31Z",
-      "html_url": "https://github.com/shubham-sharma-06543/whatSnap",
-      "homepage": "",
-      "fork": true
     },
     {
       "name": "file-transfer-system",
@@ -152,8 +152,44 @@
     }
   ],
   "repoDetails": {
+    "whatSnap": {
+      "commits": [
+        {
+          "sha": "0d33bd5",
+          "message": "Play comfort noise in the peer's silent pauses (#170)",
+          "date": "2026-12-20T16:42:15Z"
+        },
+        {
+          "sha": "d947f84",
+          "message": "Don't log time spent in dialogs as a UI freeze (#167)",
+          "date": "2026-12-20T16:42:15Z"
+        },
+        {
+          "sha": "ad39b6e",
+          "message": "Say why the backend pipe closed (#168)",
+          "date": "2026-12-20T16:42:15Z"
+        },
+        {
+          "sha": "7cd1320",
+          "message": "Update whatsmeow fork to aec2aeb (group notifications without a participant, #166)",
+          "date": "2026-12-20T16:19:44Z"
+        },
+        {
+          "sha": "fab3f23",
+          "message": "Don't crash when Locked Chats asks for a phone secret code (#176, #165)",
+          "date": "2026-12-20T15:46:40Z"
+        }
+      ],
+      "readme": "# whatSnap\n\n<img src=\"assets/logo.png\" alt=\"whatSnap logo: a duck in a chat bubble on a green circle\" width=\"128\">\n\nwhatSnap is a lightweight, fast, and accessible WhatsApp client for Windows. It is designed to be completely usable with screen readers and the keyboard. It does not use a browser or WhatsApp Web in the background. It links to your phone as a WhatsApp companion device, the same way WhatsApp Web and WhatsApp for Windows do.\n\nwhatSnap is in development. Each change to `master` builds a new Development Build on the Releases page, and whatSnap updates itself to it.\n\n## Disclaimer\n\nwhatSnap is an unofficial client. It is not made, supported, or endorsed by WhatsApp or Meta, and it is not affiliated with them in any way. WhatsApp is a trademark of its owner, and whatSnap uses the name only to say what service it connects to.\n\nUsing a third-party client may go against the WhatsApp Terms of Service. There is no promise that whatSnap will keep working, or that WhatsApp won't limit, suspend, or ban an account that uses it. This can happen at any time, without warning, and it is not something the whatSnap developers can undo.\n\nYou use whatSnap at your own risk. If you can't afford to lose your WhatsApp account, or the messages and media in it, don't use whatSnap with that account. The software comes as is, with no warranty of any kind. The authors and contributors of whatSnap are not responsible for anything that happens to your account, your data, or your device because y",
+      "releases": []
+    },
     "shubham-sharma-06543.github.io": {
       "commits": [
+        {
+          "sha": "1eac2e6",
+          "message": "chore: sync live GitHub stats, repo details, and sitemap",
+          "date": "2026-12-20T21:39:46Z"
+        },
         {
           "sha": "3f21512",
           "message": "chore: sync live GitHub stats, repo details, and sitemap",
@@ -173,11 +209,6 @@
           "sha": "e8c4dc1",
           "message": "chore: sync live GitHub stats, repo details, and sitemap",
           "date": "2026-12-19T12:17:22Z"
-        },
-        {
-          "sha": "9ddbb26",
-          "message": "chore: sync live GitHub stats, repo details, and sitemap",
-          "date": "2026-12-19T05:18:46Z"
         }
       ],
       "readme": "# shubham-sharma-06543.github.io\n\nMy personal portfolio and project hub — built as a fast static site with semantic HTML, custom CSS, and modular Vanilla JavaScript.\n\nLive site: **[https://shubham-sharma-06543.github.io/](https://shubham-sharma-06543.github.io/)**\n\n## Why I built it this way\n\nI wanted a portfolio that stays up to date on its own without rebuilding or editing HTML every time I push new code. Instead of heavy frameworks or static boilerplate, the site pulls live data directly from GitHub on page load, caches it locally in the browser, and falls back cleanly to a daily-updated snapshot when offline or rate-limited.\n\n## What’s inside\n\n- **5 pages + custom 404** — Home (`index.html`), Work (`work.html`), About (`about.html`), Certificates (`certificates.html`), Contact (`contact.html`), and `404.html`\n- **Live GitHub integration** — Profile stats, repositories with conditional demo/topic metadata, authored pull requests (`is:merged`, `open`, external repos), and recent 30-day public events\n- **Custom SVG charts** — 16-week contribution velocity area graph, codebase language breakdown donut & bar, and a 52-week contribution heatmap with a modal breakdown by month\n- **Device-specific navigation** — Fixed bottom navigation dock on phones, compact top bar on tablets, and full desktop header with a `Ctrl+K` Command Palette that also searches live GitHub repos\n- **Light & Dark themes** — Persisted in `localStorage` with pre-paint initialization so switching pages never ",
@@ -222,37 +253,6 @@
           "html_url": "https://github.com/shubham-sharma-06543/ARSD-Campus/releases/tag/v4.2.0"
         }
       ]
-    },
-    "whatSnap": {
-      "commits": [
-        {
-          "sha": "2d03f1e",
-          "message": "Add an app lock with Windows Hello or a password and a Lock App shortcut",
-          "date": "2026-11-06T00:51:08Z"
-        },
-        {
-          "sha": "eb8341e",
-          "message": "Add a disclaimer about WhatsApp's terms and account bans to the readmes",
-          "date": "2026-11-05T17:03:58Z"
-        },
-        {
-          "sha": "8d0f913",
-          "message": "Add Verify security code and Send message history to the group member menu",
-          "date": "2026-11-05T12:21:18Z"
-        },
-        {
-          "sha": "21585f8",
-          "message": "Move group member actions into a WA Web style context menu in Group Info",
-          "date": "2026-11-05T12:09:29Z"
-        },
-        {
-          "sha": "71ea581",
-          "message": "Add a setting to read your own sent messages aloud",
-          "date": "2026-11-05T12:08:29Z"
-        }
-      ],
-      "readme": "# whatSnap\n\nwhatSnap is a lightweight, fast, and accessible WhatsApp client for Windows. It is designed to be completely usable with screen readers and the keyboard. It does not use a browser or WhatsApp Web in the background. It links to your phone as a WhatsApp companion device, the same way WhatsApp Web and WhatsApp for Windows do.\n\nwhatSnap is in development. Stable releases are on the Releases page, and each change to `master` also builds a new Development Build.\n\n## Disclaimer\n\nwhatSnap is an unofficial client. It is not made, supported, or endorsed by WhatsApp or Meta, and it is not affiliated with them in any way. WhatsApp is a trademark of its owner, and whatSnap uses the name only to say what service it connects to.\n\nUsing a third-party client may go against the WhatsApp Terms of Service. There is no promise that whatSnap will keep working, or that WhatsApp won't limit, suspend, or ban an account that uses it. This can happen at any time, without warning, and it is not something the whatSnap developers can undo.\n\nYou use whatSnap at your own risk. If you can't afford to lose your WhatsApp account, or the messages and media in it, don't use whatSnap with that account. The software comes as is, with no warranty of any kind. The authors and contributors of whatSnap are not responsible for anything that happens to your account, your data, or your device because you used it, including restrictions, bans, and lost messages. By using whatSnap, you accept these risks.\n\n## D",
-      "releases": []
     },
     "file-transfer-system": {
       "commits": [
@@ -335,6 +335,26 @@
   },
   "gists": [],
   "prs": [
+    {
+      "title": "Say the call failed when the number can't be called",
+      "repository_url": "https://api.github.com/repos/aryanchoudharypro/whatSnap",
+      "state": "open",
+      "created_at": "2026-12-21T03:39:31Z",
+      "html_url": "https://github.com/aryanchoudharypro/whatSnap/pull/178",
+      "pull_request": {
+        "merged_at": null
+      }
+    },
+    {
+      "title": "Don't say Mute microphone when a call starts muted",
+      "repository_url": "https://api.github.com/repos/aryanchoudharypro/whatSnap",
+      "state": "open",
+      "created_at": "2026-12-21T03:36:07Z",
+      "html_url": "https://github.com/aryanchoudharypro/whatSnap/pull/177",
+      "pull_request": {
+        "merged_at": null
+      }
+    },
     {
       "title": "ci: add the Telegram feed workflow (every 10 minutes)",
       "repository_url": "https://api.github.com/repos/shubham-sharma-06543/ARSD-Campus",
@@ -614,29 +634,79 @@
       "pull_request": {
         "merged_at": "2026-11-07T13:50:09Z"
       }
-    },
-    {
-      "title": "Reorganise Settings into 10 tabs and refresh info dialogs",
-      "repository_url": "https://api.github.com/repos/aryanchoudharypro/whatSnap",
-      "state": "closed",
-      "created_at": "2026-11-07T05:22:12Z",
-      "html_url": "https://github.com/aryanchoudharypro/whatSnap/pull/7",
-      "pull_request": {
-        "merged_at": "2026-11-07T05:35:06Z"
-      }
-    },
-    {
-      "title": "added multiple accounts and what's new option.",
-      "repository_url": "https://api.github.com/repos/aryanchoudharypro/whatSnap",
-      "state": "closed",
-      "created_at": "2026-11-06T12:57:09Z",
-      "html_url": "https://github.com/aryanchoudharypro/whatSnap/pull/6",
-      "pull_request": {
-        "merged_at": null
-      }
     }
   ],
   "events": [
+    {
+      "id": "30821657687",
+      "type": "PushEvent",
+      "created_at": "2026-12-19T10:50:39Z",
+      "repo": {
+        "name": "shubham-sharma-06543/ARSD-Campus"
+      },
+      "payload": {
+        "action": null,
+        "ref_type": null,
+        "ref": "refs/heads/feat/updater-rebuild",
+        "size": null
+      }
+    },
+    {
+      "id": "24202955134",
+      "type": "PullRequestEvent",
+      "created_at": "2026-12-21T03:39:31Z",
+      "repo": {
+        "name": "aryanchoudharypro/whatSnap"
+      },
+      "payload": {
+        "action": "opened",
+        "ref_type": null,
+        "ref": null,
+        "size": null
+      }
+    },
+    {
+      "id": "24202724834",
+      "type": "PullRequestEvent",
+      "created_at": "2026-12-21T03:36:07Z",
+      "repo": {
+        "name": "aryanchoudharypro/whatSnap"
+      },
+      "payload": {
+        "action": "opened",
+        "ref_type": null,
+        "ref": null,
+        "size": null
+      }
+    },
+    {
+      "id": "24201277412",
+      "type": "IssueCommentEvent",
+      "created_at": "2026-12-21T03:14:16Z",
+      "repo": {
+        "name": "aryanchoudharypro/whatSnap"
+      },
+      "payload": {
+        "action": "created",
+        "ref_type": null,
+        "ref": null,
+        "size": null
+      }
+    },
+    {
+      "id": "30809575581",
+      "type": "PushEvent",
+      "created_at": "2026-12-18T19:35:12Z",
+      "repo": {
+        "name": "shubham-sharma-06543/ARSD-Campus"
+      },
+      "payload": {
+        "action": null,
+        "ref_type": null,
+        "ref": "refs/heads/feat/icons",
+        "size": null
+      }
+    },
     {
       "id": "30776440766",
       "type": "PushEvent",
@@ -914,76 +984,6 @@
         "action": "opened",
         "ref_type": null,
         "ref": null,
-        "size": null
-      }
-    },
-    {
-      "id": "24158298052",
-      "type": "IssuesEvent",
-      "created_at": "2026-12-20T15:24:33Z",
-      "repo": {
-        "name": "aryanchoudharypro/whatSnap"
-      },
-      "payload": {
-        "action": "opened",
-        "ref_type": null,
-        "ref": null,
-        "size": null
-      }
-    },
-    {
-      "id": "24157802466",
-      "type": "IssuesEvent",
-      "created_at": "2026-12-20T15:16:32Z",
-      "repo": {
-        "name": "aryanchoudharypro/whatSnap"
-      },
-      "payload": {
-        "action": "opened",
-        "ref_type": null,
-        "ref": null,
-        "size": null
-      }
-    },
-    {
-      "id": "30761709616",
-      "type": "PushEvent",
-      "created_at": "2026-12-19T11:05:19Z",
-      "repo": {
-        "name": "shubham-sharma-06543/ARSD-Campus"
-      },
-      "payload": {
-        "action": null,
-        "ref_type": null,
-        "ref": "refs/heads/feat/theme-system",
-        "size": null
-      }
-    },
-    {
-      "id": "30755978644",
-      "type": "PushEvent",
-      "created_at": "2026-12-19T11:18:04Z",
-      "repo": {
-        "name": "shubham-sharma-06543/ARSD-Campus"
-      },
-      "payload": {
-        "action": null,
-        "ref_type": null,
-        "ref": "refs/heads/feat/theme-system",
-        "size": null
-      }
-    },
-    {
-      "id": "30751435074",
-      "type": "PushEvent",
-      "created_at": "2026-12-19T10:24:35Z",
-      "repo": {
-        "name": "shubham-sharma-06543/ARSD-Campus"
-      },
-      "payload": {
-        "action": null,
-        "ref_type": null,
-        "ref": "refs/heads/feat/updater-rebuild",
         "size": null
       }
     }
