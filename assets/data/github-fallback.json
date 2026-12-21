@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T05:45:58.632Z",
+  "generatedAt": "2026-12-21T15:31:26.761Z",
   "profile": {
     "login": "shubham-sharma-06543",
     "name": "Shubham Sharma",
@@ -27,19 +27,6 @@
   },
   "repos": [
     {
-      "name": "whatSnap",
-      "description": "Fork of whatSnap, an accessible WhatsApp client for Windows. The project is Aryan's; my fixes go upstream.",
-      "language": "Rust",
-      "languages_url": "https://api.github.com/repos/shubham-sharma-06543/whatSnap/languages",
-      "topics": [],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "pushed_at": "2026-12-21T03:39:24Z",
-      "html_url": "https://github.com/shubham-sharma-06543/whatSnap",
-      "homepage": "",
-      "fork": true
-    },
-    {
       "name": "shubham-sharma-06543.github.io",
       "description": "Personal portfolio website built with HTML, CSS, and Vanilla JS, featuring live GitHub stats, activity graphs, and multi-device UI.",
       "language": "HTML",
@@ -58,10 +45,23 @@
       ],
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-20T21:39:47Z",
+      "pushed_at": "2026-12-21T05:45:59Z",
       "html_url": "https://github.com/shubham-sharma-06543/shubham-sharma-06543.github.io",
       "homepage": "https://shubham-sharma-06543.github.io/",
       "fork": false
+    },
+    {
+      "name": "whatSnap",
+      "description": "Fork of whatSnap, an accessible WhatsApp client for Windows. The project is Aryan's; my fixes go upstream.",
+      "language": "Rust",
+      "languages_url": "https://api.github.com/repos/shubham-sharma-06543/whatSnap/languages",
+      "topics": [],
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-21T03:39:24Z",
+      "html_url": "https://github.com/shubham-sharma-06543/whatSnap",
+      "homepage": "",
+      "fork": true
     },
     {
       "name": "ARSD-Campus",
@@ -152,6 +152,37 @@
     }
   ],
   "repoDetails": {
+    "shubham-sharma-06543.github.io": {
+      "commits": [
+        {
+          "sha": "d0d1a60",
+          "message": "chore: sync live GitHub stats, repo details, and sitemap",
+          "date": "2026-12-21T05:45:58Z"
+        },
+        {
+          "sha": "1eac2e6",
+          "message": "chore: sync live GitHub stats, repo details, and sitemap",
+          "date": "2026-12-20T21:39:46Z"
+        },
+        {
+          "sha": "3f21512",
+          "message": "chore: sync live GitHub stats, repo details, and sitemap",
+          "date": "2026-12-20T12:25:38Z"
+        },
+        {
+          "sha": "c479762",
+          "message": "chore: sync live GitHub stats, repo details, and sitemap",
+          "date": "2026-12-20T05:08:00Z"
+        },
+        {
+          "sha": "33a5c4b",
+          "message": "chore: sync live GitHub stats, repo details, and sitemap",
+          "date": "2026-12-19T21:23:52Z"
+        }
+      ],
+      "readme": "# shubham-sharma-06543.github.io\n\nMy personal portfolio and project hub — built as a fast static site with semantic HTML, custom CSS, and modular Vanilla JavaScript.\n\nLive site: **[https://shubham-sharma-06543.github.io/](https://shubham-sharma-06543.github.io/)**\n\n## Why I built it this way\n\nI wanted a portfolio that stays up to date on its own without rebuilding or editing HTML every time I push new code. Instead of heavy frameworks or static boilerplate, the site pulls live data directly from GitHub on page load, caches it locally in the browser, and falls back cleanly to a daily-updated snapshot when offline or rate-limited.\n\n## What’s inside\n\n- **5 pages + custom 404** — Home (`index.html`), Work (`work.html`), About (`about.html`), Certificates (`certificates.html`), Contact (`contact.html`), and `404.html`\n- **Live GitHub integration** — Profile stats, repositories with conditional demo/topic metadata, authored pull requests (`is:merged`, `open`, external repos), and recent 30-day public events\n- **Custom SVG charts** — 16-week contribution velocity area graph, codebase language breakdown donut & bar, and a 52-week contribution heatmap with a modal breakdown by month\n- **Device-specific navigation** — Fixed bottom navigation dock on phones, compact top bar on tablets, and full desktop header with a `Ctrl+K` Command Palette that also searches live GitHub repos\n- **Light & Dark themes** — Persisted in `localStorage` with pre-paint initialization so switching pages never ",
+      "releases": []
+    },
     "whatSnap": {
       "commits": [
         {
@@ -181,37 +212,6 @@
         }
       ],
       "readme": "# whatSnap\n\n<img src=\"assets/logo.png\" alt=\"whatSnap logo: a duck in a chat bubble on a green circle\" width=\"128\">\n\nwhatSnap is a lightweight, fast, and accessible WhatsApp client for Windows. It is designed to be completely usable with screen readers and the keyboard. It does not use a browser or WhatsApp Web in the background. It links to your phone as a WhatsApp companion device, the same way WhatsApp Web and WhatsApp for Windows do.\n\nwhatSnap is in development. Each change to `master` builds a new Development Build on the Releases page, and whatSnap updates itself to it.\n\n## Disclaimer\n\nwhatSnap is an unofficial client. It is not made, supported, or endorsed by WhatsApp or Meta, and it is not affiliated with them in any way. WhatsApp is a trademark of its owner, and whatSnap uses the name only to say what service it connects to.\n\nUsing a third-party client may go against the WhatsApp Terms of Service. There is no promise that whatSnap will keep working, or that WhatsApp won't limit, suspend, or ban an account that uses it. This can happen at any time, without warning, and it is not something the whatSnap developers can undo.\n\nYou use whatSnap at your own risk. If you can't afford to lose your WhatsApp account, or the messages and media in it, don't use whatSnap with that account. The software comes as is, with no warranty of any kind. The authors and contributors of whatSnap are not responsible for anything that happens to your account, your data, or your device because y",
-      "releases": []
-    },
-    "shubham-sharma-06543.github.io": {
-      "commits": [
-        {
-          "sha": "1eac2e6",
-          "message": "chore: sync live GitHub stats, repo details, and sitemap",
-          "date": "2026-12-20T21:39:46Z"
-        },
-        {
-          "sha": "3f21512",
-          "message": "chore: sync live GitHub stats, repo details, and sitemap",
-          "date": "2026-12-20T12:25:38Z"
-        },
-        {
-          "sha": "c479762",
-          "message": "chore: sync live GitHub stats, repo details, and sitemap",
-          "date": "2026-12-20T05:08:00Z"
-        },
-        {
-          "sha": "33a5c4b",
-          "message": "chore: sync live GitHub stats, repo details, and sitemap",
-          "date": "2026-12-19T21:23:52Z"
-        },
-        {
-          "sha": "e8c4dc1",
-          "message": "chore: sync live GitHub stats, repo details, and sitemap",
-          "date": "2026-12-19T12:17:22Z"
-        }
-      ],
-      "readme": "# shubham-sharma-06543.github.io\n\nMy personal portfolio and project hub — built as a fast static site with semantic HTML, custom CSS, and modular Vanilla JavaScript.\n\nLive site: **[https://shubham-sharma-06543.github.io/](https://shubham-sharma-06543.github.io/)**\n\n## Why I built it this way\n\nI wanted a portfolio that stays up to date on its own without rebuilding or editing HTML every time I push new code. Instead of heavy frameworks or static boilerplate, the site pulls live data directly from GitHub on page load, caches it locally in the browser, and falls back cleanly to a daily-updated snapshot when offline or rate-limited.\n\n## What’s inside\n\n- **5 pages + custom 404** — Home (`index.html`), Work (`work.html`), About (`about.html`), Certificates (`certificates.html`), Contact (`contact.html`), and `404.html`\n- **Live GitHub integration** — Profile stats, repositories with conditional demo/topic metadata, authored pull requests (`is:merged`, `open`, external repos), and recent 30-day public events\n- **Custom SVG charts** — 16-week contribution velocity area graph, codebase language breakdown donut & bar, and a 52-week contribution heatmap with a modal breakdown by month\n- **Device-specific navigation** — Fixed bottom navigation dock on phones, compact top bar on tablets, and full desktop header with a `Ctrl+K` Command Palette that also searches live GitHub repos\n- **Light & Dark themes** — Persisted in `localStorage` with pre-paint initialization so switching pages never ",
       "releases": []
     },
     "ARSD-Campus": {
