@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T00:40:51.744Z",
+  "generatedAt": "2026-12-22T14:09:21.375Z",
   "profile": {
     "login": "shubham-sharma-06543",
     "name": "Shubham Sharma",
@@ -45,7 +45,7 @@
       ],
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-21T15:31:28Z",
+      "pushed_at": "2026-12-22T00:40:53Z",
       "html_url": "https://github.com/shubham-sharma-06543/shubham-sharma-06543.github.io",
       "homepage": "https://shubham-sharma-06543.github.io/",
       "fork": false
@@ -155,6 +155,11 @@
     "shubham-sharma-06543.github.io": {
       "commits": [
         {
+          "sha": "299bb87",
+          "message": "chore: sync live GitHub stats, repo details, and sitemap",
+          "date": "2026-12-22T00:40:52Z"
+        },
+        {
           "sha": "6b37d9f",
           "message": "chore: sync live GitHub stats, repo details, and sitemap",
           "date": "2026-12-21T15:31:26Z"
@@ -173,11 +178,6 @@
           "sha": "3f21512",
           "message": "chore: sync live GitHub stats, repo details, and sitemap",
           "date": "2026-12-20T12:25:38Z"
-        },
-        {
-          "sha": "c479762",
-          "message": "chore: sync live GitHub stats, repo details, and sitemap",
-          "date": "2026-12-20T05:08:00Z"
         }
       ],
       "readme": "# shubham-sharma-06543.github.io\n\nMy personal portfolio and project hub — built as a fast static site with semantic HTML, custom CSS, and modular Vanilla JavaScript.\n\nLive site: **[https://shubham-sharma-06543.github.io/](https://shubham-sharma-06543.github.io/)**\n\n## Why I built it this way\n\nI wanted a portfolio that stays up to date on its own without rebuilding or editing HTML every time I push new code. Instead of heavy frameworks or static boilerplate, the site pulls live data directly from GitHub on page load, caches it locally in the browser, and falls back cleanly to a daily-updated snapshot when offline or rate-limited.\n\n## What’s inside\n\n- **5 pages + custom 404** — Home (`index.html`), Work (`work.html`), About (`about.html`), Certificates (`certificates.html`), Contact (`contact.html`), and `404.html`\n- **Live GitHub integration** — Profile stats, repositories with conditional demo/topic metadata, authored pull requests (`is:merged`, `open`, external repos), and recent 30-day public events\n- **Custom SVG charts** — 16-week contribution velocity area graph, codebase language breakdown donut & bar, and a 52-week contribution heatmap with a modal breakdown by month\n- **Device-specific navigation** — Fixed bottom navigation dock on phones, compact top bar on tablets, and full desktop header with a `Ctrl+K` Command Palette that also searches live GitHub repos\n- **Light & Dark themes** — Persisted in `localStorage` with pre-paint initialization so switching pages never ",
@@ -638,6 +638,34 @@
   ],
   "events": [
     {
+      "id": "30941313997",
+      "type": "CreateEvent",
+      "created_at": "2026-12-21T03:36:00Z",
+      "repo": {
+        "name": "shubham-sharma-06543/whatSnap"
+      },
+      "payload": {
+        "action": null,
+        "ref_type": "branch",
+        "ref": "mute-label-when-call-starts-muted",
+        "size": null
+      }
+    },
+    {
+      "id": "30928636236",
+      "type": "CreateEvent",
+      "created_at": "2026-12-21T03:39:25Z",
+      "repo": {
+        "name": "shubham-sharma-06543/whatSnap"
+      },
+      "payload": {
+        "action": null,
+        "ref_type": "branch",
+        "ref": "call-failed-when-number-cannot-be-called",
+        "size": null
+      }
+    },
+    {
       "id": "30821657687",
       "type": "PushEvent",
       "created_at": "2026-12-19T10:50:39Z",
@@ -947,34 +975,6 @@
     },
     {
       "id": "24158301054",
-      "type": "IssuesEvent",
-      "created_at": "2026-12-20T15:24:34Z",
-      "repo": {
-        "name": "aryanchoudharypro/whatSnap"
-      },
-      "payload": {
-        "action": "opened",
-        "ref_type": null,
-        "ref": null,
-        "size": null
-      }
-    },
-    {
-      "id": "24158300488",
-      "type": "IssuesEvent",
-      "created_at": "2026-12-20T15:24:34Z",
-      "repo": {
-        "name": "aryanchoudharypro/whatSnap"
-      },
-      "payload": {
-        "action": "opened",
-        "ref_type": null,
-        "ref": null,
-        "size": null
-      }
-    },
-    {
-      "id": "24158300473",
       "type": "IssuesEvent",
       "created_at": "2026-12-20T15:24:34Z",
       "repo": {
