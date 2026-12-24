@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T14:03:03.403Z",
+  "generatedAt": "2026-12-24T22:59:07.039Z",
   "profile": {
     "login": "shubham-sharma-06543",
     "name": "Shubham Sharma",
@@ -15,8 +15,8 @@
     "currentStreak": 12,
     "longestStreak": 13,
     "mostActiveWeekday": "Wednesday",
-    "mergedPrs": 19,
-    "externalReposCount": 1
+    "mergedPrs": 18,
+    "externalReposCount": 2
   },
   "languages": {
     "HTML": 167274,
@@ -26,6 +26,19 @@
     "Python": 60041
   },
   "repos": [
+    {
+      "name": "evvdroid",
+      "description": "Eloquence text-to-speech engine for Android and Wear OS, built on openevv",
+      "language": null,
+      "languages_url": "https://api.github.com/repos/shubham-sharma-06543/evvdroid/languages",
+      "topics": [],
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-24T19:29:34Z",
+      "html_url": "https://github.com/shubham-sharma-06543/evvdroid",
+      "homepage": null,
+      "fork": true
+    },
     {
       "name": "shubham-sharma-06543.github.io",
       "description": "Personal portfolio website built with HTML, CSS, and Vanilla JS, featuring live GitHub stats, activity graphs, and multi-device UI.",
@@ -45,7 +58,7 @@
       ],
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-24T06:12:48Z",
+      "pushed_at": "2026-12-24T14:03:04Z",
       "html_url": "https://github.com/shubham-sharma-06543/shubham-sharma-06543.github.io",
       "homepage": "https://shubham-sharma-06543.github.io/",
       "fork": false
@@ -136,24 +149,47 @@
       "html_url": "https://github.com/shubham-sharma-06543/storemate",
       "homepage": "",
       "fork": false
-    },
-    {
-      "name": "evvdroid",
-      "description": "Eloquence text-to-speech engine for Android and Wear OS, built on openevv",
-      "language": null,
-      "languages_url": "https://api.github.com/repos/shubham-sharma-06543/evvdroid/languages",
-      "topics": [],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "pushed_at": "2026-10-12T16:13:21Z",
-      "html_url": "https://github.com/shubham-sharma-06543/evvdroid",
-      "homepage": null,
-      "fork": true
     }
   ],
   "repoDetails": {
+    "evvdroid": {
+      "commits": [
+        {
+          "sha": "285c94b",
+          "message": "Add in-app dictionary management, emoji pronunciation, and speech settings (#7)",
+          "date": "2026-09-24T16:08:30Z"
+        },
+        {
+          "sha": "a587e26",
+          "message": "Bump to 0.2.0",
+          "date": "2026-09-17T22:14:57Z"
+        },
+        {
+          "sha": "3203984",
+          "message": "Add a preview language row to the settings screen",
+          "date": "2026-09-13T17:30:02Z"
+        },
+        {
+          "sha": "979cca3",
+          "message": "Add every language openevv has",
+          "date": "2026-09-13T17:25:12Z"
+        },
+        {
+          "sha": "3082295",
+          "message": "fix the pitch and rate sticking after an interruption (#5)",
+          "date": "2026-09-08T17:51:07Z"
+        }
+      ],
+      "readme": "# evvdroid\n\nEloquence as a text-to-speech engine for Android and Wear OS.\n\nThe speech comes from [openevv](https://github.com/Mudb0y/openevv), a C rebuild of IBM's Embedded ViaVoice. This repo cross-compiles that engine for Android, wraps it in JNI, and puts a `TextToSpeechService` around it. openevv is a submodule and is not edited in place.\n\n## Unofficial\n\nA hobby project. Nobody's product. Not from IBM, Nuance, Cerence, Google or the openevv project, and none of them have endorsed or reviewed it.\n\nIt is not a supported screen reader engine. If you set it as your TalkBack voice and it stops talking, you have to undo that yourself, so read \"Turning it off\" before you turn it on.\n\nNo warranty. See LICENSE, and read the part about language data before redistributing anything.\n\n## What works\n\n* Ten languages, which is every module openevv has: US and British English, Castilian and Mexican Spanish, French of France and of Canada, German, Italian, Polish and Japanese.\n* Eight preset voices: Reed, Shelley, Bobby, Rocko, Glen, Sandy, Grandma, Grandpa. Offered through the Android voice API, so they appear separately.\n* All eight voice parameters: speed, pitch, inflection, head size, roughness, breathiness, volume, gender.\n* Speech rate and pitch from the system settings.\n* Pronunciation dictionaries.\n* Android 6 and later. arm64-v8a, armeabi-v7a, x86_64.\n\n`app/src/androidTest` runs on a device. 82 checks.\n\n## Turning it on\n\nTalkBack settings, Text-to-speech settings, Preferred engin",
+      "releases": []
+    },
     "shubham-sharma-06543.github.io": {
       "commits": [
+        {
+          "sha": "181c11c",
+          "message": "chore: sync live GitHub stats, repo details, and sitemap",
+          "date": "2026-12-24T14:03:03Z"
+        },
         {
           "sha": "e257b80",
           "message": "chore: sync live GitHub stats, repo details, and sitemap",
@@ -173,11 +209,6 @@
           "sha": "bb89f9b",
           "message": "chore: sync live GitHub stats, repo details, and sitemap",
           "date": "2026-12-23T06:06:34Z"
-        },
-        {
-          "sha": "42f2b79",
-          "message": "chore: sync live GitHub stats, repo details, and sitemap",
-          "date": "2026-12-22T23:11:49Z"
         }
       ],
       "readme": "# shubham-sharma-06543.github.io\n\nMy personal portfolio and project hub — built as a fast static site with semantic HTML, custom CSS, and modular Vanilla JavaScript.\n\nLive site: **[https://shubham-sharma-06543.github.io/](https://shubham-sharma-06543.github.io/)**\n\n## Why I built it this way\n\nI wanted a portfolio that stays up to date on its own without rebuilding or editing HTML every time I push new code. Instead of heavy frameworks or static boilerplate, the site pulls live data directly from GitHub on page load, caches it locally in the browser, and falls back cleanly to a daily-updated snapshot when offline or rate-limited.\n\n## What’s inside\n\n- **5 pages + custom 404** — Home (`index.html`), Work (`work.html`), About (`about.html`), Certificates (`certificates.html`), Contact (`contact.html`), and `404.html`\n- **Live GitHub integration** — Profile stats, repositories with conditional demo/topic metadata, authored pull requests (`is:merged`, `open`, external repos), and recent 30-day public events\n- **Custom SVG charts** — 16-week contribution velocity area graph, codebase language breakdown donut & bar, and a 52-week contribution heatmap with a modal breakdown by month\n- **Device-specific navigation** — Fixed bottom navigation dock on phones, compact top bar on tablets, and full desktop header with a `Ctrl+K` Command Palette that also searches live GitHub repos\n- **Light & Dark themes** — Persisted in `localStorage` with pre-paint initialization so switching pages never ",
@@ -300,41 +331,20 @@
       ],
       "readme": "# 🏪 StoreMate — Shop Management System\n\n[![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB.svg?style=flat&logo=python&logoColor=white)](https://www.python.org/)\n[![Database](https://img.shields.io/badge/MySQL-8.0%2B-4479A1.svg?style=flat&logo=mysql&logoColor=white)](https://www.mysql.com/)\n[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)\n[![GitHub Profile](https://img.shields.io/badge/Author-Shubham%20Sharma-blue?logo=github)](https://github.com/shubham-sharma-06543)\n[![CBSE CS 083](https://img.shields.io/badge/CBSE-Class%20XII%20CS%20(083)-green.svg)](README.md)\n\n**StoreMate** is a full-featured, accessible, terminal-based Retail Billing and Inventory Management System built with **Python** and **MySQL**.\n\nOriginally developed as my **Class XII Computer Science (Subject Code: 083)** practical project for the CBSE academic session **2025–2026** (under the mentorship of Pratibha Ma'am), this project has been upgraded into a production-grade Command-Line Point-of-Sale (POS) and inventory tracker for small-to-medium retail shops, stationery stores, and grocery marts.\n\n---\n\n## ♿ Developer's Note & Accessibility Philosophy\n\n> *\"Software should be built for clarity, logic, and universal access.\"*\n\nI am a visually impaired student developer and I work primarily with the assistance of a **screen reader** (such as NVDA). \n\nWhile many software projects rely heavily on visual canvases and graphical screenshots, graphical user interfaces often pr",
       "releases": []
-    },
-    "evvdroid": {
-      "commits": [
-        {
-          "sha": "285c94b",
-          "message": "Add in-app dictionary management, emoji pronunciation, and speech settings (#7)",
-          "date": "2026-09-24T16:08:30Z"
-        },
-        {
-          "sha": "a587e26",
-          "message": "Bump to 0.2.0",
-          "date": "2026-09-17T22:14:57Z"
-        },
-        {
-          "sha": "3203984",
-          "message": "Add a preview language row to the settings screen",
-          "date": "2026-09-13T17:30:02Z"
-        },
-        {
-          "sha": "979cca3",
-          "message": "Add every language openevv has",
-          "date": "2026-09-13T17:25:12Z"
-        },
-        {
-          "sha": "3082295",
-          "message": "fix the pitch and rate sticking after an interruption (#5)",
-          "date": "2026-09-08T17:51:07Z"
-        }
-      ],
-      "readme": "# evvdroid\n\nEloquence as a text-to-speech engine for Android and Wear OS.\n\nThe speech comes from [openevv](https://github.com/Mudb0y/openevv), a C rebuild of IBM's Embedded ViaVoice. This repo cross-compiles that engine for Android, wraps it in JNI, and puts a `TextToSpeechService` around it. openevv is a submodule and is not edited in place.\n\n## Unofficial\n\nA hobby project. Nobody's product. Not from IBM, Nuance, Cerence, Google or the openevv project, and none of them have endorsed or reviewed it.\n\nIt is not a supported screen reader engine. If you set it as your TalkBack voice and it stops talking, you have to undo that yourself, so read \"Turning it off\" before you turn it on.\n\nNo warranty. See LICENSE, and read the part about language data before redistributing anything.\n\n## What works\n\n* Ten languages, which is every module openevv has: US and British English, Castilian and Mexican Spanish, French of France and of Canada, German, Italian, Polish and Japanese.\n* Eight preset voices: Reed, Shelley, Bobby, Rocko, Glen, Sandy, Grandma, Grandpa. Offered through the Android voice API, so they appear separately.\n* All eight voice parameters: speed, pitch, inflection, head size, roughness, breathiness, volume, gender.\n* Speech rate and pitch from the system settings.\n* Pronunciation dictionaries.\n* Android 6 and later. arm64-v8a, armeabi-v7a, x86_64.\n\n`app/src/androidTest` runs on a device. 82 checks.\n\n## Turning it on\n\nTalkBack settings, Text-to-speech settings, Preferred engin",
-      "releases": []
     }
   },
   "gists": [],
   "prs": [
+    {
+      "title": "Add every emoji Unicode 16.0 has, with CLDR's names",
+      "repository_url": "https://api.github.com/repos/trypsynth/evvdroid",
+      "state": "open",
+      "created_at": "2026-12-24T19:29:39Z",
+      "html_url": "https://github.com/trypsynth/evvdroid/pull/16",
+      "pull_request": {
+        "merged_at": null
+      }
+    },
     {
       "title": "Say the call failed when the number can't be called",
       "repository_url": "https://api.github.com/repos/aryanchoudharypro/whatSnap",
@@ -624,19 +634,23 @@
       "pull_request": {
         "merged_at": "2026-11-07T17:17:30Z"
       }
-    },
-    {
-      "title": "reworked on messages list and added preview voice message while recording",
-      "repository_url": "https://api.github.com/repos/aryanchoudharypro/whatSnap",
-      "state": "closed",
-      "created_at": "2026-11-07T13:10:16Z",
-      "html_url": "https://github.com/aryanchoudharypro/whatSnap/pull/8",
-      "pull_request": {
-        "merged_at": "2026-11-07T13:50:09Z"
-      }
     }
   ],
   "events": [
+    {
+      "id": "24774527716",
+      "type": "PullRequestEvent",
+      "created_at": "2026-12-24T19:29:39Z",
+      "repo": {
+        "name": "trypsynth/evvdroid"
+      },
+      "payload": {
+        "action": "opened",
+        "ref_type": null,
+        "ref": null,
+        "size": null
+      }
+    },
     {
       "id": "30941313997",
       "type": "CreateEvent",
@@ -963,20 +977,6 @@
       "id": "24158302122",
       "type": "IssuesEvent",
       "created_at": "2026-12-20T15:24:35Z",
-      "repo": {
-        "name": "aryanchoudharypro/whatSnap"
-      },
-      "payload": {
-        "action": "opened",
-        "ref_type": null,
-        "ref": null,
-        "size": null
-      }
-    },
-    {
-      "id": "24158301054",
-      "type": "IssuesEvent",
-      "created_at": "2026-12-20T15:24:34Z",
       "repo": {
         "name": "aryanchoudharypro/whatSnap"
       },
