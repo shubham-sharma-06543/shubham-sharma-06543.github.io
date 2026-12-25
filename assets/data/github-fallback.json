@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T22:59:07.039Z",
+  "generatedAt": "2026-12-25T06:09:21.990Z",
   "profile": {
     "login": "shubham-sharma-06543",
     "name": "Shubham Sharma",
@@ -12,7 +12,7 @@
     "html_url": "https://github.com/shubham-sharma-06543"
   },
   "insights": {
-    "currentStreak": 12,
+    "currentStreak": 1,
     "longestStreak": 13,
     "mostActiveWeekday": "Wednesday",
     "mergedPrs": 18,
@@ -26,19 +26,6 @@
     "Python": 60041
   },
   "repos": [
-    {
-      "name": "evvdroid",
-      "description": "Eloquence text-to-speech engine for Android and Wear OS, built on openevv",
-      "language": null,
-      "languages_url": "https://api.github.com/repos/shubham-sharma-06543/evvdroid/languages",
-      "topics": [],
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "pushed_at": "2026-12-24T19:29:34Z",
-      "html_url": "https://github.com/shubham-sharma-06543/evvdroid",
-      "homepage": null,
-      "fork": true
-    },
     {
       "name": "shubham-sharma-06543.github.io",
       "description": "Personal portfolio website built with HTML, CSS, and Vanilla JS, featuring live GitHub stats, activity graphs, and multi-device UI.",
@@ -58,10 +45,23 @@
       ],
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-24T14:03:04Z",
+      "pushed_at": "2026-12-24T22:59:08Z",
       "html_url": "https://github.com/shubham-sharma-06543/shubham-sharma-06543.github.io",
       "homepage": "https://shubham-sharma-06543.github.io/",
       "fork": false
+    },
+    {
+      "name": "evvdroid",
+      "description": "Eloquence text-to-speech engine for Android and Wear OS, built on openevv",
+      "language": null,
+      "languages_url": "https://api.github.com/repos/shubham-sharma-06543/evvdroid/languages",
+      "topics": [],
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-24T19:29:34Z",
+      "html_url": "https://github.com/shubham-sharma-06543/evvdroid",
+      "homepage": null,
+      "fork": true
     },
     {
       "name": "whatSnap",
@@ -152,6 +152,37 @@
     }
   ],
   "repoDetails": {
+    "shubham-sharma-06543.github.io": {
+      "commits": [
+        {
+          "sha": "0984574",
+          "message": "chore: sync live GitHub stats, repo details, and sitemap",
+          "date": "2026-12-24T22:59:07Z"
+        },
+        {
+          "sha": "181c11c",
+          "message": "chore: sync live GitHub stats, repo details, and sitemap",
+          "date": "2026-12-24T14:03:03Z"
+        },
+        {
+          "sha": "e257b80",
+          "message": "chore: sync live GitHub stats, repo details, and sitemap",
+          "date": "2026-12-24T06:12:47Z"
+        },
+        {
+          "sha": "52b27c8",
+          "message": "chore: sync live GitHub stats, repo details, and sitemap",
+          "date": "2026-12-23T23:01:46Z"
+        },
+        {
+          "sha": "1700ad1",
+          "message": "chore: sync live GitHub stats, repo details, and sitemap",
+          "date": "2026-12-23T13:54:16Z"
+        }
+      ],
+      "readme": "# shubham-sharma-06543.github.io\n\nMy personal portfolio and project hub — built as a fast static site with semantic HTML, custom CSS, and modular Vanilla JavaScript.\n\nLive site: **[https://shubham-sharma-06543.github.io/](https://shubham-sharma-06543.github.io/)**\n\n## Why I built it this way\n\nI wanted a portfolio that stays up to date on its own without rebuilding or editing HTML every time I push new code. Instead of heavy frameworks or static boilerplate, the site pulls live data directly from GitHub on page load, caches it locally in the browser, and falls back cleanly to a daily-updated snapshot when offline or rate-limited.\n\n## What’s inside\n\n- **5 pages + custom 404** — Home (`index.html`), Work (`work.html`), About (`about.html`), Certificates (`certificates.html`), Contact (`contact.html`), and `404.html`\n- **Live GitHub integration** — Profile stats, repositories with conditional demo/topic metadata, authored pull requests (`is:merged`, `open`, external repos), and recent 30-day public events\n- **Custom SVG charts** — 16-week contribution velocity area graph, codebase language breakdown donut & bar, and a 52-week contribution heatmap with a modal breakdown by month\n- **Device-specific navigation** — Fixed bottom navigation dock on phones, compact top bar on tablets, and full desktop header with a `Ctrl+K` Command Palette that also searches live GitHub repos\n- **Light & Dark themes** — Persisted in `localStorage` with pre-paint initialization so switching pages never ",
+      "releases": []
+    },
     "evvdroid": {
       "commits": [
         {
@@ -181,37 +212,6 @@
         }
       ],
       "readme": "# evvdroid\n\nEloquence as a text-to-speech engine for Android and Wear OS.\n\nThe speech comes from [openevv](https://github.com/Mudb0y/openevv), a C rebuild of IBM's Embedded ViaVoice. This repo cross-compiles that engine for Android, wraps it in JNI, and puts a `TextToSpeechService` around it. openevv is a submodule and is not edited in place.\n\n## Unofficial\n\nA hobby project. Nobody's product. Not from IBM, Nuance, Cerence, Google or the openevv project, and none of them have endorsed or reviewed it.\n\nIt is not a supported screen reader engine. If you set it as your TalkBack voice and it stops talking, you have to undo that yourself, so read \"Turning it off\" before you turn it on.\n\nNo warranty. See LICENSE, and read the part about language data before redistributing anything.\n\n## What works\n\n* Ten languages, which is every module openevv has: US and British English, Castilian and Mexican Spanish, French of France and of Canada, German, Italian, Polish and Japanese.\n* Eight preset voices: Reed, Shelley, Bobby, Rocko, Glen, Sandy, Grandma, Grandpa. Offered through the Android voice API, so they appear separately.\n* All eight voice parameters: speed, pitch, inflection, head size, roughness, breathiness, volume, gender.\n* Speech rate and pitch from the system settings.\n* Pronunciation dictionaries.\n* Android 6 and later. arm64-v8a, armeabi-v7a, x86_64.\n\n`app/src/androidTest` runs on a device. 82 checks.\n\n## Turning it on\n\nTalkBack settings, Text-to-speech settings, Preferred engin",
-      "releases": []
-    },
-    "shubham-sharma-06543.github.io": {
-      "commits": [
-        {
-          "sha": "181c11c",
-          "message": "chore: sync live GitHub stats, repo details, and sitemap",
-          "date": "2026-12-24T14:03:03Z"
-        },
-        {
-          "sha": "e257b80",
-          "message": "chore: sync live GitHub stats, repo details, and sitemap",
-          "date": "2026-12-24T06:12:47Z"
-        },
-        {
-          "sha": "52b27c8",
-          "message": "chore: sync live GitHub stats, repo details, and sitemap",
-          "date": "2026-12-23T23:01:46Z"
-        },
-        {
-          "sha": "1700ad1",
-          "message": "chore: sync live GitHub stats, repo details, and sitemap",
-          "date": "2026-12-23T13:54:16Z"
-        },
-        {
-          "sha": "bb89f9b",
-          "message": "chore: sync live GitHub stats, repo details, and sitemap",
-          "date": "2026-12-23T06:06:34Z"
-        }
-      ],
-      "readme": "# shubham-sharma-06543.github.io\n\nMy personal portfolio and project hub — built as a fast static site with semantic HTML, custom CSS, and modular Vanilla JavaScript.\n\nLive site: **[https://shubham-sharma-06543.github.io/](https://shubham-sharma-06543.github.io/)**\n\n## Why I built it this way\n\nI wanted a portfolio that stays up to date on its own without rebuilding or editing HTML every time I push new code. Instead of heavy frameworks or static boilerplate, the site pulls live data directly from GitHub on page load, caches it locally in the browser, and falls back cleanly to a daily-updated snapshot when offline or rate-limited.\n\n## What’s inside\n\n- **5 pages + custom 404** — Home (`index.html`), Work (`work.html`), About (`about.html`), Certificates (`certificates.html`), Contact (`contact.html`), and `404.html`\n- **Live GitHub integration** — Profile stats, repositories with conditional demo/topic metadata, authored pull requests (`is:merged`, `open`, external repos), and recent 30-day public events\n- **Custom SVG charts** — 16-week contribution velocity area graph, codebase language breakdown donut & bar, and a 52-week contribution heatmap with a modal breakdown by month\n- **Device-specific navigation** — Fixed bottom navigation dock on phones, compact top bar on tablets, and full desktop header with a `Ctrl+K` Command Palette that also searches live GitHub repos\n- **Light & Dark themes** — Persisted in `localStorage` with pre-paint initialization so switching pages never ",
       "releases": []
     },
     "whatSnap": {
